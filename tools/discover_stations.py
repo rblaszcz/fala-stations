@@ -114,14 +114,16 @@ ALIASES = {"1": "jedynka", "pierwszy": "jedynka", "2": "dwojka", "drugi": "dwojk
 def key_of(name):
     """One key for every entry of a station: "RMF FM 128 kbps (AAC)", "Radio RMF FM" and "rmf.fm" meet,
     and so do "Polskie Radio Program 2" and "Dwójka"."""
+    if re.search(r"[^\W\d_a-z\u00C0-\u024F]", name.lower()):
+        # In another script ASCII would keep only the "FM" of it.
+        return re.sub(r"\W+", "", re.sub(NOISE, " ", name.lower()))
     words = find_stations.slug(re.sub(NOISE, " ", name.lower())).split("-")
     kept = [word for word in words if word not in FILLER] or words
     # "Antyradio" is "Anty Radio" in the next entry.
     kept = [word[:-5] if word.endswith("radio") and len(word) > 7 else word for word in kept]
     if all(word in ALIASES or word in ALIASES.values() for word in kept):
         kept = list(dict.fromkeys(ALIASES.get(word, word) for word in kept))
-    # A name in another script leaves nothing in ASCII; it is its own key.
-    return "".join(kept) or re.sub(r"\W+", "", re.sub(NOISE, " ", name.lower()))
+    return "".join(kept)
 
 
 def same_station(key, other):
