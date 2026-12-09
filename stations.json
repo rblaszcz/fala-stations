@@ -1861,6 +1861,13 @@
       },
       "streams": [
         {
+          "url": "https://live1.sr.se/p2-flac",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 24,
+          "channels": 2
+        },
+        {
           "url": "https://live1.sr.se/p2-aac-320",
           "codec": "aac",
           "bitrate": 320,
@@ -1962,6 +1969,13 @@
       },
       "streams": [
         {
+          "url": "http://amp.cesnet.cz:8000/cro3.flac",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
           "url": "https://rozhlas.stream/vltava_high.aac",
           "codec": "aac",
           "bitrate": 142,
@@ -2010,6 +2024,13 @@
       },
       "streams": [
         {
+          "url": "http://amp.cesnet.cz:8000/cro-radio-wave.flac",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
           "url": "https://rozhlas.stream/radio_wave_high.aac",
           "codec": "aac",
           "bitrate": 185,
@@ -2033,6 +2054,13 @@
       },
       "streams": [
         {
+          "url": "http://amp.cesnet.cz:8000/cro-d-dur.flac",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
           "url": "https://rozhlas.stream/ddur_high.aac",
           "codec": "aac",
           "bitrate": 192,
@@ -2055,6 +2083,13 @@
         "station": "jazz"
       },
       "streams": [
+        {
+          "url": "http://amp.cesnet.cz:8000/cro-jazz.flac",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 16,
+          "channels": 2
+        },
         {
           "url": "https://rozhlas.stream/jazz_high.aac",
           "codec": "aac",
@@ -7291,9 +7326,23 @@
       "homepage": "https://radioparadise.com",
       "streams": [
         {
+          "url": "https://stream.radioparadise.com/mellow-flacm",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
           "url": "https://stream.radioparadise.com/mellow-320",
           "codec": "aac",
           "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://stream.radioparadise.com/mellow-128",
+          "codec": "aac",
+          "bitrate": 128,
           "sampleRate": 44100,
           "channels": 2
         }
@@ -7359,6 +7408,416 @@
           "channels": 2
         }
       ]
+    },
+    {
+      "id": "gb-naim-radio",
+      "name": "Naim Radio",
+      "country": "GB",
+      "city": "Salisbury",
+      "genres": [
+        "eclectic"
+      ],
+      "homepage": "https://www.naimaudio.com",
+      "streams": [
+        {
+          "url": "https://mscp3.live-streams.nl:8362/flac.flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
+          "url": "https://mscp3.live-streams.nl:8362/high.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "gb-naim-jazz",
+      "name": "Naim Jazz",
+      "country": "GB",
+      "city": "Salisbury",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://www.naimaudio.com",
+      "streams": [
+        {
+          "url": "https://mscp3.live-streams.nl:8342/jazz-flac.flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
+          "url": "https://mscp3.live-streams.nl:8342/jazz-high.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "gb-naim-classical",
+      "name": "Naim Classical",
+      "country": "GB",
+      "city": "Salisbury",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.naimaudio.com",
+      "streams": [
+        {
+          "url": "https://mscp3.live-streams.nl:8252/class-flac.flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
+          "url": "https://mscp3.live-streams.nl:8252/class-high.aac",
+          "codec": "aac",
+          "bitrate": 284,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "ca-jb-radio-2",
+      "name": "JB Radio 2",
+      "country": "CA",
+      "city": "Toronto",
+      "genres": [
+        "eclectic",
+        "rock",
+        "blues"
+      ],
+      "homepage": "https://jb-radio.net",
+      "streams": [
+        {
+          "url": "https://mediacp.jb-radio.net:8001/flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
+          "url": "https://mediacp.jb-radio.net:8001/aac",
+          "codec": "he-aac",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://jb-radio.net/sites/all/themes/radio4b/favicon.ico"
+    },
+    {
+      "id": "us-radio-paradise-rock-mix",
+      "name": "Radio Paradise Rock Mix",
+      "country": "US",
+      "city": "Eureka",
+      "genres": [
+        "rock"
+      ],
+      "homepage": "https://radioparadise.com",
+      "streams": [
+        {
+          "url": "https://stream.radioparadise.com/rock-flacm",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
+          "url": "https://stream.radioparadise.com/rock-320",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://stream.radioparadise.com/rock-128",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png"
+    },
+    {
+      "id": "us-radio-paradise-global-mix",
+      "name": "Radio Paradise Global Mix",
+      "country": "US",
+      "city": "Eureka",
+      "genres": [
+        "world",
+        "eclectic"
+      ],
+      "homepage": "https://radioparadise.com",
+      "streams": [
+        {
+          "url": "https://stream.radioparadise.com/global-flacm",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        },
+        {
+          "url": "https://stream.radioparadise.com/global-320",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://stream.radioparadise.com/global-128",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png"
+    },
+    {
+      "id": "nl-pure-classix",
+      "name": "Pure Classix Radio",
+      "country": "NL",
+      "genres": [
+        "60s",
+        "70s",
+        "80s",
+        "rock"
+      ],
+      "streams": [
+        {
+          "url": "https://mscp4.live-streams.nl:8142/flac.ogg",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 24,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-radio-calico",
+      "name": "Radio Calico",
+      "country": "US",
+      "genres": [
+        "eclectic",
+        "pop",
+        "rock"
+      ],
+      "homepage": "https://radio-calico.com",
+      "streams": [
+        {
+          "url": "https://radio3.radio-calico.com:8443/calico",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 24,
+          "channels": 2
+        },
+        {
+          "url": "https://radio3.radio-calico.com:8443/calico.mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.radio-calico.com/wp-content/uploads/2023/12/xmas-200-1.png"
+    },
+    {
+      "id": "gb-60-north-radio",
+      "name": "60 North Radio",
+      "country": "GB",
+      "city": "Lerwick",
+      "genres": [
+        "eclectic",
+        "community"
+      ],
+      "homepage": "https://60north.radio",
+      "streams": [
+        {
+          "url": "https://cdn1.zetcast.net/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://60north.radio/wp-content/uploads/2025/06/cropped-60n-radio-app-icon-600x600-1-1-180x180.png"
+    },
+    {
+      "id": "au-highway-61",
+      "name": "Highway 61 Internet Radio",
+      "country": "AU",
+      "city": "Hobart",
+      "genres": [
+        "blues",
+        "roots",
+        "rock"
+      ],
+      "homepage": "https://www.highway61internetradio.com",
+      "streams": [
+        {
+          "url": "http://usa19.fastcast4u.com:4610/;",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.highway61internetradio.com/app-icons/icon-512.png?v=1794583510"
+    },
+    {
+      "id": "fr-cinemix",
+      "name": "Cinemix",
+      "country": "FR",
+      "genres": [
+        "soundtracks",
+        "classical"
+      ],
+      "homepage": "https://www.cinemix.us",
+      "streams": [
+        {
+          "url": "https://kathy.torontocast.com:1825/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-octave-radio",
+      "name": "Octave Radio",
+      "country": "US",
+      "city": "Boulder",
+      "genres": [
+        "eclectic",
+        "jazz"
+      ],
+      "homepage": "https://www.psaudio.com",
+      "streams": [
+        {
+          "url": "https://octaverecords.out.airtime.pro/octaverecords_a",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-kusc",
+      "name": "Classical KUSC",
+      "country": "US",
+      "city": "Los Angeles",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.kusc.org",
+      "streams": [
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC96.aac",
+          "codec": "he-aac",
+          "bitrate": 96,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCAAC64.aac",
+          "codec": "he-aac",
+          "bitrate": 64,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png"
+    },
+    {
+      "id": "it-venice-classic-radio",
+      "name": "Venice Classic Radio",
+      "country": "IT",
+      "city": "Venezia",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.veniceclassicradio.eu",
+      "streams": [
+        {
+          "url": "http://vcr1gra.ondastreaming.eu/stream2",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://uk2.streamingpulse.com/ssl/vcr1",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "ca-radio-blues-flac",
+      "name": "Radio Blues Flac",
+      "country": "CA",
+      "genres": [
+        "blues"
+      ],
+      "homepage": "https://www.bluesflac.com",
+      "streams": [
+        {
+          "url": "https://streams.radiomast.io/radioblues-flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://bluesflac.com/wp-content/uploads/2019/11/skull.png"
+    },
+    {
+      "id": "se-sr-p2-musik",
+      "name": "Sveriges Radio P2 Musik",
+      "country": "SE",
+      "city": "Stockholm",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.sverigesradio.se/p2musik",
+      "programSource": {
+        "type": "sverigesradio",
+        "channel": 2562
+      },
+      "streams": [
+        {
+          "url": "https://live1.sr.se/p2musik-flac",
+          "codec": "flac",
+          "sampleRate": 48000,
+          "bitDepth": 24,
+          "channels": 2
+        },
+        {
+          "url": "https://live1.sr.se/p2musik-aac-320",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://static-cdn.sr.se/images/2562/19ccfced-f682-4cd4-a94f-60400ac8891e.jpg?preset=api-default-square",
+      "accentHex": "#FF5A00"
     }
   ]
 }
