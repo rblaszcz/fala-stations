@@ -194,6 +194,35 @@
       "artworkURL": "https://cdn6.polskieradio.pl/cdn/dev/8bd82b67-d2f1-4a79-961c-b80506e45d27/img.jpeg"
     },
     {
+      "id": "pl-rmf-fm",
+      "name": "RMF FM",
+      "country": "PL",
+      "city": "Kraków",
+      "genres": [
+        "pop",
+        "hits"
+      ],
+      "homepage": "https://www.rmf.fm",
+      "artworkURL": "https://www.rmf.fm/assets/images/favicon/android-icon-192x192.png",
+      "accentHex": "#E6A800",
+      "streams": [
+        {
+          "url": "https://rs101-krk.rmfstream.pl/rmf_fm",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://rs201-krk.rmfstream.pl/RMFFM48",
+          "codec": "he-aac",
+          "bitrate": 48,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
       "id": "pl-rmf-classic",
       "name": "RMF Classic",
       "country": "PL",
@@ -215,6 +244,35 @@
         },
         {
           "url": "https://rs201-krk.rmfstream.pl/RMFCLASSIC48",
+          "codec": "he-aac",
+          "bitrate": 48,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-rmf-maxxx",
+      "name": "RMF MAXXX",
+      "country": "PL",
+      "city": "Kraków",
+      "genres": [
+        "pop",
+        "dance"
+      ],
+      "homepage": "https://www.rmfmaxx.pl",
+      "artworkURL": "https://www.rmfmaxx.pl/assets-22/images/favicons/apple-touch-icon.png",
+      "accentHex": "#E4007C",
+      "streams": [
+        {
+          "url": "https://rs101-krk.rmfstream.pl/rmf_maxxx",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://rs201-krk.rmfstream.pl/RMFMAXXX48",
           "codec": "he-aac",
           "bitrate": 48,
           "sampleRate": 44100,
@@ -247,6 +305,182 @@
           "codec": "he-aac",
           "bitrate": 64,
           "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-radio-zet",
+      "name": "Radio ZET",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "pop",
+        "news"
+      ],
+      "homepage": "https://www.radiozet.pl",
+      "artworkURL": "https://gfx.radiozet.pl/extension/radiozet/design/standard/images/favicon/apple-touch-icon.png",
+      "accentHex": "#E2001A",
+      "streams": [
+        {
+          "url": "https://zt.cdn.eurozet.pl/zet-tun.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-antyradio",
+      "name": "Antyradio",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "rock",
+        "metal"
+      ],
+      "homepage": "https://www.antyradio.pl",
+      "artworkURL": "https://gfx.antyradio.pl/design/antyradio/src/images/favicon/favicon_180x180.png",
+      "accentHex": "#2B2B2B",
+      "streams": [
+        {
+          "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        {
+          "url": "https://an.cdn.eurozet.pl/ant-waw.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-chillizet",
+      "name": "Chillizet",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "chill",
+        "jazz",
+        "soul"
+      ],
+      "homepage": "https://www.chillizet.pl",
+      "artworkURL": "https://gfx.chillizet.pl/extension/chillizet/design/standard/images/favicon/apple-touch-icon.png",
+      "accentHex": "#6C3FA0",
+      "streams": [
+        {
+          "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        {
+          "url": "https://ch.cdn.eurozet.pl/chi-net.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-meloradio",
+      "name": "Meloradio",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "pop",
+        "oldies"
+      ],
+      "homepage": "https://www.meloradio.pl",
+      "artworkURL": "https://gfx.meloradio.pl/extension/meloradio/design/standard/images/logo.png",
+      "accentHex": "#F28C28",
+      "streams": [
+        {
+          "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-radio-plus",
+      "name": "Radio Plus",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "pop",
+        "oldies"
+      ],
+      "homepage": "https://www.radioplus.pl",
+      "artworkURL": "https://www.radioplus.pl/web-app-manifest-512x512.png",
+      "accentHex": "#1E6FB8",
+      "streams": [
+        {
+          "url": "https://pl02.cdn.eurozet.pl/plu-waw.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-eska",
+      "name": "Radio Eska",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "pop",
+        "dance"
+      ],
+      "homepage": "https://www.eska.pl",
+      "artworkURL": "https://www.eska.pl/web-app-manifest-512x512.png",
+      "accentHex": "#E6007E",
+      "streams": [
+        {
+          "url": "https://waw.ic.smcdn.pl/2380-1.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        {
+          "url": "https://waw.ic.smcdn.pl/2380-1.aac",
+          "codec": "he-aac",
+          "bitrate": 64,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-vox-fm",
+      "name": "VOX FM",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "pop",
+        "polish hits"
+      ],
+      "homepage": "https://www.voxfm.pl",
+      "artworkURL": "https://www.voxfm.pl/web-app-manifest-512x512.png",
+      "accentHex": "#9B1B30",
+      "streams": [
+        {
+          "url": "https://waw.ic.smcdn.pl/3990-1.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
           "channels": 2
         }
       ]
@@ -298,6 +532,28 @@
           "codec": "aac",
           "bitrate": 192,
           "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-radio-5",
+      "name": "Radio 5",
+      "country": "PL",
+      "city": "Suwałki",
+      "genres": [
+        "pop",
+        "local"
+      ],
+      "homepage": "https://radio5.com.pl",
+      "artworkURL": "https://radio5.com.pl/wp-content/uploads/2021/01/logo_new5-200x200.png",
+      "accentHex": "#0F7B6C",
+      "streams": [
+        {
+          "url": "https://streaming.radio5.com.pl:8888/radio5suwalki",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 44100,
           "channels": 2
         }
       ]
@@ -367,6 +623,27 @@
           "codec": "mp3",
           "bitrate": 128,
           "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-slaskie-radio",
+      "name": "Śląskie Radio",
+      "country": "PL",
+      "genres": [
+        "pop",
+        "oldies"
+      ],
+      "homepage": "https://slaskieradio.pl",
+      "artworkURL": "https://slaskieradio.pl/images/favicon/android-icon-192x192.webp",
+      "accentHex": "#2E7D32",
+      "streams": [
+        {
+          "url": "https://stream10.hosterion.pl:7032/;",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
           "channels": 2
         }
       ]
@@ -799,6 +1076,54 @@
           "codec": "mp3",
           "bitrate": 192,
           "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pl-eska-rock",
+      "name": "Eska Rock",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "rock",
+        "alternative"
+      ],
+      "homepage": "https://www.eskarock.pl",
+      "streams": [
+        {
+          "url": "https://ic2.smcdn.pl/5380-1.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.eskarock.pl/web-app-manifest-512x512.png"
+    },
+    {
+      "id": "pl-rock-radio",
+      "name": "Rock Radio",
+      "country": "PL",
+      "city": "Warszawa",
+      "genres": [
+        "rock",
+        "classic rock"
+      ],
+      "homepage": "https://www.rockradio.pl",
+      "streams": [
+        {
+          "url": "https://radiostream.pl/tuba8-1.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        },
+        {
+          "url": "https://radiostream.pl/tuba8-1.aac",
+          "codec": "he-aac",
+          "bitrate": 64,
+          "sampleRate": 44100,
           "channels": 2
         }
       ]

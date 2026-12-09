@@ -3,17 +3,3 @@
 DE MANGORADIO
 IT Radio Armisa
 NL Christmas Hits Radio NL
-# Hit and format networks that live on advertising.
-PL RMF FM
-PL RMF MAXXX
-PL Radio ZET
-PL Antyradio
-PL Chillizet
-PL Meloradio
-PL Radio Plus
-PL Radio Eska
-PL VOX FM
-PL Radio 5
-PL Śląskie Radio
-PL Eska Rock
-PL Rock Radio

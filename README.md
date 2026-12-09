@@ -8,9 +8,9 @@ broadcasters and belong to them. To have a station corrected or removed, open an
 
 ## What belongs here
 
-Good music, conversation and interesting programmes: public, listener-supported, student,
-community and carefully curated stations, in the best sound they offer. Hit networks that
-live on advertising do not, however popular.
+The stations people know and listen to in each country, public and commercial, and gems
+beside them: student, community, listener-supported and carefully curated stations. Each in
+the best sound it offers. Anonymous web streams that only rank high in a directory do not.
 
 ## How it stays current
 
@@ -18,7 +18,7 @@ live on advertising do not, however popular.
 |---|---|
 | a change to `stations.json` or `schedules.json` on `main` | their form is checked and the catalog is published, with a version number that only grows |
 | daily | every stream, logo and schedule is opened; `health.json` keeps the result. What has failed for three days goes to the issue "Broken addresses", and a pull request proposes new stream addresses |
-| Mondays | the issue "Stations to consider" lists public and independent stations the catalog lacks |
+| Mondays | the issue "Stations to consider" lists popular and independent stations the catalog lacks |
 
 Nothing from the public directory [radio-browser.info](https://www.radio-browser.info)
 enters the catalog without a person accepting it.

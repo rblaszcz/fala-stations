@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Rank what the catalog lacks
-        run: python3 -B tools/discover_stations.py --only quality --no-homepage --top 12 > "$RUNNER_TEMP/report.txt"
+        run: python3 -B tools/discover_stations.py --no-homepage --top 12 > "$RUNNER_TEMP/report.txt"
       - name: Update the list of candidates
         env:
           GH_TOKEN: ${{ github.token }}
