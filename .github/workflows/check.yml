@@ -1,0 +1,48 @@
+name: Check
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+concurrency: check
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: Open every address
+        run: |
+          set -o pipefail
+          python3 -B tools/check_catalog.py --fix --report "$RUNNER_TEMP/report.txt" | tee "$RUNNER_TEMP/log.txt"
+          python3 -B tools/validate.py
+          { echo '```'; tr -d '`' < "$RUNNER_TEMP/log.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Record the result
+        # A commit a day also keeps GitHub from pausing the schedule of a quiet repository.
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add health.json
+          git diff --cached --quiet || git commit -q -m "Record the daily check"
+          git stash -q
+          git pull -q --rebase
+          git push -q
+          git stash pop -q || true
+      - name: Report what is broken
+        run: bash tools/issue.sh "Broken addresses" "$RUNNER_TEMP/report.txt"
+      - name: Propose new stream addresses
+        run: |
+          git diff --quiet -- stations.json && exit 0
+          git checkout -q -B repair-streams
+          git commit -q -m "Replace streams that stopped working" -- stations.json
+          git push -q --force origin repair-streams
+          if [ -z "$(gh pr list --head repair-streams --state open --json number --jq '.[].number')" ]; then
+            gh pr create --head repair-streams --base main --title "Replace streams that stopped working" \
+              --body "The addresses come from radio-browser.info, which anyone can edit. Listen to each before merging; merging publishes them."
+          fi

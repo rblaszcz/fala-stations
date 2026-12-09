@@ -1,0 +1,5 @@
+# Stations the weekly report should stop proposing: country code, then the name.
+# The directory ranks some stations far above how widely they are known.
+DE MANGORADIO
+IT Radio Armisa
+NL Christmas Hits Radio NL

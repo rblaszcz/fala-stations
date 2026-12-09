@@ -1,0 +1,41 @@
+name: Publish
+# The app downloads https://rblaszcz.github.io/fala-stations/v1/stations.json
+on:
+  push:
+    branches: [main]
+    paths: [stations.json, tools/validate.py, .github/workflows/publish.yml]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Check the catalog and stamp its version
+        # The version is the number of changes to the file so far, so it only grows.
+        # It starts above 2, the last version that was numbered by hand.
+        run: |
+          mkdir -p site/v1
+          python3 tools/validate.py --publish $(( $(git rev-list --count HEAD -- stations.json) + 2 )) site/v1/stations.json
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency: pages
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
