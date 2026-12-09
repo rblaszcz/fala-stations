@@ -27,7 +27,7 @@ import urllib.request
 
 CATALOG = "stations.json"
 USER_AGENT = "station-catalog-tool/0.1"
-SERVERS = ["de1.api.radio-browser.info", "nl1.api.radio-browser.info", "at1.api.radio-browser.info"]
+SERVERS = ["de1.api.radio-browser.info", "de2.api.radio-browser.info", "fi1.api.radio-browser.info"]
 
 
 def search(params):

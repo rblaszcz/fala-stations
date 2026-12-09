@@ -3,3 +3,6 @@
 DE MANGORADIO
 IT Radio Armisa
 NL Christmas Hits Radio NL
+# The same programme as P2 for most of the day.
+SE Sveriges Radio P2 Musik
+SE P2 Musik
