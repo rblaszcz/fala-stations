@@ -120,7 +120,8 @@ def key_of(name):
     kept = [word[:-5] if word.endswith("radio") and len(word) > 7 else word for word in kept]
     if all(word in ALIASES or word in ALIASES.values() for word in kept):
         kept = list(dict.fromkeys(ALIASES.get(word, word) for word in kept))
-    return "".join(kept)
+    # A name in another script leaves nothing in ASCII; it is its own key.
+    return "".join(kept) or re.sub(r"\W+", "", re.sub(NOISE, " ", name.lower()))
 
 
 def same_station(key, other):
