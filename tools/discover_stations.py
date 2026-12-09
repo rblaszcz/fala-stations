@@ -94,11 +94,13 @@ def fetch(url, timeout=25):
 def directory(country, order, limit):
     query = urllib.parse.urlencode({"countrycode": country, "hidebroken": "true", "order": order,
                                     "reverse": "true", "limit": limit})
-    for server in find_stations.SERVERS:
-        try:
-            return json.loads(fetch(f"https://{server}/json/stations/search?{query}", timeout=40))
-        except Exception:
-            continue
+    for pause in (0, 20, 60):                               # it is run by volunteers and has its moments
+        time.sleep(pause)
+        for server in find_stations.SERVERS:
+            try:
+                return json.loads(fetch(f"https://{server}/json/stations/search?{query}", timeout=40))
+            except Exception:
+                continue
     sys.exit("radio-browser.info did not answer")
 
 
@@ -190,6 +192,7 @@ def gather(country, limit):
         if (entry.get("clickcount") or 0) > station["best"]:
             station["best"] = entry.get("clickcount") or 0
             station["name"] = re.sub(r"\s+", " ", re.sub(r"\(.*?\)|\[.*?\]", " ", name)).strip() or name
+            station["name"] = station["name"][:80]
             if entry.get("state"):
                 station["city"] = entry["state"]
         if not station.get("homepage") and (entry.get("homepage") or "").startswith("http"):

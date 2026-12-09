@@ -88,7 +88,10 @@ def repair(catalog, broken):
             continue
         country, key = station["country"], discover_stations.key_of(station["name"])
         if country not in directories:
-            directories[country] = discover_stations.gather(country, 400)
+            try:
+                directories[country] = discover_stations.gather(country, 400)
+            except SystemExit:                              # the directory is down; the check still counts
+                directories[country] = []
         listed = {stream["url"] for stream in station["streams"]}
         urls = [url for other in directories[country] if discover_stations.same_station(key, other["key"])
                 for url in other["urls"] if url not in listed]
