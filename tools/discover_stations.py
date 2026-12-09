@@ -44,11 +44,11 @@ import urllib.request
 import find_stations
 
 USER_AGENT = "station-catalog-tool/0.1"
-DEFAULT_COUNTRIES = "PL,DE,FR,GB,IT,ES,CZ,UA,AT,CH,NL,SE,NO,US"
+DEFAULT_COUNTRIES = "PL,DE,FR,GB,IT,ES,PT,CZ,UA,AT,CH,BE,NL,DK,SE,NO,FI,US,CA,AU"
 
 # Broadcasters whose schedule is public. `reader` names the `programSource` type the
-# app already reads; without it the API answers (checked December 2026) but the app
-# has no reader yet. Each is matched against the station's homepage and stream hosts.
+# app already reads, with its own code or from schedules.json; without it the API answers
+# but is not described yet. Each is matched against the station's homepage and stream hosts.
 SCHEDULES = [
     {"family": "Polskie Radio", "reader": "polskieradio", "hosts": r"polskieradio\.pl$",
      "api": "https://apipr.polskieradio.pl/api/schedule?Program=N"},
@@ -58,17 +58,17 @@ SCHEDULES = [
      "api": "https://api.radiokampus.fm/ramowka/DAY/?api=true"},
     {"family": "BBC", "reader": "bbc", "hosts": r"bbc\.co\.uk$|bbc\.com$|bbcmedia\.co\.uk$", "names": r"^bbc ",
      "api": "https://rms.api.bbc.co.uk/v2/broadcasts/poll/SERVICE"},
-    {"family": "Sveriges Radio", "hosts": r"sverigesradio\.se$|sr\.se$",
+    {"family": "Sveriges Radio", "reader": "sverigesradio", "hosts": r"sverigesradio\.se$|sr\.se$",
      "api": "https://api.sr.se/api/v2/scheduledepisodes/rightnow?format=json&channelid=N"},
-    {"family": "Český rozhlas", "hosts": r"rozhlas\.cz$|croapi\.cz$",
+    {"family": "Český rozhlas", "reader": "rozhlas", "hosts": r"rozhlas\.cz$|croapi\.cz$",
      "api": "https://api.rozhlas.cz/data/v2/schedule/day/YYYY/MM/DD/STATION.json"},
-    {"family": "Rai", "hosts": r"rai\.it$|raiplaysound\.it$|akamaized\.net/.*rai", "names": r"^rai radio",
+    {"family": "Rai", "reader": "rai", "hosts": r"rai\.it$|raiplaysound\.it$|akamaized\.net/.*rai", "names": r"^rai radio",
      "api": "https://www.raiplaysound.it/palinsesto/onAir.json"},
-    {"family": "ORF", "hosts": r"orf\.at$", "api": "https://audioapi.orf.at/STATION/api/json/current/broadcasts"},
-    {"family": "NRK", "hosts": r"nrk\.no$", "api": "https://psapi.nrk.no/channels/CHANNEL/liveelements"},
-    {"family": "NPO", "hosts": r"npo\.nl$|nporadio\d\.nl$|npo3fm\.nl$|omroep\.nl$",
+    {"family": "ORF", "reader": "orf", "hosts": r"orf\.at$", "api": "https://audioapi.orf.at/STATION/api/json/current/broadcasts"},
+    {"family": "NRK", "reader": "nrk", "hosts": r"nrk\.no$", "api": "https://psapi.nrk.no/channels/CHANNEL/liveelements"},
+    {"family": "NPO", "reader": "npo", "hosts": r"npo\.nl$|nporadio\d\.nl$|npo3fm\.nl$|omroep\.nl$",
      "api": "https://www.nporadio1.nl/api/miniplayer/info?channel=CHANNEL"},
-    {"family": "KEXP", "hosts": r"kexp\.org$", "api": "https://api.kexp.org/v2/shows/?limit=1"},
+    {"family": "KEXP", "reader": "kexp", "hosts": r"kexp\.org$", "api": "https://api.kexp.org/v2/shows/?limit=1"},
     {"family": "NTS", "reader": "nts", "hosts": r"nts\.live$", "api": "https://www.nts.live/api/v2/live"},
 ]
 
@@ -292,7 +292,9 @@ def main():
     parser.add_argument("--countries", default=DEFAULT_COUNTRIES, help=f"two-letter codes (default {DEFAULT_COUNTRIES})")
     parser.add_argument("--top", type=int, default=25, help="how many candidates to show per country")
     parser.add_argument("--depth", type=int, default=400, help="how many directory entries to read per country and order")
-    parser.add_argument("--only", choices=["schedule", "independent"], help="show only candidates with a schedule, or only independent ones")
+    parser.add_argument("--only", choices=["schedule", "independent", "quality"],
+                        help="only candidates with a schedule, only independent ones, or (quality) public broadcasters "
+                             "with a known schedule and independent stations, which leaves out the commercial networks")
     parser.add_argument("--no-homepage", action="store_true", help="do not open homepages to look for a schedule page")
     parser.add_argument("--probe", action="store_true", help="open the streams with ffprobe, preferring HTTPS addresses")
     parser.add_argument("--write", action="store_true", help="add the shown candidates whose stream opens (implies --probe)")
@@ -335,6 +337,8 @@ def main():
             missing = [s for s in missing if s["schedule"]]
         elif args.only == "independent":
             missing = [s for s in missing if s["independent"]]
+        elif args.only == "quality":
+            missing = [s for s in missing if s["independent"] or s["schedule"] in ("app", "api")]
         shown = missing[:args.top]
         everything += missing
 

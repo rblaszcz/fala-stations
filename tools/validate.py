@@ -8,13 +8,25 @@ import json
 import re
 import sys
 
+import schedules
+
 CODECS = {"mp3", "aac", "he-aac", "opus", "vorbis", "flac"}
-# The fields each kind of schedule needs; the app ignores kinds it does not know.
+# The schedules the app reads with code of its own, and the fields each needs.
+# All others are described in schedules.json.
 SOURCES = {"polskieradio": {"program": int}, "radiokampus": {}, "radiofrance": {"station": int, "player": str},
            "bbc": {"service": str}, "nts": {"channel": int}}
 
 
-def problems(catalog):
+def problems(catalog, described):
+    for name, description in described.items():
+        if name in SOURCES or name == "json":
+            yield f"schedules.json: {name} is the name of a schedule the app already knows"
+        for field in ("url", "entries", "title", "start"):
+            if not description.get(field):
+                yield f"schedules.json: {name} needs {field}"
+        unknown = set(description) - {"url", "timeZone", "entries", "title", "start", "end", "duration", "hosts", "image", "imageURL"}
+        if unknown:
+            yield f"schedules.json: {name} has unknown fields {', '.join(sorted(unknown))}"
     stations, seen = catalog.get("stations") or [], set()
     if not stations:
         yield "no stations"
@@ -52,6 +64,8 @@ def problems(catalog):
         source = station.get("programSource")
         if source:
             fields = SOURCES.get(source.get("type"))
+            if source.get("type") in described:
+                fields = {field: (str, int) for field in schedules.fields(described[source["type"]])}
             if fields is None:
                 yield f"{name}: unknown programSource {source.get('type')}"
             for field, kind in (fields or {}).items():
@@ -62,11 +76,15 @@ def problems(catalog):
 def main():
     with open("stations.json", encoding="utf-8") as file:
         catalog = json.load(file)
-    found = list(problems(catalog))
+    described = schedules.load()
+    found = list(problems(catalog, described))
     if found:
         sys.exit("\n".join(found))
     print(f"{len(catalog['stations'])} stations, all well formed")
     if len(sys.argv) == 4 and sys.argv[1] == "--publish":
+        for station in catalog["stations"]:
+            if station.get("programSource"):
+                station["programSource"] = schedules.expand(station["programSource"], described)
         with open(sys.argv[3], "w", encoding="utf-8") as file:
             json.dump({"version": int(sys.argv[2]), **catalog}, file, ensure_ascii=False, indent=2)
             file.write("\n")

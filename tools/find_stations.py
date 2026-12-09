@@ -49,7 +49,7 @@ def measure(url):
         result = subprocess.run(
             ["ffprobe", "-v", "error", "-user_agent", USER_AGENT, "-select_streams", "a:0",
              "-show_entries", "stream=codec_name,profile,sample_rate,channels,bit_rate,bits_per_raw_sample",
-             "-show_entries", "format=bit_rate", "-of", "json", url],
+             "-show_entries", "format=bit_rate,format_name", "-of", "json", url],
             capture_output=True, text=True, timeout=25)
         info = json.loads(result.stdout)
         stream = info["streams"][0]
@@ -61,6 +61,8 @@ def measure(url):
         codec = "he-aac" if "HE" in profile else "aac"
     if not codec:
         return None
+    if codec == "flac" and "ogg" in info.get("format", {}).get("format_name", ""):
+        return None                                         # the app plays bare FLAC, not FLAC in Ogg
     fields = {"codec": codec}
     rate = stream.get("bit_rate") or info.get("format", {}).get("bit_rate")
     if codec != "flac" and rate:

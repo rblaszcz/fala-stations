@@ -1,0 +1,69 @@
+{
+  "sverigesradio": {
+    "url": "https://api.sr.se/api/v2/scheduledepisodes?format=json&pagination=false&channelid={channel}&date={yyyy}-{MM}-{dd}",
+    "timeZone": "Europe/Stockholm",
+    "entries": "schedule.*",
+    "title": ["title", "program.name"],
+    "start": "starttimeutc",
+    "end": "endtimeutc",
+    "image": "imageurl"
+  },
+  "rozhlas": {
+    "url": "https://api.rozhlas.cz/data/v2/schedule/day/{yyyy}/{MM}/{dd}/{station}.json",
+    "timeZone": "Europe/Prague",
+    "entries": "data.*",
+    "title": "title",
+    "start": "since",
+    "end": "till",
+    "hosts": "persons.*.name",
+    "image": "edition.asset"
+  },
+  "rai": {
+    "url": "https://www.raiplaysound.it/palinsesto/onAir.json",
+    "timeZone": "Europe/Rome",
+    "entries": ["on_air.[channel={channel}].currentItem", "on_air.[channel={channel}].nextItem"],
+    "title": ["program.name", "name"],
+    "start": "start_date",
+    "end": "end_date",
+    "image": ["images.square", "image"],
+    "imageURL": "https://www.raiplaysound.it/cropgd/600x600{image}"
+  },
+  "orf": {
+    "url": "https://audioapi.orf.at/{station}/api/json/4.0/live",
+    "timeZone": "Europe/Vienna",
+    "entries": "*",
+    "title": ["programTitle", "title"],
+    "start": "start",
+    "end": "end",
+    "hosts": "moderator",
+    "image": "images.0.versions.0.path"
+  },
+  "nrk": {
+    "url": "https://psapi.nrk.no/epg/{channel}?date={yyyy}-{MM}-{dd}",
+    "timeZone": "Europe/Oslo",
+    "entries": "*.entries.*",
+    "title": "title",
+    "start": ["actualStart", "plannedStart"],
+    "duration": "duration",
+    "image": ["image.webImages.2.imageUrl", "image.webImages.0.imageUrl"]
+  },
+  "npo": {
+    "url": "https://www.{site}.nl/api/miniplayer/info?channel={channel}",
+    "timeZone": "Europe/Amsterdam",
+    "entries": ["data.radioBroadcasts.data.*", "data.upcomingBroadcasts.data.*"],
+    "title": "name",
+    "start": "from",
+    "end": "until",
+    "hosts": "radioPresenters.*.name",
+    "image": ["radioPhotoAssets.url600", "radioProgrammes.radioPhotoAssets.url600"]
+  },
+  "kexp": {
+    "url": "https://api.kexp.org/v2/shows/?limit=2",
+    "timeZone": "America/Los_Angeles",
+    "entries": "results.*",
+    "title": "program_name",
+    "start": "start_time",
+    "hosts": "host_names.*",
+    "image": ["program_image_uri", "image_uri"]
+  }
+}

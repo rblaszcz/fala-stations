@@ -194,35 +194,6 @@
       "artworkURL": "https://cdn6.polskieradio.pl/cdn/dev/8bd82b67-d2f1-4a79-961c-b80506e45d27/img.jpeg"
     },
     {
-      "id": "pl-rmf-fm",
-      "name": "RMF FM",
-      "country": "PL",
-      "city": "Kraków",
-      "genres": [
-        "pop",
-        "hits"
-      ],
-      "homepage": "https://www.rmf.fm",
-      "artworkURL": "https://www.rmf.fm/assets/images/favicon/android-icon-192x192.png",
-      "accentHex": "#E6A800",
-      "streams": [
-        {
-          "url": "https://rs101-krk.rmfstream.pl/rmf_fm",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        },
-        {
-          "url": "https://rs201-krk.rmfstream.pl/RMFFM48",
-          "codec": "he-aac",
-          "bitrate": 48,
-          "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
       "id": "pl-rmf-classic",
       "name": "RMF Classic",
       "country": "PL",
@@ -244,35 +215,6 @@
         },
         {
           "url": "https://rs201-krk.rmfstream.pl/RMFCLASSIC48",
-          "codec": "he-aac",
-          "bitrate": 48,
-          "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-rmf-maxxx",
-      "name": "RMF MAXXX",
-      "country": "PL",
-      "city": "Kraków",
-      "genres": [
-        "pop",
-        "dance"
-      ],
-      "homepage": "https://www.rmfmaxx.pl",
-      "artworkURL": "https://www.rmfmaxx.pl/assets-22/images/favicons/apple-touch-icon.png",
-      "accentHex": "#E4007C",
-      "streams": [
-        {
-          "url": "https://rs101-krk.rmfstream.pl/rmf_maxxx",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        },
-        {
-          "url": "https://rs201-krk.rmfstream.pl/RMFMAXXX48",
           "codec": "he-aac",
           "bitrate": 48,
           "sampleRate": 44100,
@@ -305,182 +247,6 @@
           "codec": "he-aac",
           "bitrate": 64,
           "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-radio-zet",
-      "name": "Radio ZET",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "pop",
-        "news"
-      ],
-      "homepage": "https://www.radiozet.pl",
-      "artworkURL": "https://gfx.radiozet.pl/extension/radiozet/design/standard/images/favicon/apple-touch-icon.png",
-      "accentHex": "#E2001A",
-      "streams": [
-        {
-          "url": "https://zt.cdn.eurozet.pl/zet-tun.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-antyradio",
-      "name": "Antyradio",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "rock",
-        "metal"
-      ],
-      "homepage": "https://www.antyradio.pl",
-      "artworkURL": "https://gfx.antyradio.pl/design/antyradio/src/images/favicon/favicon_180x180.png",
-      "accentHex": "#2B2B2B",
-      "streams": [
-        {
-          "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
-          "codec": "aac",
-          "bitrate": 128,
-          "sampleRate": 48000,
-          "channels": 2
-        },
-        {
-          "url": "https://an.cdn.eurozet.pl/ant-waw.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-chillizet",
-      "name": "Chillizet",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "chill",
-        "jazz",
-        "soul"
-      ],
-      "homepage": "https://www.chillizet.pl",
-      "artworkURL": "https://gfx.chillizet.pl/extension/chillizet/design/standard/images/favicon/apple-touch-icon.png",
-      "accentHex": "#6C3FA0",
-      "streams": [
-        {
-          "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
-          "codec": "aac",
-          "bitrate": 128,
-          "sampleRate": 48000,
-          "channels": 2
-        },
-        {
-          "url": "https://ch.cdn.eurozet.pl/chi-net.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-meloradio",
-      "name": "Meloradio",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "pop",
-        "oldies"
-      ],
-      "homepage": "https://www.meloradio.pl",
-      "artworkURL": "https://gfx.meloradio.pl/extension/meloradio/design/standard/images/logo.png",
-      "accentHex": "#F28C28",
-      "streams": [
-        {
-          "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 48000,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-radio-plus",
-      "name": "Radio Plus",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "pop",
-        "oldies"
-      ],
-      "homepage": "https://www.radioplus.pl",
-      "artworkURL": "https://www.radioplus.pl/web-app-manifest-512x512.png",
-      "accentHex": "#1E6FB8",
-      "streams": [
-        {
-          "url": "https://pl02.cdn.eurozet.pl/plu-waw.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-eska",
-      "name": "Radio Eska",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "pop",
-        "dance"
-      ],
-      "homepage": "https://www.eska.pl",
-      "artworkURL": "https://www.eska.pl/web-app-manifest-512x512.png",
-      "accentHex": "#E6007E",
-      "streams": [
-        {
-          "url": "https://waw.ic.smcdn.pl/2380-1.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 48000,
-          "channels": 2
-        },
-        {
-          "url": "https://waw.ic.smcdn.pl/2380-1.aac",
-          "codec": "he-aac",
-          "bitrate": 64,
-          "sampleRate": 48000,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-vox-fm",
-      "name": "VOX FM",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "pop",
-        "polish hits"
-      ],
-      "homepage": "https://www.voxfm.pl",
-      "artworkURL": "https://www.voxfm.pl/web-app-manifest-512x512.png",
-      "accentHex": "#9B1B30",
-      "streams": [
-        {
-          "url": "https://waw.ic.smcdn.pl/3990-1.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 48000,
           "channels": 2
         }
       ]
@@ -532,28 +298,6 @@
           "codec": "aac",
           "bitrate": 192,
           "sampleRate": 48000,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-radio-5",
-      "name": "Radio 5",
-      "country": "PL",
-      "city": "Suwałki",
-      "genres": [
-        "pop",
-        "local"
-      ],
-      "homepage": "https://radio5.com.pl",
-      "artworkURL": "https://radio5.com.pl/wp-content/uploads/2021/01/logo_new5-200x200.png",
-      "accentHex": "#0F7B6C",
-      "streams": [
-        {
-          "url": "https://streaming.radio5.com.pl:8888/radio5suwalki",
-          "codec": "mp3",
-          "bitrate": 256,
-          "sampleRate": 44100,
           "channels": 2
         }
       ]
@@ -623,27 +367,6 @@
           "codec": "mp3",
           "bitrate": 128,
           "sampleRate": 48000,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-slaskie-radio",
-      "name": "Śląskie Radio",
-      "country": "PL",
-      "genres": [
-        "pop",
-        "oldies"
-      ],
-      "homepage": "https://slaskieradio.pl",
-      "artworkURL": "https://slaskieradio.pl/images/favicon/android-icon-192x192.webp",
-      "accentHex": "#2E7D32",
-      "streams": [
-        {
-          "url": "https://stream10.hosterion.pl:7032/;",
-          "codec": "mp3",
-          "bitrate": 320,
-          "sampleRate": 44100,
           "channels": 2
         }
       ]
@@ -784,7 +507,11 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "programSource": {
+        "type": "rai",
+        "channel": "Rai Radio 3"
+      }
     },
     {
       "id": "it-rai-radio-1",
@@ -806,7 +533,11 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "programSource": {
+        "type": "rai",
+        "channel": "Rai Radio 1"
+      }
     },
     {
       "id": "fr-fip",
@@ -1068,54 +799,6 @@
           "codec": "mp3",
           "bitrate": 192,
           "sampleRate": 48000,
-          "channels": 2
-        }
-      ]
-    },
-    {
-      "id": "pl-eska-rock",
-      "name": "Eska Rock",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "rock",
-        "alternative"
-      ],
-      "homepage": "https://www.eskarock.pl",
-      "streams": [
-        {
-          "url": "https://ic2.smcdn.pl/5380-1.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 48000,
-          "channels": 2
-        }
-      ],
-      "artworkURL": "https://www.eskarock.pl/web-app-manifest-512x512.png"
-    },
-    {
-      "id": "pl-rock-radio",
-      "name": "Rock Radio",
-      "country": "PL",
-      "city": "Warszawa",
-      "genres": [
-        "rock",
-        "classic rock"
-      ],
-      "homepage": "https://www.rockradio.pl",
-      "streams": [
-        {
-          "url": "https://radiostream.pl/tuba8-1.mp3",
-          "codec": "mp3",
-          "bitrate": 128,
-          "sampleRate": 44100,
-          "channels": 2
-        },
-        {
-          "url": "https://radiostream.pl/tuba8-1.aac",
-          "codec": "he-aac",
-          "bitrate": 64,
-          "sampleRate": 44100,
           "channels": 2
         }
       ]
@@ -1428,7 +1111,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://zachod.pl/wp-content/uploads/2022/03/cropped-zachod-ico-1700x1700-1-180x180.png"
     },
     {
       "id": "pl-radio-maryja",
@@ -1807,6 +1491,1702 @@
         }
       ],
       "artworkURL": "https://www.nts.live/android-chrome-512x512.png"
+    },
+    {
+      "id": "se-sr-p1",
+      "name": "Sveriges Radio P1",
+      "country": "SE",
+      "city": "Stockholm",
+      "genres": [
+        "talk",
+        "news",
+        "culture"
+      ],
+      "homepage": "https://www.sverigesradio.se/p1",
+      "programSource": {
+        "type": "sverigesradio",
+        "channel": 132
+      },
+      "streams": [
+        {
+          "url": "https://live1.sr.se/p1-aac-320",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://static-cdn.sr.se/images/132/4a5e66b7-c935-415d-a524-c060ea227de2.jpg?preset=api-default-square",
+      "accentHex": "#31A1BD"
+    },
+    {
+      "id": "se-sr-p2",
+      "name": "Sveriges Radio P2",
+      "country": "SE",
+      "city": "Stockholm",
+      "genres": [
+        "classical",
+        "jazz",
+        "world"
+      ],
+      "homepage": "https://www.sverigesradio.se/p2",
+      "programSource": {
+        "type": "sverigesradio",
+        "channel": 163
+      },
+      "streams": [
+        {
+          "url": "https://live1.sr.se/p2-aac-320",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://static-cdn.sr.se/images/163/684f7bac-3e2e-4a7a-969e-6892b70069d6.jpg?preset=api-default-square",
+      "accentHex": "#FF5A00"
+    },
+    {
+      "id": "se-sr-p3",
+      "name": "Sveriges Radio P3",
+      "country": "SE",
+      "city": "Stockholm",
+      "genres": [
+        "new music",
+        "talk"
+      ],
+      "homepage": "https://www.sverigesradio.se/p3",
+      "programSource": {
+        "type": "sverigesradio",
+        "channel": 164
+      },
+      "streams": [
+        {
+          "url": "https://live1.sr.se/p3-aac-320",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://static-cdn.sr.se/images/164/1adb95c9-cc4e-452f-b1ed-0602b3e15c46.jpg?preset=api-default-square",
+      "accentHex": "#19A972"
+    },
+    {
+      "id": "cz-cro-radiozurnal",
+      "name": "Český rozhlas Radiožurnál",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "news",
+        "talk"
+      ],
+      "homepage": "https://radiozurnal.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "radiozurnal"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/radiozurnal_high.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-cro-dvojka",
+      "name": "Český rozhlas Dvojka",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "talk",
+        "drama"
+      ],
+      "homepage": "https://dvojka.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "dvojka"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/dvojka_high.aac",
+          "codec": "aac",
+          "bitrate": 183,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-cro-vltava",
+      "name": "Český rozhlas Vltava",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "classical",
+        "culture",
+        "drama"
+      ],
+      "homepage": "https://vltava.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "vltava"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/vltava_high.aac",
+          "codec": "aac",
+          "bitrate": 142,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-cro-plus",
+      "name": "Český rozhlas Plus",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "talk",
+        "news"
+      ],
+      "homepage": "https://plus.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "plus"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/plus_high.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-cro-radio-wave",
+      "name": "Radio Wave",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "alternative",
+        "talk"
+      ],
+      "homepage": "https://wave.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "radiowave"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/radio_wave_high.aac",
+          "codec": "aac",
+          "bitrate": 185,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-cro-d-dur",
+      "name": "Český rozhlas D-dur",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://d-dur.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "d-dur"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/ddur_high.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-cro-jazz",
+      "name": "Český rozhlas Jazz",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://jazz.rozhlas.cz",
+      "programSource": {
+        "type": "rozhlas",
+        "station": "jazz"
+      },
+      "streams": [
+        {
+          "url": "https://rozhlas.stream/jazz_high.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "cz-radio-1",
+      "name": "Rádio 1",
+      "country": "CZ",
+      "city": "Praha",
+      "genres": [
+        "alternative",
+        "independent"
+      ],
+      "homepage": "https://www.radio1.cz",
+      "streams": [
+        {
+          "url": "https://icecast6.play.cz/radio1-128.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png"
+    },
+    {
+      "id": "at-oe1",
+      "name": "Ö1",
+      "country": "AT",
+      "city": "Wien",
+      "genres": [
+        "classical",
+        "culture",
+        "talk"
+      ],
+      "homepage": "https://oe1.orf.at",
+      "programSource": {
+        "type": "orf",
+        "station": "oe1"
+      },
+      "streams": [
+        {
+          "url": "https://orf-live.ors-shoutcast.at/oe1-q2a",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "at-fm4",
+      "name": "FM4",
+      "country": "AT",
+      "city": "Wien",
+      "genres": [
+        "alternative",
+        "electronic",
+        "talk"
+      ],
+      "homepage": "https://fm4.orf.at",
+      "programSource": {
+        "type": "orf",
+        "station": "fm4"
+      },
+      "streams": [
+        {
+          "url": "https://orf-live.ors-shoutcast.at/fm4-q2a",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://fm4.orf.at/icon-512.png"
+    },
+    {
+      "id": "at-oe1-campus",
+      "name": "Ö1 Campus",
+      "country": "AT",
+      "city": "Wien",
+      "genres": [
+        "student",
+        "talk"
+      ],
+      "homepage": "https://oe1.orf.at/campus",
+      "programSource": {
+        "type": "orf",
+        "station": "campus"
+      },
+      "streams": [
+        {
+          "url": "https://orf-live.ors-shoutcast.at/campus-q2a",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "at-radio-helsinki",
+      "name": "Radio Helsinki",
+      "country": "AT",
+      "city": "Graz",
+      "genres": [
+        "community",
+        "independent"
+      ],
+      "homepage": "https://helsinki.at",
+      "streams": [
+        {
+          "url": "https://live.helsinki.at:8088/live160.mp3",
+          "codec": "mp3",
+          "bitrate": 160,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://helsinki.at/wp-content/uploads/cropped-logo-ohr-180x180.png"
+    },
+    {
+      "id": "no-nrk-p2",
+      "name": "NRK P2",
+      "country": "NO",
+      "city": "Oslo",
+      "genres": [
+        "culture",
+        "talk",
+        "news"
+      ],
+      "homepage": "https://radio.nrk.no/direkte/p2",
+      "programSource": {
+        "type": "nrk",
+        "channel": "p2"
+      },
+      "streams": [
+        {
+          "url": "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p2",
+          "codec": "aac",
+          "bitrate": 160,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "no-nrk-p3",
+      "name": "NRK P3",
+      "country": "NO",
+      "city": "Trondheim",
+      "genres": [
+        "new music",
+        "talk"
+      ],
+      "homepage": "https://radio.nrk.no/direkte/p3",
+      "programSource": {
+        "type": "nrk",
+        "channel": "p3"
+      },
+      "streams": [
+        {
+          "url": "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p3",
+          "codec": "aac",
+          "bitrate": 160,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "no-nrk-p13",
+      "name": "NRK P13",
+      "country": "NO",
+      "city": "Oslo",
+      "genres": [
+        "rock",
+        "alternative"
+      ],
+      "homepage": "https://radio.nrk.no/direkte/p13",
+      "streams": [
+        {
+          "url": "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/p13",
+          "codec": "aac",
+          "bitrate": 160,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "no-nrk-klassisk",
+      "name": "NRK Klassisk",
+      "country": "NO",
+      "city": "Oslo",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://radio.nrk.no/direkte/klassisk",
+      "programSource": {
+        "type": "nrk",
+        "channel": "klassisk"
+      },
+      "streams": [
+        {
+          "url": "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/klassisk",
+          "codec": "aac",
+          "bitrate": 160,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "no-nrk-jazz",
+      "name": "NRK Jazz",
+      "country": "NO",
+      "city": "Oslo",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://radio.nrk.no/direkte/jazz",
+      "programSource": {
+        "type": "nrk",
+        "channel": "jazz"
+      },
+      "streams": [
+        {
+          "url": "https://lyd.nrk.no/icecast/aac/high/s0w7hwn47m/jazz",
+          "codec": "aac",
+          "bitrate": 160,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "no-radio-nova",
+      "name": "Radio Nova",
+      "country": "NO",
+      "city": "Oslo",
+      "genres": [
+        "student",
+        "alternative"
+      ],
+      "homepage": "https://radionova.no",
+      "streams": [
+        {
+          "url": "https://stream.radionova.no/mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://radionovastatic.blob.core.windows.net/static/tears/images/web-app-manifest-512x512.png"
+    },
+    {
+      "id": "nl-npo-radio-1",
+      "name": "NPO Radio 1",
+      "country": "NL",
+      "city": "Hilversum",
+      "genres": [
+        "news",
+        "talk"
+      ],
+      "homepage": "https://www.nporadio1.nl",
+      "programSource": {
+        "type": "npo",
+        "site": "nporadio1",
+        "channel": "npo-radio-1"
+      },
+      "streams": [
+        {
+          "url": "https://icecast.omroep.nl/radio1-bb-mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.nporadio1.nl/android-chrome-256x256.png"
+    },
+    {
+      "id": "nl-npo-3fm",
+      "name": "NPO 3FM",
+      "country": "NL",
+      "city": "Hilversum",
+      "genres": [
+        "alternative",
+        "new music"
+      ],
+      "homepage": "https://www.npo3fm.nl",
+      "programSource": {
+        "type": "npo",
+        "site": "npo3fm",
+        "channel": "npo-3fm"
+      },
+      "streams": [
+        {
+          "url": "https://icecast.omroep.nl/3fm-bb-mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.npo3fm.nl/android-chrome-256x256.png"
+    },
+    {
+      "id": "nl-npo-klassiek",
+      "name": "NPO Klassiek",
+      "country": "NL",
+      "city": "Hilversum",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.npoklassiek.nl",
+      "programSource": {
+        "type": "npo",
+        "site": "npoklassiek",
+        "channel": "npo-radio-4"
+      },
+      "streams": [
+        {
+          "url": "https://icecast.omroep.nl/radio4-bb-mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.npoklassiek.nl/android-chrome-512x512.png"
+    },
+    {
+      "id": "nl-concertzender",
+      "name": "Concertzender",
+      "country": "NL",
+      "city": "Utrecht",
+      "genres": [
+        "classical",
+        "jazz",
+        "world"
+      ],
+      "homepage": "https://www.concertzender.nl",
+      "streams": [
+        {
+          "url": "http://streams.greenhost.nl:8080/live",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.concertzender.nl/wp-content/uploads/2016/11/C-favicon-203x203.png"
+    },
+    {
+      "id": "nl-operator-radio",
+      "name": "Operator Radio",
+      "country": "NL",
+      "city": "Rotterdam",
+      "genres": [
+        "electronic",
+        "independent"
+      ],
+      "homepage": "https://operator-radio.com",
+      "streams": [
+        {
+          "url": "https://origin.streamnerd.nl/operator/operator/icecast.audio",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "it-rai-radio-2",
+      "name": "Rai Radio 2",
+      "country": "IT",
+      "city": "Roma",
+      "genres": [
+        "talk",
+        "new music"
+      ],
+      "homepage": "https://www.raiplaysound.it/radio2",
+      "programSource": {
+        "type": "rai",
+        "channel": "Rai Radio 2"
+      },
+      "streams": [
+        {
+          "url": "https://icestreaming.rai.it/2.mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "it-rai-radio-3-classica",
+      "name": "Rai Radio 3 Classica",
+      "country": "IT",
+      "city": "Roma",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.raiplaysound.it/radio3classica",
+      "programSource": {
+        "type": "rai",
+        "channel": "Rai Radio 3 Classica"
+      },
+      "streams": [
+        {
+          "url": "https://icestreaming.rai.it/5.mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "it-radio-popolare",
+      "name": "Radio Popolare",
+      "country": "IT",
+      "city": "Milano",
+      "genres": [
+        "talk",
+        "independent"
+      ],
+      "homepage": "https://www.radiopopolare.it",
+      "streams": [
+        {
+          "url": "https://livex.radiopopolare.it/radiopop2",
+          "codec": "aac",
+          "bitrate": 64,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.radiopopolare.it/icon.png?icon.43d1dm2_g8c_n.png"
+    },
+    {
+      "id": "us-kexp",
+      "name": "KEXP",
+      "country": "US",
+      "city": "Seattle",
+      "genres": [
+        "alternative",
+        "eclectic",
+        "live"
+      ],
+      "homepage": "https://www.kexp.org",
+      "programSource": {
+        "type": "kexp"
+      },
+      "streams": [
+        {
+          "url": "https://kexp.streamguys1.com/kexp160.aac",
+          "codec": "aac",
+          "bitrate": 160,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-wfmu",
+      "name": "WFMU",
+      "country": "US",
+      "city": "Jersey City",
+      "genres": [
+        "freeform",
+        "eclectic",
+        "independent"
+      ],
+      "homepage": "https://wfmu.org",
+      "streams": [
+        {
+          "url": "https://stream0.wfmu.org/freeform-high.aac",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-kcrw",
+      "name": "KCRW",
+      "country": "US",
+      "city": "Santa Monica",
+      "genres": [
+        "eclectic",
+        "talk"
+      ],
+      "homepage": "https://www.kcrw.com",
+      "streams": [
+        {
+          "url": "https://streams.kcrw.com/kcrw_aac",
+          "codec": "aac",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-kcrw-eclectic-24",
+      "name": "KCRW Eclectic 24",
+      "country": "US",
+      "city": "Santa Monica",
+      "genres": [
+        "eclectic",
+        "new music"
+      ],
+      "homepage": "https://www.kcrw.com",
+      "streams": [
+        {
+          "url": "https://streams.kcrw.com/e24_mp3",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-the-current",
+      "name": "The Current",
+      "country": "US",
+      "city": "Saint Paul",
+      "genres": [
+        "alternative",
+        "indie"
+      ],
+      "homepage": "https://www.thecurrent.org",
+      "streams": [
+        {
+          "url": "https://current.stream.publicradio.org/current.aac",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.thecurrent.org/icon-512.png"
+    },
+    {
+      "id": "us-wxpn",
+      "name": "WXPN",
+      "country": "US",
+      "city": "Philadelphia",
+      "genres": [
+        "eclectic",
+        "folk",
+        "rock"
+      ],
+      "homepage": "https://xpn.org",
+      "streams": [
+        {
+          "url": "https://wxpnhi.xpn.org/xpnhi",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-wwoz",
+      "name": "WWOZ",
+      "country": "US",
+      "city": "New Orleans",
+      "genres": [
+        "jazz",
+        "blues",
+        "soul"
+      ],
+      "homepage": "https://www.wwoz.org",
+      "streams": [
+        {
+          "url": "https://www.wwoz.org/listen/hi",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.wwoz.org/sites/default/files/favicons-bw/android-chrome-192x192.png"
+    },
+    {
+      "id": "us-wkcr",
+      "name": "WKCR",
+      "country": "US",
+      "city": "New York",
+      "genres": [
+        "jazz",
+        "classical",
+        "student"
+      ],
+      "homepage": "https://www.cc-seas.columbia.edu/wkcr/",
+      "streams": [
+        {
+          "url": "https://wkcr.streamguys1.com/live",
+          "codec": "mp3",
+          "bitrate": 160,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-jazz24",
+      "name": "Jazz24",
+      "country": "US",
+      "city": "Seattle",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://www.jazz24.org",
+      "streams": [
+        {
+          "url": "https://knkx-live-a.edge.audiocdn.com/6285_256k",
+          "codec": "aac",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.jazz24.org/apple-touch-icon.png"
+    },
+    {
+      "id": "us-wqxr",
+      "name": "WQXR",
+      "country": "US",
+      "city": "New York",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.wqxr.org",
+      "streams": [
+        {
+          "url": "https://stream.wqxr.org/wqxr",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-kalx",
+      "name": "KALX",
+      "country": "US",
+      "city": "Berkeley",
+      "genres": [
+        "student",
+        "freeform"
+      ],
+      "homepage": "https://www.kalx.berkeley.edu",
+      "streams": [
+        {
+          "url": "https://stream.kalx.berkeley.edu:8443/kalx-320.aac",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-dublab",
+      "name": "dublab",
+      "country": "US",
+      "city": "Los Angeles",
+      "genres": [
+        "eclectic",
+        "electronic",
+        "independent"
+      ],
+      "homepage": "https://www.dublab.com",
+      "streams": [
+        {
+          "url": "https://dublab.out.airtime.pro/dublab_a",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "us-somafm-groove-salad",
+      "name": "SomaFM Groove Salad",
+      "country": "US",
+      "city": "San Francisco",
+      "genres": [
+        "ambient",
+        "downtempo"
+      ],
+      "homepage": "https://somafm.com/groovesalad/",
+      "streams": [
+        {
+          "url": "https://ice5.somafm.com/groovesalad-256-mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://api.somafm.com/logos/512/groovesalad512.png"
+    },
+    {
+      "id": "us-somafm-drone-zone",
+      "name": "SomaFM Drone Zone",
+      "country": "US",
+      "city": "San Francisco",
+      "genres": [
+        "ambient"
+      ],
+      "homepage": "https://somafm.com/dronezone/",
+      "streams": [
+        {
+          "url": "https://ice5.somafm.com/dronezone-256-mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://api.somafm.com/logos/512/dronezone512.png"
+    },
+    {
+      "id": "us-somafm-sonic-universe",
+      "name": "SomaFM Sonic Universe",
+      "country": "US",
+      "city": "San Francisco",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://somafm.com/sonicuniverse/",
+      "streams": [
+        {
+          "url": "https://ice5.somafm.com/sonicuniverse-256-mp3",
+          "codec": "mp3",
+          "bitrate": 256,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://api.somafm.com/logos/512/sonicuniverse512.png"
+    },
+    {
+      "id": "ca-ancient-fm",
+      "name": "Ancient FM",
+      "country": "CA",
+      "genres": [
+        "early music",
+        "classical"
+      ],
+      "homepage": "https://ancientfm.com",
+      "streams": [
+        {
+          "url": "https://mediaserv73.live-streams.nl:18058/stream",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "gb-linn-jazz",
+      "name": "Linn Jazz",
+      "country": "GB",
+      "city": "Glasgow",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://www.linn.co.uk/linn-radio",
+      "streams": [
+        {
+          "url": "http://radio.linn.co.uk:8000/autodj",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png"
+    },
+    {
+      "id": "gb-linn-classical",
+      "name": "Linn Classical",
+      "country": "GB",
+      "city": "Glasgow",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.linn.co.uk/linn-radio",
+      "streams": [
+        {
+          "url": "http://radio.linn.co.uk:8004/autodj",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png"
+    },
+    {
+      "id": "gb-worldwide-fm",
+      "name": "Worldwide FM",
+      "country": "GB",
+      "city": "London",
+      "genres": [
+        "jazz",
+        "soul",
+        "world"
+      ],
+      "homepage": "https://www.worldwidefm.net",
+      "streams": [
+        {
+          "url": "https://worldwide-fm.radiocult.fm/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "gb-resonance-fm",
+      "name": "Resonance FM",
+      "country": "GB",
+      "city": "London",
+      "genres": [
+        "experimental",
+        "talk",
+        "community"
+      ],
+      "homepage": "https://www.resonancefm.com",
+      "streams": [
+        {
+          "url": "https://stream.resonance.fm/resonance",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "gb-noods-radio",
+      "name": "Noods Radio",
+      "country": "GB",
+      "city": "Bristol",
+      "genres": [
+        "eclectic",
+        "independent"
+      ],
+      "homepage": "https://noodsradio.com",
+      "streams": [
+        {
+          "url": "https://noods-radio.radiocult.fm/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://noodsradio.com/android-chrome-512x512.png"
+    },
+    {
+      "id": "de-bytefm",
+      "name": "ByteFM",
+      "country": "DE",
+      "city": "Hamburg",
+      "genres": [
+        "alternative",
+        "eclectic",
+        "independent"
+      ],
+      "homepage": "https://www.byte.fm",
+      "streams": [
+        {
+          "url": "https://bytefm.cast.addradio.de/bytefm/main/high/stream",
+          "codec": "mp3",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.byte.fm/static/favicon/android-chrome-512x512.png"
+    },
+    {
+      "id": "de-deutschlandfunk-nova",
+      "name": "Deutschlandfunk Nova",
+      "country": "DE",
+      "city": "Köln",
+      "genres": [
+        "talk",
+        "new music"
+      ],
+      "homepage": "https://www.deutschlandfunknova.de",
+      "streams": [
+        {
+          "url": "https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.deutschlandfunknova.de/android-chrome-256x256.png"
+    },
+    {
+      "id": "de-refuge-worldwide",
+      "name": "Refuge Worldwide",
+      "country": "DE",
+      "city": "Berlin",
+      "genres": [
+        "eclectic",
+        "community"
+      ],
+      "homepage": "https://refugeworldwide.com",
+      "streams": [
+        {
+          "url": "https://streaming.radio.co/s3699c5e49/listen",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://refugeworldwide.com/android-chrome-512x512.png"
+    },
+    {
+      "id": "fr-france-culture",
+      "name": "France Culture",
+      "country": "FR",
+      "city": "Paris",
+      "genres": [
+        "talk",
+        "culture"
+      ],
+      "homepage": "https://www.radiofrance.fr/franceculture",
+      "programSource": {
+        "type": "radiofrance",
+        "station": 5,
+        "player": "webrf_culture_player"
+      },
+      "streams": [
+        {
+          "url": "https://icecast.radiofrance.fr/franceculture-hifi.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "fr-fip-jazz",
+      "name": "FIP Jazz",
+      "country": "FR",
+      "city": "Paris",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://www.radiofrance.fr/fip/radio-jazz",
+      "programSource": {
+        "type": "radiofrance",
+        "station": 65,
+        "player": "webrf_fip_player"
+      },
+      "streams": [
+        {
+          "url": "https://icecast.radiofrance.fr/fipjazz-hifi.aac",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "fr-radio-meuh",
+      "name": "Radio Meuh",
+      "country": "FR",
+      "city": "La Clusaz",
+      "genres": [
+        "funk",
+        "soul",
+        "eclectic"
+      ],
+      "homepage": "https://www.radiomeuh.com",
+      "streams": [
+        {
+          "url": "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.radiomeuh.com/android-icon-192x192.png"
+    },
+    {
+      "id": "ch-radio-swiss-jazz",
+      "name": "Radio Swiss Jazz",
+      "country": "CH",
+      "city": "Bern",
+      "genres": [
+        "jazz",
+        "soul",
+        "blues"
+      ],
+      "homepage": "https://www.radioswissjazz.ch",
+      "streams": [
+        {
+          "url": "https://stream.srg-ssr.ch/srgssr/rsj/aac/192",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.radioswissjazz.ch/social-media/rsj-web.png"
+    },
+    {
+      "id": "ch-radio-swiss-classic",
+      "name": "Radio Swiss Classic",
+      "country": "CH",
+      "city": "Bern",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.radioswissclassic.ch",
+      "streams": [
+        {
+          "url": "https://stream.srg-ssr.ch/srgssr/rsc_de/aac/192",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.radioswissclassic.ch/social-media/rsc-web.png"
+    },
+    {
+      "id": "ch-srf-2-kultur",
+      "name": "Radio SRF 2 Kultur",
+      "country": "CH",
+      "city": "Basel",
+      "genres": [
+        "culture",
+        "classical",
+        "talk"
+      ],
+      "homepage": "https://www.srf.ch/radio-srf-2-kultur",
+      "streams": [
+        {
+          "url": "https://stream.srg-ssr.ch/srgssr/srf2/aac/192",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "ch-couleur-3",
+      "name": "Couleur 3",
+      "country": "CH",
+      "city": "Lausanne",
+      "genres": [
+        "alternative",
+        "new music"
+      ],
+      "homepage": "https://www.rts.ch/couleur3",
+      "streams": [
+        {
+          "url": "https://stream.srg-ssr.ch/srgssr/couleur3/aac/192",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "fi-rondo-classic-klasu",
+      "name": "Rondo Classic Klasu",
+      "country": "FI",
+      "city": "Helsinki",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.rondo.fi",
+      "streams": [
+        {
+          "url": "https://iradio.fi/klasu.flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://rondo.fi/wp-content/uploads/2018/02/cropped-RondoC-2-300x300.jpg"
+    },
+    {
+      "id": "fi-rondo-classic-klasu-pro",
+      "name": "Rondo Classic Klasu Pro",
+      "country": "FI",
+      "city": "Helsinki",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.rondo.fi",
+      "streams": [
+        {
+          "url": "https://iradio.fi/klasupro.flac",
+          "codec": "flac",
+          "sampleRate": 44100,
+          "bitDepth": 16,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://rondo.fi/wp-content/uploads/2018/02/cropped-RondoC-2-300x300.jpg"
+    },
+    {
+      "id": "fi-yle-klassinen",
+      "name": "Yle Klassinen",
+      "country": "FI",
+      "city": "Helsinki",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://areena.yle.fi",
+      "streams": [
+        {
+          "url": "https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "dk-dr-p2",
+      "name": "DR P2",
+      "country": "DK",
+      "city": "København",
+      "genres": [
+        "classical",
+        "jazz",
+        "culture"
+      ],
+      "homepage": "https://www.dr.dk/lyd/p2",
+      "streams": [
+        {
+          "url": "https://live-icy.dr.dk/A/A04H.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "dk-dr-p6-beat",
+      "name": "DR P6 Beat",
+      "country": "DK",
+      "city": "København",
+      "genres": [
+        "alternative",
+        "rock"
+      ],
+      "homepage": "https://www.dr.dk/lyd/p6beat",
+      "streams": [
+        {
+          "url": "https://drliveradio2.akamaized.net/hls/live/2118698/p6/playlist-320000.m3u8",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "dk-dr-p8-jazz",
+      "name": "DR P8 Jazz",
+      "country": "DK",
+      "city": "København",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://www.dr.dk/lyd/p8jazz",
+      "streams": [
+        {
+          "url": "https://drliveradio2.akamaized.net/hls/live/2118698/p8/playlist-320000.m3u8",
+          "codec": "aac",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pt-antena-2",
+      "name": "Antena 2",
+      "country": "PT",
+      "city": "Lisboa",
+      "genres": [
+        "classical",
+        "jazz",
+        "culture"
+      ],
+      "homepage": "https://antena2.rtp.pt",
+      "streams": [
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 256,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        {
+          "url": "https://radiocast.rtp.pt/antena280a.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "pt-antena-3",
+      "name": "Antena 3",
+      "country": "PT",
+      "city": "Lisboa",
+      "genres": [
+        "alternative",
+        "new music"
+      ],
+      "homepage": "https://antena3.rtp.pt",
+      "streams": [
+        {
+          "url": "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8",
+          "codec": "aac",
+          "bitrate": 175,
+          "sampleRate": 48000,
+          "channels": 2
+        },
+        {
+          "url": "https://radiocast.rtp.pt/antena380a.mp3",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "es-rne-radio-3",
+      "name": "Radio 3",
+      "country": "ES",
+      "city": "Madrid",
+      "genres": [
+        "alternative",
+        "eclectic"
+      ],
+      "homepage": "https://www.rtve.es/radio/radio3/",
+      "streams": [
+        {
+          "url": "https://dispatcher.rndfnk.com/crtve/rner3/main/mp3/high",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "es-rne-radio-clasica",
+      "name": "Radio Clásica",
+      "country": "ES",
+      "city": "Madrid",
+      "genres": [
+        "classical",
+        "jazz"
+      ],
+      "homepage": "https://www.rtve.es/radio/radioclasica/",
+      "streams": [
+        {
+          "url": "https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 48000,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "au-abc-classic",
+      "name": "ABC Classic",
+      "country": "AU",
+      "city": "Sydney",
+      "genres": [
+        "classical"
+      ],
+      "homepage": "https://www.abc.net.au/listen/classic",
+      "streams": [
+        {
+          "url": "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/masterhq.m3u8",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.abc.net.au/core-assets/classic/touchicon-classic.png"
+    },
+    {
+      "id": "au-abc-jazz",
+      "name": "ABC Jazz",
+      "country": "AU",
+      "city": "Sydney",
+      "genres": [
+        "jazz"
+      ],
+      "homepage": "https://www.abc.net.au/listen/jazz",
+      "streams": [
+        {
+          "url": "https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/masterhq.m3u8",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.abc.net.au/core-assets/jazz/touchicon-jazz.png"
+    },
+    {
+      "id": "au-triple-j",
+      "name": "triple j",
+      "country": "AU",
+      "city": "Sydney",
+      "genres": [
+        "alternative",
+        "new music"
+      ],
+      "homepage": "https://www.abc.net.au/triplej",
+      "streams": [
+        {
+          "url": "https://mediaserviceslive.akamaized.net/hls/live/2038308/triplejnsw/masterhq.m3u8",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://www.abc.net.au/core-assets/triplej/touchicon-triplej.png"
+    },
+    {
+      "id": "au-triple-r",
+      "name": "Triple R",
+      "country": "AU",
+      "city": "Melbourne",
+      "genres": [
+        "community",
+        "alternative",
+        "talk"
+      ],
+      "homepage": "https://www.rrr.org.au",
+      "streams": [
+        {
+          "url": "https://realtime.rrr.org.au/p1h",
+          "codec": "aac",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "be-kiosk-radio",
+      "name": "Kiosk Radio",
+      "country": "BE",
+      "city": "Bruxelles",
+      "genres": [
+        "electronic",
+        "jazz",
+        "community"
+      ],
+      "homepage": "https://kioskradio.com",
+      "streams": [
+        {
+          "url": "https://kioskradiobxl.out.airtime.pro/kioskradiobxl_b",
+          "codec": "aac",
+          "bitrate": 192,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
+    },
+    {
+      "id": "ua-20ft-radio",
+      "name": "20ft Radio",
+      "country": "UA",
+      "city": "Київ",
+      "genres": [
+        "electronic",
+        "community"
+      ],
+      "homepage": "https://www.20ftradio.net",
+      "streams": [
+        {
+          "url": "https://20ft-radio.radiocult.fm/stream",
+          "codec": "mp3",
+          "bitrate": 320,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ],
+      "artworkURL": "https://images.squarespace-cdn.com/content/v1/581c4615197aeaf96c67e33c/1592817101359-PZF10FN0W0MWY6XCMGYO/20ftlogowhite.png"
+    },
+    {
+      "id": "ps-radio-alhara",
+      "name": "Radio Alhara",
+      "country": "PS",
+      "city": "Bethlehem",
+      "genres": [
+        "eclectic",
+        "community"
+      ],
+      "homepage": "https://www.radioalhara.net",
+      "streams": [
+        {
+          "url": "https://stream.radioalhara.net/ra",
+          "codec": "mp3",
+          "bitrate": 128,
+          "sampleRate": 44100,
+          "channels": 2
+        }
+      ]
     }
   ]
 }

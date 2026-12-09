@@ -6,13 +6,19 @@ The station list of Fala, an internet radio app. The app downloads it once a day
 This repository holds addresses only. Streams, logos and schedules stay with the
 broadcasters and belong to them. To have a station corrected or removed, open an issue.
 
+## What belongs here
+
+Good music, conversation and interesting programmes: public, listener-supported, student,
+community and carefully curated stations, in the best sound they offer. Hit networks that
+live on advertising do not, however popular.
+
 ## How it stays current
 
 | When | What |
 |---|---|
-| a change to `stations.json` on `main` | its form is checked and it is published, with a version number that only grows |
+| a change to `stations.json` or `schedules.json` on `main` | their form is checked and the catalog is published, with a version number that only grows |
 | daily | every stream, logo and schedule is opened; `health.json` keeps the result. What has failed for three days goes to the issue "Broken addresses", and a pull request proposes new stream addresses |
-| Mondays | the issue "Stations to consider" lists popular and independent stations the catalog lacks |
+| Mondays | the issue "Stations to consider" lists public and independent stations the catalog lacks |
 
 Nothing from the public directory [radio-browser.info](https://www.radio-browser.info)
 enters the catalog without a person accepting it.
@@ -63,3 +69,24 @@ Python 3 and `ffprobe` (`brew install ffmpeg`).
 `id`, `name`, `country`, `genres` and `streams` are required. Never change an `id`:
 listeners' favourites refer to it. `programSource` names a schedule the app can read.
 `fala-asset:` logos are shipped inside the app.
+
+## Schedules
+
+`schedules.json` describes how to read a broadcaster's public schedule, if it is JSON. A
+station refers to it by name and fills in the names in braces: `{"type": "orf", "station": "oe1"}`.
+`tools/schedules.py` shows what each says now.
+
+| Field | |
+|---|---|
+| `url` | `{yyyy}`, `{MM}` and `{dd}` stand for today, in `timeZone` |
+| `entries` | the way to the programmes; several paths are joined |
+| `title`, `start` | required; for these and those below, the first path that finds something counts |
+| `end` or `duration` | without either, a programme lasts until the next one starts |
+| `hosts`, `image` | optional |
+| `imageURL` | the full address, where `{image}` stands for what `image` found |
+
+A path goes step by step, with dots between: a key, a place in a list (`0`), every item (`*`),
+or the items with a certain value (`[channel=Rai Radio 1]`). Times may be ISO 8601, seconds or
+milliseconds since 1970, `/Date(…)/`, or a time of day.
+
+The types `polskieradio`, `radiokampus`, `radiofrance`, `bbc` and `nts` are read by code in the app.

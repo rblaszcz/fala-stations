@@ -22,6 +22,7 @@ import urllib.request
 
 import discover_stations
 import find_stations
+import schedules
 
 DAYS = 3
 # More failures than this at once means the network here is at fault, not the stations.
@@ -29,7 +30,11 @@ OUTAGE = 0.4
 
 
 def schedule_url(source):
-    """None for a schedule that cannot be checked with a plain request."""
+    """None for a schedule that cannot be checked with a plain request. A described schedule
+    keeps its description, so that health.json has one name for it whatever the day."""
+    described = schedules.load()
+    if source["type"] in described:
+        return json.dumps(source, ensure_ascii=False, sort_keys=True)
     return {"polskieradio": "https://apipr.polskieradio.pl/api/schedule?Program={program}",
             "radiofrance": "https://api.radiofrance.fr/livemeta/live/{station}/{player}",
             "bbc": "https://rms.api.bbc.co.uk/v2/broadcasts/poll/{service}",
@@ -37,6 +42,9 @@ def schedule_url(source):
 
 
 def opens(kind, url):
+    source = schedules.expand(json.loads(url), schedules.load()) if url.startswith("{") else None
+    if source:
+        url = schedules.address(source)
     for _ in range(2):
         try:
             if kind == "stream":
@@ -46,7 +54,9 @@ def opens(kind, url):
             request = urllib.request.Request(url, headers={"User-Agent": find_stations.USER_AGENT})
             with urllib.request.urlopen(request, timeout=20) as response:
                 if kind == "schedule":
-                    if json.load(response):
+                    answer = json.load(response)
+                    # Answering is not enough: the programmes must be where the description says.
+                    if schedules.read(source, answer) if source else answer:
                         return True
                 elif response.headers.get("Content-Type", "").startswith("image/") and response.read(100):
                     return True
