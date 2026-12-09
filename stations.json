@@ -741,7 +741,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:193a773f8b7838f3?w=512&ch=1ef5365d1b1c7c1d"
     },
     {
       "id": "de-br-klassik",
@@ -1014,7 +1015,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://radioolsztyn.pl/wp-content/themes/ronew/img/icons/touch.png",
+      "accentHex": "#3288B2"
     },
     {
       "id": "pl-radio-opole",
@@ -1058,7 +1061,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioram.pl/android-chrome-512x512.png"
+      "artworkURL": "https://radioram.pl/android-chrome-512x512.png",
+      "accentHex": "#E0D801"
     },
     {
       "id": "pl-radio-wnet",
@@ -1078,7 +1082,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://wnet.fm/favicon.ico?favicon.0-pivthmyg~il.ico",
+      "accentHex": "#4B5563"
     },
     {
       "id": "pl-eska-rock",
@@ -1099,7 +1105,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.eskarock.pl/web-app-manifest-512x512.png"
+      "artworkURL": "https://www.eskarock.pl/web-app-manifest-512x512.png",
+      "accentHex": "#B4151B"
     },
     {
       "id": "pl-rock-radio",
@@ -1147,7 +1154,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioluz.pl/wp-content/themes/radio-luz/assets/icons/AppIcon_1024x1024.png?v=1"
+      "artworkURL": "https://radioluz.pl/wp-content/themes/radio-luz/assets/icons/AppIcon_1024x1024.png?v=1",
+      "accentHex": "#D04605"
     },
     {
       "id": "pl-radio-afera",
@@ -1196,7 +1204,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radiosar.pl/wp-content/uploads/2024/10/sar_512.png"
+      "artworkURL": "https://radiosar.pl/wp-content/uploads/2024/10/sar_512.png",
+      "accentHex": "#E09648"
     },
     {
       "id": "pl-pr-chopin",
@@ -1258,7 +1267,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radio.katowice.pl/android-chrome-256x256.png"
+      "artworkURL": "https://www.radio.katowice.pl/android-chrome-256x256.png",
+      "accentHex": "#BC1A2C"
     },
     {
       "id": "pl-radio-poznan",
@@ -1279,7 +1289,9 @@
           "sampleRate": 32000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://radiopoznan.fm/favicon/mstile-144x144.png",
+      "accentHex": "#0076D2"
     },
     {
       "id": "pl-radio-krakow",
@@ -1301,7 +1313,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radiokrakow.pl/frontend/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://radiokrakow.pl/frontend/favicon/android-chrome-512x512.png",
+      "accentHex": "#3E3766"
     },
     {
       "id": "pl-radio-wroclaw",
@@ -1323,7 +1336,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiowroclaw.pl/android-chrome-512x512.png"
+      "artworkURL": "https://www.radiowroclaw.pl/android-chrome-512x512.png",
+      "accentHex": "#C7282E"
     },
     {
       "id": "pl-radio-szczecin",
@@ -1352,7 +1366,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioszczecin.pl/assets/favicon/android-chrome-256x256.png"
+      "artworkURL": "https://radioszczecin.pl/assets/favicon/android-chrome-256x256.png",
+      "accentHex": "#045BA4"
     },
     {
       "id": "pl-radio-koszalin",
@@ -1437,7 +1452,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://zachod.pl/wp-content/uploads/2022/03/cropped-zachod-ico-1700x1700-1-180x180.png"
+      "artworkURL": "https://zachod.pl/wp-content/uploads/2022/03/cropped-zachod-ico-1700x1700-1-180x180.png",
+      "accentHex": "#E0554A"
     },
     {
       "id": "pl-radio-maryja",
@@ -1465,7 +1481,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiomaryja.pl/wp-content/uploads/2021/08/rm_logo_315-300x300-1.jpg"
+      "artworkURL": "https://www.radiomaryja.pl/wp-content/uploads/2021/08/rm_logo_315-300x300-1.jpg",
+      "accentHex": "#4B5563"
     },
     {
       "id": "pl-radio-akadera",
@@ -1525,7 +1542,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_one/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_one/blocks-colour_600x600.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-bbc-radio-2",
@@ -1564,7 +1582,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_two/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_two/blocks-colour_600x600.png",
+      "accentHex": "#E08029"
     },
     {
       "id": "gb-bbc-radio-3",
@@ -1604,7 +1623,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_three/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_three/blocks-colour_600x600.png",
+      "accentHex": "#D02E39"
     },
     {
       "id": "gb-bbc-radio-4",
@@ -1644,7 +1664,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_four/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_four/blocks-colour_600x600.png",
+      "accentHex": "#1156E0"
     },
     {
       "id": "gb-bbc-radio-5-live",
@@ -1684,7 +1705,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_five_live/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_five_live/blocks-colour_600x600.png",
+      "accentHex": "#14E0DB"
     },
     {
       "id": "gb-bbc-radio-6-music",
@@ -1724,7 +1746,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_6music/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_6music/blocks-colour_600x600.png",
+      "accentHex": "#14E02F"
     },
     {
       "id": "gb-bbc-world-service",
@@ -1763,7 +1786,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_world_service/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_world_service/blocks-colour_600x600.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-nts-1",
@@ -1789,7 +1813,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nts.live/android-chrome-512x512.png"
+      "artworkURL": "https://www.nts.live/android-chrome-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-nts-2",
@@ -1815,7 +1840,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nts.live/android-chrome-512x512.png"
+      "artworkURL": "https://www.nts.live/android-chrome-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "se-sr-p1",
@@ -2118,7 +2144,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png"
+      "artworkURL": "https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png",
+      "accentHex": "#E02228"
     },
     {
       "id": "at-oe1",
@@ -2169,7 +2196,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://fm4.orf.at/icon-512.png"
+      "artworkURL": "https://fm4.orf.at/icon-512.png",
+      "accentHex": "#E0CA00"
     },
     {
       "id": "at-oe1-campus",
@@ -2214,7 +2242,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://helsinki.at/wp-content/uploads/cropped-logo-ohr-180x180.png"
+      "artworkURL": "https://helsinki.at/wp-content/uploads/cropped-logo-ohr-180x180.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "no-nrk-p2",
@@ -2350,7 +2379,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radionovastatic.blob.core.windows.net/static/tears/images/web-app-manifest-512x512.png"
+      "artworkURL": "https://radionovastatic.blob.core.windows.net/static/tears/images/web-app-manifest-512x512.png",
+      "accentHex": "#DC1D24"
     },
     {
       "id": "nl-npo-radio-1",
@@ -2376,7 +2406,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nporadio1.nl/android-chrome-256x256.png"
+      "artworkURL": "https://www.nporadio1.nl/android-chrome-256x256.png",
+      "accentHex": "#043878"
     },
     {
       "id": "nl-npo-3fm",
@@ -2402,7 +2433,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.npo3fm.nl/android-chrome-256x256.png"
+      "artworkURL": "https://www.npo3fm.nl/android-chrome-256x256.png",
+      "accentHex": "#9BD026"
     },
     {
       "id": "nl-npo-klassiek",
@@ -2427,7 +2459,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.npoklassiek.nl/android-chrome-512x512.png"
+      "artworkURL": "https://www.npoklassiek.nl/android-chrome-512x512.png",
+      "accentHex": "#6C1C66"
     },
     {
       "id": "nl-concertzender",
@@ -2449,7 +2482,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.concertzender.nl/wp-content/uploads/2016/11/C-favicon-203x203.png"
+      "artworkURL": "https://www.concertzender.nl/wp-content/uploads/2016/11/C-favicon-203x203.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "nl-operator-radio",
@@ -2537,7 +2571,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiopopolare.it/icon.png?icon.43d1dm2_g8c_n.png"
+      "artworkURL": "https://www.radiopopolare.it/icon.png?icon.43d1dm2_g8c_n.png",
+      "accentHex": "#E0B403"
     },
     {
       "id": "us-kexp",
@@ -2561,7 +2596,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.kexp.org/static/assets/img/KEXP_ios_safari_152px.png",
+      "accentHex": "#E0A31D"
     },
     {
       "id": "us-wfmu",
@@ -2582,7 +2619,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://wfmu.org/images/wfmu_logo_94.gif",
+      "accentHex": "#E08804"
     },
     {
       "id": "us-kcrw",
@@ -2643,7 +2682,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.thecurrent.org/icon-512.png"
+      "artworkURL": "https://www.thecurrent.org/icon-512.png",
+      "accentHex": "#D73D39"
     },
     {
       "id": "us-wxpn",
@@ -2664,7 +2704,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://xpn.org/wp-content/themes/astra-child/assets/images/wxpnSq150.jpg",
+      "accentHex": "#CF711B"
     },
     {
       "id": "us-wwoz",
@@ -2686,7 +2728,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.wwoz.org/sites/default/files/favicons-bw/android-chrome-192x192.png"
+      "artworkURL": "https://www.wwoz.org/sites/default/files/favicons-bw/android-chrome-192x192.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-wkcr",
@@ -2727,7 +2770,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.jazz24.org/apple-touch-icon.png"
+      "artworkURL": "https://www.jazz24.org/apple-touch-icon.png",
+      "accentHex": "#3E9E89"
     },
     {
       "id": "us-wqxr",
@@ -2746,7 +2790,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://media.wnyc.org/i/500/500/c/80/1/wqxr_1_1.png",
+      "accentHex": "#03A5E0"
     },
     {
       "id": "us-kalx",
@@ -2788,7 +2834,12 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.dublab.com/assets/icons/apple-touch-icon-180x180.png"
+      "artworkURL": "https://www.dublab.com/assets/icons/apple-touch-icon-180x180.png",
+      "programSource": {
+        "type": "airtime",
+        "name": "dublab"
+      },
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-somafm-groove-salad",
@@ -2809,7 +2860,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/groovesalad512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/groovesalad512.png",
+      "accentHex": "#48A431"
     },
     {
       "id": "us-somafm-drone-zone",
@@ -2829,7 +2881,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/dronezone512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/dronezone512.png",
+      "accentHex": "#5F81B7"
     },
     {
       "id": "us-somafm-sonic-universe",
@@ -2849,7 +2902,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/sonicuniverse512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/sonicuniverse512.png",
+      "accentHex": "#AD602C"
     },
     {
       "id": "ca-ancient-fm",
@@ -2888,7 +2942,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png"
+      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-linn-classical",
@@ -2908,7 +2963,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png"
+      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-worldwide-fm",
@@ -2950,7 +3006,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.resonancefm.com/assets/logo-a79206a34394173ba3e41d66a3388f4c.png",
+      "accentHex": "#223B8E"
     },
     {
       "id": "gb-noods-radio",
@@ -2971,7 +3029,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://noodsradio.com/android-chrome-512x512.png"
+      "artworkURL": "https://noodsradio.com/android-chrome-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "de-bytefm",
@@ -2993,7 +3052,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.byte.fm/static/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://www.byte.fm/static/favicon/android-chrome-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "de-deutschlandfunk-nova",
@@ -3014,7 +3074,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.deutschlandfunknova.de/android-chrome-256x256.png"
+      "artworkURL": "https://www.deutschlandfunknova.de/android-chrome-256x256.png",
+      "accentHex": "#4DCA70"
     },
     {
       "id": "de-refuge-worldwide",
@@ -3035,7 +3096,12 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://refugeworldwide.com/android-chrome-512x512.png"
+      "artworkURL": "https://refugeworldwide.com/android-chrome-512x512.png",
+      "programSource": {
+        "type": "radioco",
+        "id": "s3699c5e49"
+      },
+      "accentHex": "#4B5563"
     },
     {
       "id": "fr-france-culture",
@@ -3084,7 +3150,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.radiofrance.fr/pikapi/images/2de59c50-9912-401e-9d1f-95a2f0b66567/600x600",
+      "accentHex": "#0D6E84"
     },
     {
       "id": "fr-radio-meuh",
@@ -3106,7 +3174,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiomeuh.com/android-icon-192x192.png"
+      "artworkURL": "https://www.radiomeuh.com/android-icon-192x192.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "ch-radio-swiss-jazz",
@@ -3128,7 +3197,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radioswissjazz.ch/social-media/rsj-web.png"
+      "artworkURL": "https://www.radioswissjazz.ch/social-media/rsj-web.png",
+      "accentHex": "#E0A425"
     },
     {
       "id": "ch-radio-swiss-classic",
@@ -3148,7 +3218,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radioswissclassic.ch/social-media/rsc-web.png"
+      "artworkURL": "https://www.radioswissclassic.ch/social-media/rsc-web.png",
+      "accentHex": "#13A5DF"
     },
     {
       "id": "ch-srf-2-kultur",
@@ -3189,7 +3260,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://img.rts.ch/articles/2020/image/9gpl81-26142286.image",
+      "accentHex": "#D365AB"
     },
     {
       "id": "fi-rondo-classic-klasu",
@@ -3209,7 +3282,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://rondo.fi/wp-content/uploads/2018/02/cropped-RondoC-2-300x300.jpg"
+      "artworkURL": "https://rondo.fi/wp-content/uploads/2018/02/cropped-RondoC-2-300x300.jpg",
+      "accentHex": "#E01514"
     },
     {
       "id": "fi-rondo-classic-klasu-pro",
@@ -3229,7 +3303,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://rondo.fi/wp-content/uploads/2018/02/cropped-RondoC-2-300x300.jpg"
+      "artworkURL": "https://rondo.fi/wp-content/uploads/2018/02/cropped-RondoC-2-300x300.jpg",
+      "accentHex": "#E01514"
     },
     {
       "id": "fi-yle-klassinen",
@@ -3423,7 +3498,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.abc.net.au/core-assets/classic/touchicon-classic.png"
+      "artworkURL": "https://www.abc.net.au/core-assets/classic/touchicon-classic.png",
+      "accentHex": "#24949B"
     },
     {
       "id": "au-abc-jazz",
@@ -3443,7 +3519,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.abc.net.au/core-assets/jazz/touchicon-jazz.png"
+      "artworkURL": "https://www.abc.net.au/core-assets/jazz/touchicon-jazz.png",
+      "accentHex": "#294B95"
     },
     {
       "id": "au-triple-j",
@@ -3464,7 +3541,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.abc.net.au/core-assets/triplej/touchicon-triplej.png"
+      "artworkURL": "https://www.abc.net.au/core-assets/triplej/touchicon-triplej.png",
+      "accentHex": "#E04035"
     },
     {
       "id": "au-triple-r",
@@ -3506,7 +3584,11 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "programSource": {
+        "type": "airtime",
+        "name": "kioskradiobxl"
+      }
     },
     {
       "id": "ua-20ft-radio",
@@ -3527,7 +3609,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://images.squarespace-cdn.com/content/v1/581c4615197aeaf96c67e33c/1592817101359-PZF10FN0W0MWY6XCMGYO/20ftlogowhite.png"
+      "artworkURL": "https://images.squarespace-cdn.com/content/v1/581c4615197aeaf96c67e33c/1592817101359-PZF10FN0W0MWY6XCMGYO/20ftlogowhite.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "ps-radio-alhara",
@@ -3547,7 +3630,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://radioalhara.net/img/radio-alhara-logo-512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "pl-zlote-przeboje",
@@ -3568,7 +3653,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://gfx.zloteprzeboje.pl/extension/zloteprzeboje/design/standard/images/favicon/apple-touch-icon.png"
+      "artworkURL": "https://gfx.zloteprzeboje.pl/extension/zloteprzeboje/design/standard/images/favicon/apple-touch-icon.png",
+      "accentHex": "#E03708"
     },
     {
       "id": "pl-rockserwis-fm",
@@ -3615,7 +3701,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radiopiekary.pl/wp-content/uploads/2022/09/cropped-RP-ICON-180x180.png"
+      "artworkURL": "https://radiopiekary.pl/wp-content/uploads/2022/09/cropped-RP-ICON-180x180.png",
+      "accentHex": "#DC2844"
     },
     {
       "id": "de-swr3",
@@ -3636,7 +3723,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.swr3.de/assets/swr3/icons/favicon-512.png"
+      "artworkURL": "https://www.swr3.de/assets/swr3/icons/favicon-512.png",
+      "accentHex": "#E00336"
     },
     {
       "id": "de-80s80s",
@@ -3657,7 +3745,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png"
+      "artworkURL": "https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png",
+      "accentHex": "#46BAC8"
     },
     {
       "id": "de-bayern-3",
@@ -3676,7 +3765,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:9a3626c8d062cfe8?w=512&ch=ac2da0803999b089",
+      "accentHex": "#95C11F"
     },
     {
       "id": "de-1live",
@@ -3697,7 +3788,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www1.wdr.de/radio/1live/resources/img/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://www1.wdr.de/radio/1live/resources/img/favicon/android-chrome-512x512.png",
+      "accentHex": "#E00388"
     },
     {
       "id": "de-radioeins",
@@ -3718,7 +3810,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png"
+      "artworkURL": "https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "de-ndr-2",
@@ -3737,7 +3830,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:b3a9e00d706b9919?w=512&ch=cc5af2649e307a77",
+      "accentHex": "#DC3721"
     },
     {
       "id": "de-ndr-info",
@@ -3757,7 +3852,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:414d3af92d0a069b?w=512&ch=1f12ddc334a4e999",
+      "accentHex": "#0D6EB1"
     },
     {
       "id": "de-wdr-5",
@@ -3784,7 +3881,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:af8b71e79cbac90e?w=512&ch=a46db623d8e4bae0",
+      "accentHex": "#4B5563"
     },
     {
       "id": "de-wdr-4",
@@ -3822,7 +3921,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:42506a410c462b23?w=512&ch=d2d73c490c6e2462",
+      "accentHex": "#032D66"
     },
     {
       "id": "de-bayern-2",
@@ -3843,7 +3944,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.br.de/static/img/bereich/radio/bayern2/b2_favicon.png?version=2"
+      "artworkURL": "https://www.br.de/static/img/bereich/radio/bayern2/b2_favicon.png?version=2",
+      "accentHex": "#E06003"
     },
     {
       "id": "de-antenne-bayern",
@@ -3863,7 +3965,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.antenne.de/logos/station-antenne-bayern/android-chrome-512x512.png"
+      "artworkURL": "https://www.antenne.de/logos/station-antenne-bayern/android-chrome-512x512.png",
+      "accentHex": "#E0BD1D"
     },
     {
       "id": "de-sunshine-live",
@@ -3884,7 +3987,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://upload.sunshine-live.de/production/static/1796397978446/icons/icon_512.fmRwc30M41g.png"
+      "artworkURL": "https://upload.sunshine-live.de/production/static/1796397978446/icons/icon_512.fmRwc30M41g.png",
+      "accentHex": "#C9384F"
     },
     {
       "id": "de-technobase-fm",
@@ -3904,7 +4008,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.technobase.fm/media/icons/tb/apple-touch-icon.png"
+      "artworkURL": "https://www.technobase.fm/media/icons/tb/apple-touch-icon.png",
+      "accentHex": "#E0B92A"
     },
     {
       "id": "de-hit-radio-ffh",
@@ -3924,7 +4029,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.ffh.de/apple-touch-icon.png"
+      "artworkURL": "https://www.ffh.de/apple-touch-icon.png",
+      "accentHex": "#7EAF06"
     },
     {
       "id": "fr-rtl",
@@ -3945,7 +4051,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.rtl.fr/android-icon-192x192.png"
+      "artworkURL": "https://www.rtl.fr/android-icon-192x192.png",
+      "accentHex": "#E0041E"
     },
     {
       "id": "fr-franceinfo",
@@ -3970,7 +4077,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.franceinfo.fr/assets/common/images/pwa/android/android-launchericon-512-512-19c57f40.png"
+      "artworkURL": "https://www.franceinfo.fr/assets/common/images/pwa/android/android-launchericon-512-512-19c57f40.png",
+      "accentHex": "#E0AD05"
     },
     {
       "id": "fr-rmc",
@@ -3991,7 +4099,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://rmc.bfmtv.com/apple-icon-228x228.png"
+      "artworkURL": "https://rmc.bfmtv.com/apple-icon-228x228.png",
+      "accentHex": "#DB0336"
     },
     {
       "id": "fr-europe-1",
@@ -4045,7 +4154,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png"
+      "artworkURL": "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png",
+      "accentHex": "#264294"
     },
     {
       "id": "fr-fun-radio",
@@ -4066,7 +4176,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.funradio.fr/android-icon-192x192.png"
+      "artworkURL": "https://www.funradio.fr/android-icon-192x192.png",
+      "accentHex": "#044DE0"
     },
     {
       "id": "fr-rfm",
@@ -4113,7 +4224,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://skyrock.fm/images/icon-512x512.png"
+      "artworkURL": "https://skyrock.fm/images/icon-512x512.png",
+      "accentHex": "#E00837"
     },
     {
       "id": "fr-europe-2",
@@ -4161,7 +4273,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.rtl2.fr/android-icon-192x192.png"
+      "artworkURL": "https://www.rtl2.fr/android-icon-192x192.png",
+      "accentHex": "#E00F1C"
     },
     {
       "id": "fr-cherie-fm",
@@ -4200,7 +4313,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nrj.fr/uploads/assets/nrj/icons/android-icon-192x192.png"
+      "artworkURL": "https://www.nrj.fr/uploads/assets/nrj/icons/android-icon-192x192.png",
+      "accentHex": "#DF121E"
     },
     {
       "id": "fr-radio-classique",
@@ -4220,7 +4334,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radioclassique.fr/wp-content/themes/radioclassique/favicons/android-chrome-512x512.png"
+      "artworkURL": "https://www.radioclassique.fr/wp-content/themes/radioclassique/favicons/android-chrome-512x512.png",
+      "accentHex": "#BC2529"
     },
     {
       "id": "fr-oui-fm",
@@ -4239,7 +4354,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://images.lesindesradios.fr/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/oui-fm/images/logo_KoooUByHla.png",
+      "accentHex": "#D43041"
     },
     {
       "id": "gb-capital",
@@ -4260,7 +4377,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png"
+      "artworkURL": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png",
+      "accentHex": "#2C63E0"
     },
     {
       "id": "gb-lbc",
@@ -4281,7 +4399,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.lbc.co.uk/apple-touch-icon.png"
+      "artworkURL": "https://www.lbc.co.uk/apple-touch-icon.png",
+      "accentHex": "#E0242B"
     },
     {
       "id": "gb-classic-fm",
@@ -4301,7 +4420,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.classicfm.com/assets_v4r/classic/img/favicon-196x196.png"
+      "artworkURL": "https://www.classicfm.com/assets_v4r/classic/img/favicon-196x196.png",
+      "accentHex": "#BA0D23"
     },
     {
       "id": "gb-talksport",
@@ -4322,7 +4442,8 @@
           "channels": 1
         }
       ],
-      "artworkURL": "https://talksport.com/wp-content/uploads/2026/03/talkSPORT-Favicon.png?strip=all&w=180"
+      "artworkURL": "https://talksport.com/wp-content/uploads/2026/03/talkSPORT-Favicon.png?strip=all&w=180",
+      "accentHex": "#E0D80B"
     },
     {
       "id": "gb-gold",
@@ -4342,7 +4463,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.goldradio.com/assets_v4r/gold/img/favicon-196x196.png"
+      "artworkURL": "https://www.goldradio.com/assets_v4r/gold/img/favicon-196x196.png",
+      "accentHex": "#E0AD00"
     },
     {
       "id": "gb-heart-80s",
@@ -4362,7 +4484,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+      "accentHex": "#E0042E"
     },
     {
       "id": "gb-heart",
@@ -4382,7 +4506,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png"
+      "artworkURL": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+      "accentHex": "#E0042E"
     },
     {
       "id": "gb-radio-caroline",
@@ -4409,7 +4534,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiocaroline.co.uk/images/logo_for_fb.jpg"
+      "artworkURL": "https://www.radiocaroline.co.uk/images/logo_for_fb.jpg",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-radio-x",
@@ -4437,7 +4563,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png"
+      "artworkURL": "https://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
+      "accentHex": "#5F943E"
     },
     {
       "id": "gb-smooth-radio",
@@ -4465,7 +4592,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png"
+      "artworkURL": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
+      "accentHex": "#8C10DA"
     },
     {
       "id": "gb-bbc-radio-4-extra",
@@ -4497,7 +4625,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_four_extra/blocks-colour_600x600.png"
+      "artworkURL": "https://sounds.files.bbci.co.uk/3.12.0/networks/bbc_radio_four_extra/blocks-colour_600x600.png",
+      "accentHex": "#1659E0"
     },
     {
       "id": "it-radio-24",
@@ -4518,7 +4647,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/android-chrome-512x512.png"
+      "artworkURL": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/android-chrome-512x512.png",
+      "accentHex": "#6FC232"
     },
     {
       "id": "it-radio-italia",
@@ -4539,7 +4669,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radioitalia.it/images/apple-icon-180x180.png"
+      "artworkURL": "https://www.radioitalia.it/images/apple-icon-180x180.png",
+      "accentHex": "#DE9B3D"
     },
     {
       "id": "it-radio-kiss-kiss",
@@ -4559,7 +4690,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png"
+      "artworkURL": "https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png",
+      "accentHex": "#2EA1CF"
     },
     {
       "id": "it-virgin-radio-italy",
@@ -4579,7 +4711,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/0/0?r=92873db5b51c58c53e485f9ef80fd289"
+      "artworkURL": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/0/0?r=92873db5b51c58c53e485f9ef80fd289",
+      "accentHex": "#E03624"
     },
     {
       "id": "it-radio-deejay",
@@ -4657,7 +4790,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://media.rds.it/web/web-site/footer/logo-square.png"
+      "artworkURL": "https://media.rds.it/web/web-site/footer/logo-square.png",
+      "accentHex": "#B53830"
     },
     {
       "id": "it-radio-capital",
@@ -4743,7 +4877,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucmFkaW9tb250ZWNhcmxvLm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNS9jcm9wcGVkLWZhdmljb25fMS0xLnBuZw/-/0/0?r=073a79d0fa661589553336655a8ac844"
+      "artworkURL": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucmFkaW9tb250ZWNhcmxvLm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNS9jcm9wcGVkLWZhdmljb25fMS0xLnBuZw/-/0/0?r=073a79d0fa661589553336655a8ac844",
+      "accentHex": "#364766"
     },
     {
       "id": "it-m2o",
@@ -4764,7 +4899,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://cdn.gelestatic.it/m2o/sites/2/2022/01/cropped-M2O-LOGO-JPG-180x180.jpg"
+      "artworkURL": "https://cdn.gelestatic.it/m2o/sites/2/2022/01/cropped-M2O-LOGO-JPG-180x180.jpg",
+      "accentHex": "#4B5563"
     },
     {
       "id": "es-cadena-100",
@@ -4784,7 +4920,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.cadena100.es/estaticos/favicon-512x512.png"
+      "artworkURL": "https://www.cadena100.es/estaticos/favicon-512x512.png",
+      "accentHex": "#E01B77"
     },
     {
       "id": "es-cadena-ser",
@@ -4805,7 +4942,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://cadenaser.com/resizer/v2/https%3A%2F%2Fcadenaser00.epimg.net%2Festaticos%2Frecursosgraficos%2Fimg%2Fapp%2Fser_512.png?auth=e3af4addb5171e37ffc5233ea46b4f03b9c3140a571e62274229ad65902610fd&quality=70&width=512&height=512&smart=true"
+      "artworkURL": "https://cadenaser.com/resizer/v2/https%3A%2F%2Fcadenaser00.epimg.net%2Festaticos%2Frecursosgraficos%2Fimg%2Fapp%2Fser_512.png?auth=e3af4addb5171e37ffc5233ea46b4f03b9c3140a571e62274229ad65902610fd&quality=70&width=512&height=512&smart=true",
+      "accentHex": "#384266"
     },
     {
       "id": "es-cope",
@@ -4826,7 +4964,8 @@
           "channels": 1
         }
       ],
-      "artworkURL": "https://www.cope.es/estaticos/favicon-512x512.png"
+      "artworkURL": "https://www.cope.es/estaticos/favicon-512x512.png",
+      "accentHex": "#2857E0"
     },
     {
       "id": "es-los40-classic",
@@ -4846,7 +4985,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://los40.com/resizer/v2/https%3A%2F%2Flos40es00.epimg.net%2Festaticos%2Frecursosgraficos%2Fv1%2Fimg%2Fapp%2Flos40_512.png?auth=c8d3b7ab9ee280c843a6d46c682027cac38eec79d7dce0566833c93cc40b8acb&quality=70&width=512&height=512&smart=true"
+      "artworkURL": "https://los40.com/resizer/v2/https%3A%2F%2Flos40es00.epimg.net%2Festaticos%2Frecursosgraficos%2Fv1%2Fimg%2Fapp%2Flos40_512.png?auth=c8d3b7ab9ee280c843a6d46c682027cac38eec79d7dce0566833c93cc40b8acb&quality=70&width=512&height=512&smart=true",
+      "accentHex": "#D0812D"
     },
     {
       "id": "es-cadena-dial",
@@ -4867,7 +5007,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.cadenadial.com/wp-content/uploads/2024/03/cropped-512x512_favicon_dial-180x180.png"
+      "artworkURL": "https://www.cadenadial.com/wp-content/uploads/2024/03/cropped-512x512_favicon_dial-180x180.png",
+      "accentHex": "#008B5A"
     },
     {
       "id": "es-rockfm",
@@ -4887,7 +5028,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.rockfm.fm/estaticos/favicon-512x512.png"
+      "artworkURL": "https://www.rockfm.fm/estaticos/favicon-512x512.png",
+      "accentHex": "#165A91"
     },
     {
       "id": "es-kiss-fm",
@@ -4985,7 +5127,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.rac1.cat/apple-touch-icon-152x152.png",
+      "accentHex": "#CF0914"
     },
     {
       "id": "pt-rfm",
@@ -5050,7 +5194,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/Antena1_positivo_vert_RGB.png",
+      "accentHex": "#E03638"
     },
     {
       "id": "pt-m80",
@@ -5098,7 +5244,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://observador.pt/wp-content/themes/observador-child/assets/build/img/icons/icon-512x512.png"
+      "artworkURL": "https://observador.pt/wp-content/themes/observador-child/assets/build/img/icons/icon-512x512.png",
+      "accentHex": "#58A1D7"
     },
     {
       "id": "cz-radio-kiss",
@@ -5118,7 +5265,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.kiss.cz/assets/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://www.kiss.cz/assets/favicon/android-chrome-512x512.png",
+      "accentHex": "#E02027"
     },
     {
       "id": "cz-radio-beat",
@@ -5144,7 +5292,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.radiobeat.cz/img/logo@2x.png",
+      "accentHex": "#E03442"
     },
     {
       "id": "cz-country-radio",
@@ -5164,7 +5314,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.countryradio.cz/assets/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://www.countryradio.cz/assets/favicon/android-chrome-512x512.png",
+      "accentHex": "#E0BE20"
     },
     {
       "id": "cz-evropa-2",
@@ -5192,7 +5343,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://m.actve.net/e2/favicon/apple-touch-icon.png"
+      "artworkURL": "https://m.actve.net/e2/favicon/apple-touch-icon.png",
+      "accentHex": "#E03430"
     },
     {
       "id": "cz-frekvence-1",
@@ -5219,7 +5371,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.frekvence1.cz/img/favicons/android-chrome-192x192.png?v=jw63ApEelG"
+      "artworkURL": "https://www.frekvence1.cz/img/favicons/android-chrome-192x192.png?v=jw63ApEelG",
+      "accentHex": "#E0C500"
     },
     {
       "id": "cz-radio-blanik",
@@ -5247,7 +5400,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioblanik.cz/design/favicons/apple-icon-180x180.png"
+      "artworkURL": "https://radioblanik.cz/design/favicons/apple-icon-180x180.png",
+      "accentHex": "#D63E3A"
     },
     {
       "id": "ua-radio-nv",
@@ -5288,7 +5442,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.hitfm.ua/static/img/HitFM_App_avatar_300x300.webp"
+      "artworkURL": "https://www.hitfm.ua/static/img/HitFM_App_avatar_300x300.webp",
+      "accentHex": "#E0201D"
     },
     {
       "id": "ua-kiss-fm",
@@ -5316,7 +5471,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.kissfm.ua/static/img/kissicon-app.webp"
+      "artworkURL": "https://www.kissfm.ua/static/img/kissicon-app.webp",
+      "accentHex": "#4B5563"
     },
     {
       "id": "ua-lux-fm",
@@ -5336,7 +5492,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://lux.fm/assets/img/home-screens/homescreen512.png"
+      "artworkURL": "https://lux.fm/assets/img/home-screens/homescreen512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "ua-radio-roks",
@@ -5387,7 +5544,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://oe3.orf.at/apple-touch-icon.png"
+      "artworkURL": "https://oe3.orf.at/apple-touch-icon.png",
+      "accentHex": "#E01334"
     },
     {
       "id": "at-radio-wien",
@@ -5458,7 +5616,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radio886.at/android-chrome-512x512.png"
+      "artworkURL": "https://radio886.at/android-chrome-512x512.png",
+      "accentHex": "#E0C403"
     },
     {
       "id": "at-superfly",
@@ -5592,7 +5751,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radioswisspop.ch/social-media/rsp-web.png"
+      "artworkURL": "https://www.radioswisspop.ch/social-media/rsp-web.png",
+      "accentHex": "#E02470"
     },
     {
       "id": "ch-rts-la-premiere",
@@ -5613,7 +5773,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.rts.ch/hbv7/static/images/apps/info/appicon_512.png"
+      "artworkURL": "https://img.rts.ch/articles/2020/image/4kb71i-26142305.image",
+      "accentHex": "#D34B4E"
     },
     {
       "id": "be-studio-brussel",
@@ -5805,7 +5966,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nporadio2.nl/android-chrome-256x256.png"
+      "artworkURL": "https://www.nporadio2.nl/android-chrome-256x256.png",
+      "accentHex": "#DA1D22"
     },
     {
       "id": "nl-radio-538",
@@ -5826,7 +5988,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.538.nl/icons/icon-512x512.png"
+      "artworkURL": "https://www.538.nl/icons/icon-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "nl-qmusic",
@@ -5884,7 +6047,7 @@
       "homepage": "https://www.radioveronica.nl/",
       "streams": [
         {
-          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA.mp3",
           "codec": "mp3",
           "bitrate": 128,
           "sampleRate": 44100,
@@ -5910,7 +6073,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radio10.nl/icons/icon-512x512.png"
+      "artworkURL": "https://www.radio10.nl/icons/icon-512x512.png",
+      "accentHex": "#0ECE73"
     },
     {
       "id": "nl-npo-radio-5",
@@ -5943,7 +6107,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nporadio5.nl/android-chrome-256x256.png"
+      "artworkURL": "https://www.nporadio5.nl/android-chrome-256x256.png",
+      "accentHex": "#E0A63D"
     },
     {
       "id": "nl-kink",
@@ -5964,7 +6129,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://kink.nl/static/android-chrome-512x512.png"
+      "artworkURL": "https://kink.nl/static/android-chrome-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "nl-bnr-nieuwsradio",
@@ -6011,7 +6177,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://2ptqdc73ga5k.b-cdn.net/w_320,h_320,q_85/44u2e6owci2l-slam-default-header-mobile.png",
+      "accentHex": "#E00468"
     },
     {
       "id": "nl-sublime",
@@ -6031,7 +6199,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5",
+      "accentHex": "#4B5563"
     },
     {
       "id": "dk-dr-p3",
@@ -6250,7 +6420,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.lydenavradio.no/img/android-chrome-512x512.png"
+      "artworkURL": "https://www.lydenavradio.no/img/android-chrome-512x512.png",
+      "accentHex": "#DE911D"
     },
     {
       "id": "no-nrk-p1",
@@ -6334,7 +6505,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Suomipop_2560x2560.jpg?itok=PbwAfqXn",
+      "accentHex": "#093EE0"
     },
     {
       "id": "fi-ylex",
@@ -6372,7 +6545,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/RadioRock_2560x2560.jpg?itok=-t2L8AEt",
+      "accentHex": "#E00343"
     },
     {
       "id": "fi-yle-radio-1",
@@ -6421,7 +6596,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.newstalk.com/i/apple-touch-icon.png?v=7"
+      "artworkURL": "https://www.newstalk.com/i/apple-touch-icon.png?v=7",
+      "accentHex": "#DD004B"
     },
     {
       "id": "ie-rte-radio-1",
@@ -6476,7 +6652,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.todayfm.com/i/apple-touch-icon.png?v=6"
+      "artworkURL": "https://www.todayfm.com/i/apple-touch-icon.png?v=6",
+      "accentHex": "#E0B022"
     },
     {
       "id": "ie-rte-lyric-fm",
@@ -6591,7 +6768,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/secretagent512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/secretagent512.png",
+      "accentHex": "#9C2425"
     },
     {
       "id": "us-somafm-indie-pop-rocks",
@@ -6611,7 +6789,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/indiepop512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/indiepop512.png",
+      "accentHex": "#463873"
     },
     {
       "id": "us-somafm-underground-80s",
@@ -6639,7 +6818,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/u80s512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/u80s512.png",
+      "accentHex": "#802E6E"
     },
     {
       "id": "us-classic-vinyl-hd",
@@ -6659,7 +6839,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://icecast.walmradio.com:8443/classic.jpg",
+      "accentHex": "#E02124"
     },
     {
       "id": "us-yourclassical-relax",
@@ -6679,7 +6861,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.yourclassical.org/android-chrome-512x512.png"
+      "artworkURL": "https://www.yourclassical.org/android-chrome-512x512.png",
+      "accentHex": "#83CE55"
     },
     {
       "id": "us-bassdrive",
@@ -6719,7 +6902,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://frisky.fm/images/icons/icon-512x512.png"
+      "artworkURL": "https://frisky.fm/images/icons/icon-512x512.png",
+      "accentHex": "#E0258A"
     },
     {
       "id": "ca-cbc-radio-one-toronto",
@@ -6747,7 +6931,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-apple-touch-60@3x-beta.png"
+      "artworkURL": "https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-apple-touch-60@3x-beta.png",
+      "accentHex": "#17839E"
     },
     {
       "id": "ca-ici-premiere-montreal",
@@ -6768,7 +6953,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://ici.radio-canada.ca/ohdio/assets/pwa/cbcradcan/android-chrome-icon-512x512.png"
+      "artworkURL": "https://ici.radio-canada.ca/ohdio/assets/pwa/cbcradcan/android-chrome-icon-512x512.png",
+      "accentHex": "#DE0C0C"
     },
     {
       "id": "au-abc-newsradio",
@@ -6787,7 +6973,9 @@
           "sampleRate": 44100,
           "channels": 1
         }
-      ]
+      ],
+      "artworkURL": "https://live-production.wcms.abc-cdn.net.au/21b0d1767efbf09b96ab726650be17f3",
+      "accentHex": "#255CE0"
     },
     {
       "id": "au-abc-radio-national",
@@ -6808,7 +6996,8 @@
           "channels": 1
         }
       ],
-      "artworkURL": "https://www.abc.net.au/core-assets/radionational/touchicon-rn.png"
+      "artworkURL": "https://www.abc.net.au/core-assets/radionational/touchicon-rn.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "au-pbs-106-7",
@@ -6836,7 +7025,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.pbsfm.org.au/sites/default/files/pbs-logo-stacked-col-2014.gif"
+      "artworkURL": "https://www.pbsfm.org.au/sites/default/files/pbs-logo-stacked-col-2014.gif",
+      "accentHex": "#E02930"
     },
     {
       "id": "sk-radio-expres",
@@ -6876,7 +7066,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radiomelody.sk/favicon.png?v4"
+      "artworkURL": "https://www.radiomelody.sk/favicon.png?v4",
+      "accentHex": "#4B5563"
     },
     {
       "id": "sk-radio-slovensko",
@@ -6904,7 +7095,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://slovensko.stvr.sk/web-app-manifest-512x512.png"
+      "artworkURL": "https://slovensko.stvr.sk/web-app-manifest-512x512.png",
+      "accentHex": "#A81F2D"
     },
     {
       "id": "sk-fun-radio",
@@ -6925,7 +7117,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.funradio.sk/assets/img/funradio-ikona.png"
+      "artworkURL": "https://www.funradio.sk/assets/img/funradio-ikona.png",
+      "accentHex": "#E0037C"
     },
     {
       "id": "sk-radio-fm",
@@ -6965,7 +7158,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/apple-icon-180x180.png?v=2"
+      "artworkURL": "https://retroradio.hu/wp-content/themes/retroradio/assets/dist/img/favicon/apple-icon-180x180.png?v=2",
+      "accentHex": "#CE2339"
     },
     {
       "id": "hu-klubradio",
@@ -6985,7 +7179,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png",
+      "accentHex": "#DF6D00"
     },
     {
       "id": "hu-radio-1",
@@ -7006,7 +7202,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radio1.hu/template/radio1/assets/img/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://radio1.hu/template/radio1/assets/img/favicon/android-chrome-512x512.png",
+      "accentHex": "#49B6AE"
     },
     {
       "id": "hu-tilos-radio",
@@ -7027,7 +7224,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://tilos.hu/tilos_logo.png"
+      "artworkURL": "https://tilos.hu/tilos_logo.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "de-fluxfm-chillhop",
@@ -7048,7 +7246,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png"
+      "artworkURL": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png",
+      "accentHex": "#E0C900"
     },
     {
       "id": "de-fluxfm",
@@ -7069,7 +7268,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png"
+      "artworkURL": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png",
+      "accentHex": "#E0C900"
     },
     {
       "id": "us-code-radio",
@@ -7089,7 +7289,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://cdn.freecodecamp.org/universal/favicons/apple-touch-icon.png"
+      "artworkURL": "https://cdn.freecodecamp.org/universal/favicons/apple-touch-icon.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-nts-low-key",
@@ -7169,7 +7370,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://laut.fm/assets/images/touch-icons/android-chrome-256x256.png"
+      "artworkURL": "https://laut.fm/assets/images/touch-icons/android-chrome-256x256.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "de-reyfm-lofi",
@@ -7189,7 +7391,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://rey.fm/icons/icon-512.png"
+      "artworkURL": "https://rey.fm/icons/icon-512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-nightride-fm",
@@ -7209,7 +7412,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://nightride.fm/android-chrome-512x512.png"
+      "artworkURL": "https://nightride.fm/android-chrome-512x512.png",
+      "accentHex": "#E02A5E"
     },
     {
       "id": "us-nightride-fm-chillsynth",
@@ -7229,7 +7433,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://nightride.fm/android-chrome-512x512.png"
+      "artworkURL": "https://nightride.fm/android-chrome-512x512.png",
+      "accentHex": "#E02A5E"
     },
     {
       "id": "jp-nightwave-plaza",
@@ -7250,7 +7455,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://plaza.one/icons/android-chrome-512x512.png?v=2208042"
+      "artworkURL": "https://plaza.one/icons/android-chrome-512x512.png?v=2208042",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-poolsuite-fm",
@@ -7291,7 +7497,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/fluid512.jpg"
+      "artworkURL": "https://api.somafm.com/logos/512/fluid512.jpg",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-somafm-lush",
@@ -7312,7 +7519,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/lush512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/lush512.png",
+      "accentHex": "#CA8B29"
     },
     {
       "id": "us-radio-paradise-mellow-mix",
@@ -7347,7 +7555,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png"
+      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png",
+      "accentHex": "#C59334"
     },
     {
       "id": "es-los40",
@@ -7387,7 +7596,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://ukr.radio/android-chrome-512x512.png",
+      "accentHex": "#E0264C"
     },
     {
       "id": "ua-radio-kultura",
@@ -7514,7 +7725,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://jb-radio.net/sites/all/themes/radio4b/favicon.ico"
+      "artworkURL": "https://jb-radio.net/sites/all/themes/radio4b/favicon.ico",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-radio-paradise-rock-mix",
@@ -7548,7 +7760,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png"
+      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png",
+      "accentHex": "#C59334"
     },
     {
       "id": "us-radio-paradise-global-mix",
@@ -7583,7 +7796,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png"
+      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png",
+      "accentHex": "#C59334"
     },
     {
       "id": "nl-pure-classix",
@@ -7631,7 +7845,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.radio-calico.com/wp-content/uploads/2023/12/xmas-200-1.png"
+      "artworkURL": "https://www.radio-calico.com/wp-content/uploads/2023/12/xmas-200-1.png",
+      "accentHex": "#A31724"
     },
     {
       "id": "gb-60-north-radio",
@@ -7652,7 +7867,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://60north.radio/wp-content/uploads/2025/06/cropped-60n-radio-app-icon-600x600-1-1-180x180.png"
+      "artworkURL": "https://60north.radio/wp-content/uploads/2025/06/cropped-60n-radio-app-icon-600x600-1-1-180x180.png",
+      "accentHex": "#CC5414"
     },
     {
       "id": "au-highway-61",
@@ -7674,7 +7890,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.highway61internetradio.com/app-icons/icon-512.png?v=1794583510"
+      "artworkURL": "https://www.highway61internetradio.com/app-icons/icon-512.png?v=1794583510",
+      "accentHex": "#AE1818"
     },
     {
       "id": "fr-cinemix",
@@ -7740,7 +7957,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png"
+      "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "it-venice-classic-radio",
@@ -7766,7 +7984,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://veniceclassicradio.eu/play/wp-content/uploads/sites/2/2026/04/logo_VCR-auditorium-_square-2048-512x512.png",
+      "accentHex": "#056893"
     },
     {
       "id": "ca-radio-blues-flac",
@@ -7785,7 +8005,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://bluesflac.com/wp-content/uploads/2019/11/skull.png"
+      "artworkURL": "https://bluesflac.com/wp-content/uploads/2019/11/skull.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "co-alr-jazz-radio",
@@ -7805,7 +8026,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.abacolibros.com/wp-content/uploads/2020/03/cropped-incon-180x180.png"
+      "artworkURL": "https://www.abacolibros.com/wp-content/uploads/2020/03/cropped-incon-180x180.png",
+      "accentHex": "#2C2C75"
     },
     {
       "id": "gb-linn-radio",
@@ -7825,7 +8047,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png"
+      "artworkURL": "https://small.linncdn.com/website/responsive/images/icons/linn-icon-x540.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-soho-radio",
@@ -7846,7 +8069,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://sohoradio.com/wp-content/themes/sohoradio-2025-06/build/images/favicons/sohoradio-180x180.jpg"
+      "artworkURL": "https://sohoradio.com/wp-content/themes/sohoradio-2025-06/build/images/favicons/sohoradio-180x180.jpg",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-netil-radio",
@@ -7867,7 +8091,12 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://netilradio.com/icons/icon-512x512.png?v=f5b304c8d9d923c4d75cee6c491428d2"
+      "artworkURL": "https://netilradio.com/icons/icon-512x512.png?v=f5b304c8d9d923c4d75cee6c491428d2",
+      "programSource": {
+        "type": "airtime",
+        "name": "netilradio"
+      },
+      "accentHex": "#0471E0"
     },
     {
       "id": "gb-rinse-fm",
@@ -7888,7 +8117,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.rinse.fm/favicon/apple-touch-icon.png"
+      "artworkURL": "https://www.rinse.fm/favicon/apple-touch-icon.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-kool-fm",
@@ -7909,7 +8139,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.rinse.fm/favicon/apple-touch-icon.png"
+      "artworkURL": "https://www.rinse.fm/favicon/apple-touch-icon.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "gb-jazz-london-radio",
@@ -7949,7 +8180,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.onejazz.net/wp-content/uploads/2024/04/oj-favicon-300x300.png"
+      "artworkURL": "https://www.onejazz.net/wp-content/uploads/2024/04/oj-favicon-300x300.png",
+      "accentHex": "#E04422"
     },
     {
       "id": "gb-kiss",
@@ -7989,7 +8221,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.tsfjazz.com/themes/custom/tsfjazz/images/pwa/512x512.png"
+      "artworkURL": "https://www.tsfjazz.com/themes/custom/tsfjazz/images/pwa/512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "fr-radio-nova",
@@ -8011,7 +8244,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.nova.fr/assets/img/cropped-favicon-4-t-540x540.png"
+      "artworkURL": "https://www.nova.fr/assets/img/cropped-favicon-4-t-540x540.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "fr-le-mellotron",
@@ -8040,7 +8274,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://cdn.prod.website-files.com/62288d6c9e6c33efb4e67d74/622895c09e6c33d606e6e822_Icone-webclip.png"
+      "artworkURL": "https://cdn.prod.website-files.com/62288d6c9e6c33efb4e67d74/622895c09e6c33d606e6e822_Icone-webclip.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "fr-frequence3",
@@ -8067,7 +8302,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.frequence3.com/icones/logo-512x.png"
+      "artworkURL": "https://www.frequence3.com/icones/logo-512x.png",
+      "accentHex": "#E0B23F"
     },
     {
       "id": "fr-nolife-radio",
@@ -8126,7 +8362,12 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://backstage.cashmereradio.com/wp-content/themes/cashmereradio/icons/android-icon-192x192.png"
+      "artworkURL": "https://backstage.cashmereradio.com/wp-content/themes/cashmereradio/icons/android-icon-192x192.png",
+      "programSource": {
+        "type": "airtime",
+        "name": "cashmereradio"
+      },
+      "accentHex": "#8B7014"
     },
     {
       "id": "de-zappa-stream-radio",
@@ -8173,7 +8414,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://cafedelmar.com/icon-512x512.png"
+      "artworkURL": "https://cafedelmar.com/icon-512x512.png",
+      "accentHex": "#333D72"
     },
     {
       "id": "es-ibiza-global-radio",
@@ -8193,7 +8435,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.ibizaglobalradio.com/dist/img/favicon/android-chrome-512x512.png"
+      "artworkURL": "https://www.ibizaglobalradio.com/dist/img/favicon/android-chrome-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "pt-renascenca",
@@ -8220,7 +8463,9 @@
           "sampleRate": 22050,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://rrsite-images.azureedge.net/favicon/apple-touch-icon.png",
+      "accentHex": "#0469E0"
     },
     {
       "id": "nl-intense-radio",
@@ -8245,7 +8490,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg",
+      "accentHex": "#B67126"
     },
     {
       "id": "nl-intergalactic-fm",
@@ -8385,7 +8632,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://9128.live/pwa-512.png"
+      "artworkURL": "https://9128.live/pwa-512.png",
+      "accentHex": "#459F98"
     },
     {
       "id": "us-ambient-sleeping-pill",
@@ -8404,7 +8652,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://ambientsleepingpill.com/icon/180.png"
+      "artworkURL": "https://ambientsleepingpill.com/icon/180.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-rainwave",
@@ -8423,7 +8672,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://rainwave.cc/static/images4/ios/1024.png"
+      "artworkURL": "https://rainwave.cc/static/images4/ios/1024.png",
+      "accentHex": "#1F89D1"
     },
     {
       "id": "us-rainwave-chiptune",
@@ -8443,7 +8693,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://rainwave.cc/static/images4/ios/1024.png"
+      "artworkURL": "https://rainwave.cc/static/images4/ios/1024.png",
+      "accentHex": "#1F89D1"
     },
     {
       "id": "us-wfuv",
@@ -8505,7 +8756,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://kxci.org/wp-content/themes/kxci-2017/assets/img/favicons/apple-icon-180x180.png"
+      "artworkURL": "https://kxci.org/wp-content/themes/kxci-2017/assets/img/favicons/apple-icon-180x180.png",
+      "accentHex": "#46B3C6"
     },
     {
       "id": "us-wpvm",
@@ -8532,7 +8784,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://wpvmfm.org/wp-content/uploads/2021/01/WPVM-LOGO-152-x-152.jpg",
+      "accentHex": "#DB2E35"
     },
     {
       "id": "us-asheville-fm",
@@ -8553,7 +8807,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://ashevillefm.org/wp-content/uploads/2016/11/cropped-asheville-fm-logo2-180x180.jpg"
+      "artworkURL": "https://ashevillefm.org/wp-content/uploads/2016/11/cropped-asheville-fm-logo2-180x180.jpg",
+      "accentHex": "#E0C11A"
     },
     {
       "id": "us-koto",
@@ -8593,7 +8848,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.wrti.org/apple-touch-icon.png"
+      "artworkURL": "https://www.wrti.org/apple-touch-icon.png",
+      "accentHex": "#060669"
     },
     {
       "id": "us-wrti-classical",
@@ -8613,7 +8869,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.wrti.org/apple-touch-icon.png"
+      "artworkURL": "https://www.wrti.org/apple-touch-icon.png",
+      "accentHex": "#060669"
     },
     {
       "id": "us-wcpe-the-classical-station",
@@ -8640,7 +8897,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://theclassicalstation.org/wp-content/themes/nmc_classicalstation/favicon.png"
+      "artworkURL": "https://theclassicalstation.org/wp-content/themes/nmc_classicalstation/favicon.png",
+      "accentHex": "#316A86"
     },
     {
       "id": "us-wcrb",
@@ -8660,7 +8918,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.classicalwcrb.org/apple-touch-icon.png"
+      "artworkURL": "https://www.classicalwcrb.org/apple-touch-icon.png",
+      "accentHex": "#038092"
     },
     {
       "id": "us-weta-classical",
@@ -8680,7 +8939,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://weta.org/themes/custom/weta/favicons/android-chrome-512x512.png"
+      "artworkURL": "https://weta.org/themes/custom/weta/favicons/android-chrome-512x512.png",
+      "accentHex": "#E02235"
     },
     {
       "id": "us-all-classical-radio",
@@ -8700,7 +8960,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://acp-website.s3.us-west-2.amazonaws.com/uploads/2023/08/cropped-acr-square-1200-180x180.png"
+      "artworkURL": "https://acp-website.s3.us-west-2.amazonaws.com/uploads/2023/08/cropped-acr-square-1200-180x180.png",
+      "accentHex": "#E04041"
     },
     {
       "id": "us-organlive",
@@ -8740,7 +9001,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png"
+      "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-wbgo",
@@ -8760,7 +9022,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.wbgo.org/apple-touch-icon.png"
+      "artworkURL": "https://www.wbgo.org/apple-touch-icon.png",
+      "accentHex": "#0851E0"
     },
     {
       "id": "us-kcsm-jazz",
@@ -8825,7 +9088,9 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://icecast.walmradio.com:8443/jazz.jpg",
+      "accentHex": "#E00622"
     },
     {
       "id": "us-the-jazz-groove",
@@ -8844,7 +9109,9 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://assets.jazzgroove.org/logo-circle-white1-no-org.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "us-wbur",
@@ -8872,7 +9139,8 @@
           "channels": 1
         }
       ],
-      "artworkURL": "https://static.wbur.org/images/wbur-logo/icon-512.png"
+      "artworkURL": "https://static.wbur.org/images/wbur-logo/icon-512.png",
+      "accentHex": "#E0BE01"
     },
     {
       "id": "us-wnyc",
@@ -8899,7 +9167,9 @@
           "sampleRate": 32000,
           "channels": 2
         }
-      ]
+      ],
+      "artworkURL": "https://media.wnyc.org/i/300/300/c/80/1/wnyc_square_logo.png",
+      "accentHex": "#DF2341"
     },
     {
       "id": "us-kqed",
@@ -9007,7 +9277,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://aw.bff.fm/assets/favicons/apple-touch-icon/d59257b71b2555397520753bc349890b785ca5d5.png"
+      "artworkURL": "https://aw.bff.fm/assets/favicons/apple-touch-icon/d59257b71b2555397520753bc349890b785ca5d5.png",
+      "accentHex": "#E07B83"
     },
     {
       "id": "us-somafm-def-con",
@@ -9034,7 +9305,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/defcon512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/defcon512.png",
+      "accentHex": "#C71A77"
     },
     {
       "id": "us-somafm-illinois-street-lounge",
@@ -9054,7 +9326,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/illstreet512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/illstreet512.png",
+      "accentHex": "#65B4E0"
     },
     {
       "id": "us-somafm-suburbs-of-goa",
@@ -9075,7 +9348,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/suburbsofgoa512.png"
+      "artworkURL": "https://api.somafm.com/logos/512/suburbsofgoa512.png",
+      "accentHex": "#DABA18"
     },
     {
       "id": "us-somafm-groove-salad-classic",
@@ -9096,7 +9370,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.somafm.com/logos/512/gsclassic512.jpg"
+      "artworkURL": "https://api.somafm.com/logos/512/gsclassic512.jpg",
+      "accentHex": "#5AAB52"
     },
     {
       "id": "us-radio-paradise-serenity",
@@ -9116,7 +9391,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png"
+      "artworkURL": "https://radioparadise.com/android-chrome-512x512.png",
+      "accentHex": "#C59334"
     },
     {
       "id": "ca-ckua",
@@ -9144,7 +9420,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://ckua.com/wp-content/themes/ckua/assets/img/browser-icons/android-icon-192x192.png"
+      "artworkURL": "https://ckua.com/wp-content/themes/ckua/assets/img/browser-icons/android-icon-192x192.png",
+      "accentHex": "#DEB500"
     },
     {
       "id": "ca-cbc-music-toronto",
@@ -9172,7 +9449,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://www.cbc.ca/a/apple-touch-icon.png"
+      "artworkURL": "https://www.cbc.ca/a/apple-touch-icon.png",
+      "accentHex": "#4B5563"
     },
     {
       "id": "ca-ckut",
@@ -9193,7 +9471,12 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://ckut.ca/wp-content/uploads/2023/02/cropped-ckut-favicon-180x180.png"
+      "artworkURL": "https://ckut.ca/wp-content/uploads/2023/02/cropped-ckut-favicon-180x180.png",
+      "programSource": {
+        "type": "airtime",
+        "name": "ckut"
+      },
+      "accentHex": "#4B5563"
     },
     {
       "id": "ca-ciut",
@@ -9214,7 +9497,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://ciut.fm/wp-content/uploads/2025/04/cropped-hi-res-square-logo-180x180.png"
+      "artworkURL": "https://ciut.fm/wp-content/uploads/2025/04/cropped-hi-res-square-logo-180x180.png",
+      "accentHex": "#5491B9"
     }
   ]
 }

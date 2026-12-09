@@ -1,0 +1,49 @@
+name: Suggest a station
+description: A radio station for the catalog
+title: "Station: "
+labels: [station]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. A person looks at every suggestion before it enters the catalog.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: stream
+    attributes:
+      label: Stream address
+      description: The address the station itself offers, in the best quality.
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: Two letters, for example PL.
+    validations:
+      required: true
+  - type: input
+    id: city
+    attributes:
+      label: City
+  - type: input
+    id: genres
+    attributes:
+      label: Genres
+  - type: input
+    id: homepage
+    attributes:
+      label: Website
+  - type: input
+    id: logo
+    attributes:
+      label: Logo address
+      description: A square picture on the station's own website.
+  - type: input
+    id: schedule
+    attributes:
+      label: Schedule address

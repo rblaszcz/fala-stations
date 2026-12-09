@@ -65,5 +65,23 @@
     "start": "start_time",
     "hosts": "host_names.*",
     "image": ["program_image_uri", "image_uri"]
+  },
+  "airtime": {
+    "url": "https://{name}.airtime.pro/api/live-info-v2?timezone=UTC",
+    "timeZone": "UTC",
+    "entries": ["shows.current", "shows.next.*"],
+    "title": "name",
+    "start": "starts",
+    "end": "ends",
+    "image": "image_path"
+  },
+  "radioco": {
+    "url": "https://public.radio.co/stations/{id}/embed/schedule",
+    "timeZone": "UTC",
+    "entries": "data.*",
+    "title": ["playlist.title", "playlist.name"],
+    "start": "start",
+    "end": "end",
+    "image": "playlist.artwork"
   }
 }

@@ -26,7 +26,7 @@ import urllib.request
 
 CATALOG = "stations.json"
 USER_AGENT = "Mozilla/5.0 (Macintosh) station-catalog-tool/0.1"
-MIN_SIDE = 180
+MIN_SIDE = 140
 MANIFEST_GUESSES = ["/manifest.webmanifest", "/site.webmanifest", "/manifest.json"]
 
 

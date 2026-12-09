@@ -4,7 +4,7 @@ The station list of Fala, an internet radio app. The app downloads it once a day
 <https://rblaszcz.github.io/fala-stations/v1/stations.json>.
 
 This repository holds addresses only. Streams, logos and schedules stay with the
-broadcasters and belong to them. To have a station corrected or removed, open an issue.
+broadcasters and belong to them. To suggest a station, or to have one corrected or removed, [open an issue](https://github.com/rblaszcz/fala-stations/issues/new/choose).
 
 ## What belongs here
 
@@ -29,6 +29,7 @@ enters the catalog without a person accepting it.
 tools/find_stations.py --name kampus --country PL          # look
 tools/find_stations.py --name kampus --country PL --write  # add, with the measured format
 tools/find_logos.py --only pl-radio-kampus --write         # its logo (macOS)
+tools/find_accents.py --write                              # the colour of its logo
 tools/validate.py
 ```
 
