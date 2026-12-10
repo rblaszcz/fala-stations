@@ -1,6 +1,13 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "failing": {
+    "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5": {
+      "kind": "logo",
+      "stations": [
+        "nl-sublime"
+      ],
+      "since": "2026-12-10"
+    },
     "https://an.cdn.eurozet.pl/ant-waw.mp3": {
       "kind": "stream",
       "stations": [
@@ -50,6 +57,62 @@
       ],
       "since": "2026-12-09"
     },
+    "https://radiocast.rtp.pt/antena380a.mp3": {
+      "kind": "stream",
+      "stations": [
+        "pt-antena-3"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8": {
+      "kind": "stream",
+      "stations": [
+        "pt-radio-comercial"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://stream-icy.bauermedia.pt/m80.aac": {
+      "kind": "stream",
+      "stations": [
+        "pt-m80"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://stream-icy.bauermedia.pt/m80.mp3": {
+      "kind": "stream",
+      "stations": [
+        "pt-m80"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://streaming-live-app.rtp.pt/liveradio/antena180a/playlist.m3u8": {
+      "kind": "stream",
+      "stations": [
+        "pt-antena-1"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8": {
+      "kind": "stream",
+      "stations": [
+        "pt-antena-1"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8": {
+      "kind": "stream",
+      "stations": [
+        "pt-antena-3"
+      ],
+      "since": "2026-12-10"
+    },
+    "https://wnet.fm/favicon.ico?favicon.0-pivthmyg~il.ico": {
+      "kind": "logo",
+      "stations": [
+        "pl-radio-wnet"
+      ],
+      "since": "2026-12-10"
+    },
     "https://www.countryradio.cz/assets/favicon/android-chrome-512x512.png": {
       "kind": "logo",
       "stations": [
@@ -82,13 +145,6 @@
       "kind": "logo",
       "stations": [
         "cz-radio-1"
-      ],
-      "since": "2026-12-09"
-    },
-    "https://www.radiocaroline.co.uk/images/logo_for_fb.jpg": {
-      "kind": "logo",
-      "stations": [
-        "gb-radio-caroline"
       ],
       "since": "2026-12-09"
     }
@@ -134,6 +190,7 @@
     "http://vcr1gra.ondastreaming.eu/stream2",
     "http://wbur-sc.streamguys.com/wbur.aac",
     "https://20ft-radio.radiocult.fm/stream",
+    "https://2ptqdc73ga5k.b-cdn.net/w_320,h_320,q_85/44u2e6owci2l-slam-default-header-mobile.png",
     "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8",
     "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8",
     "https://60north.radio/wp-content/uploads/2025/06/cropped-60n-radio-app-icon-600x600-1-1-180x180.png",
@@ -147,6 +204,12 @@
     "https://ais-sa8.cdnstream1.com/3629_128.mp3",
     "https://allclassical.streamguys1.com/ac96k",
     "https://ambientsleepingpill.com/icon/180.png",
+    "https://api.ardmediathek.de/image-service/images/urn:ard:image:193a773f8b7838f3?w=512&ch=1ef5365d1b1c7c1d",
+    "https://api.ardmediathek.de/image-service/images/urn:ard:image:414d3af92d0a069b?w=512&ch=1f12ddc334a4e999",
+    "https://api.ardmediathek.de/image-service/images/urn:ard:image:42506a410c462b23?w=512&ch=d2d73c490c6e2462",
+    "https://api.ardmediathek.de/image-service/images/urn:ard:image:9a3626c8d062cfe8?w=512&ch=ac2da0803999b089",
+    "https://api.ardmediathek.de/image-service/images/urn:ard:image:af8b71e79cbac90e?w=512&ch=a46db623d8e4bae0",
+    "https://api.ardmediathek.de/image-service/images/urn:ard:image:b3a9e00d706b9919?w=512&ch=cc5af2649e307a77",
     "https://api.radiofrance.fr/livemeta/live/1/webrf_inter_player",
     "https://api.radiofrance.fr/livemeta/live/2/webrf_info_player",
     "https://api.radiofrance.fr/livemeta/live/4/webrf_musique_player",
@@ -166,6 +229,8 @@
     "https://api.somafm.com/logos/512/suburbsofgoa512.png",
     "https://api.somafm.com/logos/512/u80s512.png",
     "https://apipr.polskieradio.pl/api/schedule?Program=1",
+    "https://apipr.polskieradio.pl/api/schedule?Program=10",
+    "https://apipr.polskieradio.pl/api/schedule?Program=11",
     "https://apipr.polskieradio.pl/api/schedule?Program=2",
     "https://apipr.polskieradio.pl/api/schedule?Program=3",
     "https://apipr.polskieradio.pl/api/schedule?Program=4",
@@ -194,6 +259,7 @@
     "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d320000.norewind.m3u8",
     "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d96000.norewind.m3u8",
     "https://ashevillefm.org/wp-content/uploads/2016/11/cropped-asheville-fm-logo2-180x180.jpg",
+    "https://assets.jazzgroove.org/logo-circle-white1-no-org.png",
     "https://atres-live.ondacero.es/live/ondacero/bitrate_1.m3u8",
     "https://aud-stream-radiorock.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8",
     "https://aud-stream-suomipop.nm-elemental.nelonenmedia.fi/playlist-256000.m3u8",
@@ -327,7 +393,9 @@
     "https://icecast.vrtcdn.be/stubru-mid.mp3",
     "https://icecast.vrtcdn.be/stubru.aac",
     "https://icecast.walmradio.com:8443/classic",
+    "https://icecast.walmradio.com:8443/classic.jpg",
     "https://icecast.walmradio.com:8443/jazz",
+    "https://icecast.walmradio.com:8443/jazz.jpg",
     "https://icecast1.play.cz/beat64.mp3",
     "https://icecast1.play.cz/kissdelta128.mp3",
     "https://icecast2.play.cz/beat128aac",
@@ -339,9 +407,12 @@
     "https://icestreaming.rai.it/5.mp3",
     "https://ici.radio-canada.ca/ohdio/assets/pwa/cbcradcan/android-chrome-icon-512x512.png",
     "https://icy.unitedradio.it/Virgin.mp3",
+    "https://images.lesindesradios.fr/fit-in/300x2000/filters:format(webp)/filters:quality(100)/radios/oui-fm/images/logo_KoooUByHla.png",
     "https://images.squarespace-cdn.com/content/v1/581c4615197aeaf96c67e33c/1592817101359-PZF10FN0W0MWY6XCMGYO/20ftlogowhite.png",
     "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucmFkaW9tb250ZWNhcmxvLm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNS9jcm9wcGVkLWZhdmljb25fMS0xLnBuZw/-/0/0?r=073a79d0fa661589553336655a8ac844",
     "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/0/0?r=92873db5b51c58c53e485f9ef80fd289",
+    "https://img.rts.ch/articles/2020/image/4kb71i-26142305.image",
+    "https://img.rts.ch/articles/2020/image/9gpl81-26142286.image",
     "https://iradio.fi/klasu.flac",
     "https://iradio.fi/klasupro.flac",
     "https://jb-radio.net/sites/all/themes/radio4b/favicon.ico",
@@ -372,6 +443,7 @@
     "https://live-icy.dr.dk/A/A05H.mp3",
     "https://live-icy.gss.dr.dk/A/A03H.mp3",
     "https://live-kiss.sharp-stream.com/kiss100.mp3",
+    "https://live-production.wcms.abc-cdn.net.au/21b0d1767efbf09b96ab726650be17f3",
     "https://live.helsinki.at:8088/live160.mp3",
     "https://live1.sr.se/p1-aac-320",
     "https://live1.sr.se/p2-aac-320",
@@ -401,7 +473,10 @@
     "https://media-the.musicradio.com/RadioXUK",
     "https://media-the.musicradio.com/SmoothLondon",
     "https://media.rds.it/web/web-site/footer/logo-square.png",
+    "https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/Antena1_positivo_vert_RGB.png",
     "https://media.wnet.fm/wnet.fm",
+    "https://media.wnyc.org/i/300/300/c/80/1/wnyc_square_logo.png",
+    "https://media.wnyc.org/i/500/500/c/80/1/wqxr_1_1.png",
     "https://mediacp.jb-radio.net:8001/aac",
     "https://mediacp.jb-radio.net:8001/flac",
     "https://mediaserv73.live-streams.nl:18058/stream",
@@ -476,7 +551,7 @@
     "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3",
     "https://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3",
     "https://playerservices.streamtheworld.com/api/livestream-redirect/SUBLIME.mp3",
-    "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA",
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/VERONICA.mp3",
     "https://plaza.one/icons/android-chrome-512x512.png?v=2208042",
     "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
     "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
@@ -500,6 +575,7 @@
     "https://radio5.com.pl/wp-content/uploads/2021/01/logo_new5-200x200.png",
     "https://radio886.at/android-chrome-512x512.png",
     "https://radio886.at/streams/radio_88.6/mp3",
+    "https://radioalhara.net/img/radio-alhara-logo-512.png",
     "https://radioblanik.cz/design/favicons/apple-icon-180x180.png",
     "https://radiocast.rtp.pt/antena280a.mp3",
     "https://radiocast.rtp.pt/antena380a.mp3",
@@ -511,8 +587,10 @@
     "https://radioluz.pl/wp-content/themes/radio-luz/assets/icons/AppIcon_1024x1024.png?v=1",
     "https://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3",
     "https://radionovastatic.blob.core.windows.net/static/tears/images/web-app-manifest-512x512.png",
+    "https://radioolsztyn.pl/wp-content/themes/ronew/img/icons/touch.png",
     "https://radioparadise.com/android-chrome-512x512.png",
     "https://radiopiekary.pl/wp-content/uploads/2022/09/cropped-RP-ICON-180x180.png",
+    "https://radiopoznan.fm/favicon/mstile-144x144.png",
     "https://radioram.pl/android-chrome-512x512.png",
     "https://radios.rtbf.be/classic21-128.mp3",
     "https://radios.rtbf.be/laprem1ere-64.aac",
@@ -551,6 +629,7 @@
     "https://rozhlas.stream/radio_wave_high.aac",
     "https://rozhlas.stream/radiozurnal_high.aac",
     "https://rozhlas.stream/vltava_high.aac",
+    "https://rrsite-images.azureedge.net/favicon/apple-touch-icon.png",
     "https://rs101-krk.rmfstream.pl/rmf_fm",
     "https://rs101-krk.rmfstream.pl/rmf_maxxx",
     "https://rs201-krk.rmfstream.pl/RMF24",
@@ -587,6 +666,8 @@
     "https://static-cdn.sr.se/images/132/4a5e66b7-c935-415d-a524-c060ea227de2.jpg?preset=api-default-square",
     "https://static-cdn.sr.se/images/163/684f7bac-3e2e-4a7a-969e-6892b70069d6.jpg?preset=api-default-square",
     "https://static-cdn.sr.se/images/164/1adb95c9-cc4e-452f-b1ed-0602b3e15c46.jpg?preset=api-default-square",
+    "https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/RadioRock_2560x2560.jpg?itok=-t2L8AEt",
+    "https://static.novelist.nelonenmedia.fi/files/styles/1_360x360/s3/promo-items/square/2024/Suomipop_2560x2560.jpg?itok=PbwAfqXn",
     "https://static.wbur.org/images/wbur-logo/icon-512.png",
     "https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8",
     "https://stream-icy.bauermedia.pt/m80.aac",
@@ -701,10 +782,12 @@
     "https://tilos.hu/tilos_logo.png",
     "https://tsfjazz.ice.infomaniak.ch/tsfjazz-high.mp3",
     "https://uk2.streamingpulse.com/ssl/vcr1",
+    "https://ukr.radio/android-chrome-512x512.png",
     "https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png",
     "https://upload.sunshine-live.de/production/static/1796397978446/icons/icon_512.fmRwc30M41g.png",
     "https://upload.wikimedia.org/wikipedia/commons/a/a7/RMF_CLASSIC_-_logotyp.png",
     "https://usa9.fastcast4u.com/proxy/jamz?mp=/1",
+    "https://veniceclassicradio.eu/play/wp-content/uploads/sites/2/2026/04/logo_VCR-auditorium-_square-2048-512x512.png",
     "https://vsh-smedia.radioparadise.com/uploads/RP_Logo_Flat_HCR_Green_1_18a033c355.png",
     "https://waw.ic.smcdn.pl/2380-1.aac",
     "https://waw.ic.smcdn.pl/2380-1.mp3",
@@ -718,10 +801,12 @@
     "https://west-mp3-128.streamthejazzgroove.com/stream",
     "https://weta.org/themes/custom/weta/favicons/android-chrome-512x512.png",
     "https://weta.streamguys1.com/wetaclassical-icy",
+    "https://wfmu.org/images/wfmu_logo_94.gif",
     "https://wgbh-live.streamguys1.com/classical-hi",
     "https://wkcr.streamguys1.com/live",
     "https://worldwide-fm.radiocult.fm/stream",
     "https://wprb.streamguys1.com/live",
+    "https://wpvmfm.org/wp-content/uploads/2021/01/WPVM-LOGO-152-x-152.jpg",
     "https://wrti-live.streamguys1.com/classical-mp3",
     "https://wrti-live.streamguys1.com/jazz-mp3",
     "https://www.538.nl/icons/icon-512x512.png",
@@ -763,10 +848,13 @@
     "https://www.highway61internetradio.com/app-icons/icon-512.png?v=1794583510",
     "https://www.hitfm.ua/static/img/HitFM_App_avatar_300x300.webp",
     "https://www.ibizaglobalradio.com/dist/img/favicon/android-chrome-512x512.png",
+    "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg",
     "https://www.intergalactic.fm/themes/custom/ifm/favicon.ico",
     "https://www.jazz24.org/apple-touch-icon.png",
+    "https://www.kexp.org/static/assets/img/KEXP_ios_safari_152px.png",
     "https://www.kiss.cz/assets/favicon/android-chrome-512x512.png",
     "https://www.kissfm.ua/static/img/kissicon-app.webp",
+    "https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png",
     "https://www.lbc.co.uk/apple-touch-icon.png",
     "https://www.lemellotron.com/stream",
     "https://www.lydenavradio.no/img/android-chrome-512x512.png",
@@ -782,14 +870,17 @@
     "https://www.onejazz.net/wp-content/uploads/2024/04/oj-favicon-300x300.png",
     "https://www.organlive.com/favicon.ico",
     "https://www.pbsfm.org.au/sites/default/files/pbs-logo-stacked-col-2014.gif",
+    "https://www.rac1.cat/apple-touch-icon-152x152.png",
     "https://www.radio-calico.com/wp-content/uploads/2023/12/xmas-200-1.png",
     "https://www.radio.katowice.pl/android-chrome-256x256.png",
     "https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png",
     "https://www.radio10.nl/icons/icon-512x512.png",
     "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/android-chrome-512x512.png",
+    "https://www.radiobeat.cz/img/logo@2x.png",
     "https://www.radiocaroline.co.uk/images/logo_for_fb.jpg",
     "https://www.radioclassique.fr/wp-content/themes/radioclassique/favicons/android-chrome-512x512.png",
     "https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-192.png",
+    "https://www.radiofrance.fr/pikapi/images/2de59c50-9912-401e-9d1f-95a2f0b66567/600x600",
     "https://www.radiofrance.fr/pikapi/images/34e98566-058b-428f-a39e-d74bdef1cf77/600x600",
     "https://www.radiofrance.fr/pikapi/images/c6288843-9269-4ca5-ab0e-49454aed8fdc/600x600",
     "https://www.radiofrance.fr/pikapi/images/df8d1b79-8823-4421-a694-2b7561430b79/600x600",
@@ -806,6 +897,7 @@
     "https://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
     "https://www.raiplaysound.it/dl/img/2021/12/09/1639049150856_Radio%203_Logo%20RGB.png",
     "https://www.raiplaysound.it/dl/img/2023/04/19/1681890954745_logo-radio-1-2048x2048.png",
+    "https://www.resonancefm.com/assets/logo-a79206a34394173ba3e41d66a3388f4c.png",
     "https://www.rinse.fm/favicon/apple-touch-icon.png",
     "https://www.rmf.fm/assets/images/favicon/android-icon-192x192.png",
     "https://www.rmf24.pl/i/2022/favicon/android-icon-192x192.png",
@@ -813,7 +905,6 @@
     "https://www.rockfm.fm/estaticos/favicon-512x512.png",
     "https://www.rtl.fr/android-icon-192x192.png",
     "https://www.rtl2.fr/android-icon-192x192.png",
-    "https://www.rts.ch/hbv7/static/images/apps/info/appicon_512.png",
     "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
     "https://www.swr3.de/assets/swr3/icons/favicon-512.png",
     "https://www.technobase.fm/media/icons/tb/apple-touch-icon.png",
@@ -828,6 +919,7 @@
     "https://www.yourclassical.org/android-chrome-512x512.png",
     "https://www1.wdr.de/radio/1live/resources/img/favicon/android-chrome-512x512.png",
     "https://wxpnhi.xpn.org/xpnhi",
+    "https://xpn.org/wp-content/themes/astra-child/assets/images/wxpnSq150.jpg",
     "https://yleradiolive5.akamaized.net/hls/live/20000872/yleklassinen/master.m3u8",
     "https://zachod.pl/wp-content/uploads/2022/03/cropped-zachod-ico-1700x1700-1-180x180.png",
     "https://zt.cdn.eurozet.pl/zet-tun.mp3",
@@ -849,6 +941,12 @@
     "{\"channel\": 163, \"type\": \"sverigesradio\"}",
     "{\"channel\": 164, \"type\": \"sverigesradio\"}",
     "{\"channel\": 701, \"type\": \"sverigesradio\"}",
+    "{\"id\": \"s3699c5e49\", \"type\": \"radioco\"}",
+    "{\"name\": \"cashmereradio\", \"type\": \"airtime\"}",
+    "{\"name\": \"ckut\", \"type\": \"airtime\"}",
+    "{\"name\": \"dublab\", \"type\": \"airtime\"}",
+    "{\"name\": \"kioskradiobxl\", \"type\": \"airtime\"}",
+    "{\"name\": \"netilradio\", \"type\": \"airtime\"}",
     "{\"station\": \"campus\", \"type\": \"orf\"}",
     "{\"station\": \"d-dur\", \"type\": \"rozhlas\"}",
     "{\"station\": \"dvojka\", \"type\": \"rozhlas\"}",
