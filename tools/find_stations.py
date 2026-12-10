@@ -43,8 +43,19 @@ def search(params):
     sys.exit("radio-browser.info did not answer")
 
 
+def is_trusted(url):
+    """False when the server's certificate is expired or wrong: the app refuses it, ffprobe does not look."""
+    if not url.startswith("https://"):
+        return True
+    result = subprocess.run(["curl", "--silent", "--head", "--location", "--max-time", "12", "--output", "/dev/null",
+                             "--user-agent", USER_AGENT, "--", url], capture_output=True)
+    return result.returncode not in (51, 60)
+
+
 def measure(url):
-    """Returns the catalog's format fields for a stream, or None if ffprobe cannot open it."""
+    """Returns the catalog's format fields for a stream, or None if the app could not open it."""
+    if not is_trusted(url):
+        return None
     try:
         result = subprocess.run(
             ["ffprobe", "-v", "error", "-user_agent", USER_AGENT, "-select_streams", "a:0",

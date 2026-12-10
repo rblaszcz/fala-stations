@@ -6420,14 +6420,14 @@
       "homepage": "https://www.ilikeradio.se/rixfm",
       "streams": [
         {
-          "url": "https://fm01-ice.stream.khz.se/fm01_aac",
+          "url": "http://fm01-ice.stream.khz.se/fm01_aac",
           "codec": "he-aac",
           "bitrate": 96,
           "sampleRate": 44100,
           "channels": 2
         },
         {
-          "url": "https://fm01-ice.stream.khz.se/fm01_mp3",
+          "url": "http://fm01-ice.stream.khz.se/fm01_mp3",
           "codec": "mp3",
           "bitrate": 128,
           "sampleRate": 44100,
@@ -6447,7 +6447,7 @@
       "homepage": "https://www.ilikeradio.se/banditrock/",
       "streams": [
         {
-          "url": "https://fm02-ice.stream.khz.se/fm02_mp3",
+          "url": "http://fm02-ice.stream.khz.se/fm02_mp3",
           "codec": "mp3",
           "bitrate": 128,
           "sampleRate": 44100,
@@ -6467,14 +6467,14 @@
       "homepage": "https://www.ilikeradio.se/starfm",
       "streams": [
         {
-          "url": "https://fm05-ice.stream.khz.se/fm05_aac",
+          "url": "http://fm05-ice.stream.khz.se/fm05_aac",
           "codec": "he-aac",
           "bitrate": 96,
           "sampleRate": 44100,
           "channels": 2
         },
         {
-          "url": "https://fm05-ice.stream.khz.se/fm05_mp3",
+          "url": "http://fm05-ice.stream.khz.se/fm05_mp3",
           "codec": "mp3",
           "bitrate": 128,
           "sampleRate": 44100,
