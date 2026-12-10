@@ -17,7 +17,7 @@
         {
           "url": "https://r.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 192,
           "sampleRate": 48000,
           "channels": 2
         },
@@ -353,7 +353,7 @@
         {
           "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 105,
           "sampleRate": 48000,
           "channels": 2
         },
@@ -384,7 +384,7 @@
         {
           "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 96,
           "sampleRate": 48000,
           "channels": 2
         },
@@ -2604,7 +2604,7 @@
       "streams": [
         {
           "url": "https://livex.radiopopolare.it/radiopop2",
-          "codec": "aac",
+          "codec": "he-aac",
           "bitrate": 64,
           "sampleRate": 44100,
           "channels": 2
@@ -3546,7 +3546,7 @@
         {
           "url": "https://mediaserviceslive.akamaized.net/hls/live/2038316/classicfmnsw/masterhq.m3u8",
           "codec": "aac",
-          "bitrate": 192,
+          "bitrate": 246,
           "sampleRate": 44100,
           "channels": 2
         }
@@ -3568,7 +3568,7 @@
         {
           "url": "https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/masterhq.m3u8",
           "codec": "aac",
-          "bitrate": 192,
+          "bitrate": 246,
           "sampleRate": 44100,
           "channels": 2
         }
@@ -3591,7 +3591,7 @@
         {
           "url": "https://mediaserviceslive.akamaized.net/hls/live/2038308/triplejnsw/masterhq.m3u8",
           "codec": "aac",
-          "bitrate": 192,
+          "bitrate": 246,
           "sampleRate": 44100,
           "channels": 2
         }
@@ -3727,7 +3727,7 @@
         {
           "url": "https://stream9.nadaje.com/live",
           "codec": "mp3",
-          "bitrate": 128,
+          "bitrate": 146,
           "sampleRate": 48000,
           "channels": 2
         },
@@ -3930,7 +3930,7 @@
         {
           "url": "https://wdr-radio.ard-mcdn.de/wdr/radio/wdr5/hls/master.m3u8",
           "codec": "aac",
-          "bitrate": 96,
+          "bitrate": 192,
           "sampleRate": 48000,
           "channels": 2
         },
@@ -7063,7 +7063,7 @@
         {
           "url": "https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/playlist.m3u8",
           "codec": "aac",
-          "bitrate": 128,
+          "bitrate": 192,
           "sampleRate": 48000,
           "channels": 2
         }
@@ -7084,7 +7084,7 @@
         {
           "url": "https://streaming.abc-cdn.net.au/audio/hls/newsradio.m3u8",
           "codec": "aac",
-          "bitrate": 66,
+          "bitrate": 112,
           "sampleRate": 44100,
           "channels": 1
         }
@@ -7106,7 +7106,7 @@
         {
           "url": "https://mediaserviceslive.akamaized.net/hls/live/2038318/rnnsw/index.m3u8",
           "codec": "aac",
-          "bitrate": 66,
+          "bitrate": 112,
           "sampleRate": 44100,
           "channels": 1
         }
@@ -9230,7 +9230,7 @@
         {
           "url": "https://icecast.walmradio.com:8443/jazz",
           "codec": "mp3",
-          "bitrate": 291,
+          "bitrate": 240,
           "sampleRate": 48000,
           "channels": 2
         }
