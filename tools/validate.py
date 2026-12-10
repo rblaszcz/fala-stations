@@ -45,6 +45,8 @@ def problems(catalog, described):
             yield f"{name}: genres must be a list"
         if "homepage" in station and not re.match(r"https?://", station["homepage"]):
             yield f"{name}: homepage is not a web address"
+        if "schedulePage" in station and not re.match(r"https?://", station["schedulePage"]):
+            yield f"{name}: schedulePage is not a web address"
         if "artworkURL" in station and not re.match(r"https?://|fala-asset:", station["artworkURL"]):
             yield f"{name}: artworkURL is not a web address"
         if "accentHex" in station and not re.fullmatch(r"#[0-9A-Fa-f]{6}", station["accentHex"]):

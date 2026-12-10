@@ -30,6 +30,7 @@ tools/find_stations.py --name kampus --country PL          # look
 tools/find_stations.py --name kampus --country PL --write  # add, with the measured format
 tools/find_logos.py --only pl-radio-kampus --write         # its logo (macOS)
 tools/find_accents.py --write                              # the colour of its logo
+tools/find_schedule_pages.py --write                       # its schedule as a page to read
 tools/validate.py
 ```
 
@@ -68,7 +69,8 @@ Python 3 and `ffprobe` (`brew install ffmpeg`).
 ```
 
 `id`, `name`, `country`, `genres` and `streams` are required. Never change an `id`:
-listeners' favourites refer to it. `programSource` names a schedule the app can read.
+listeners' favourites refer to it. `programSource` names a schedule the app can read,
+`schedulePage` one for people to read.
 `fala-asset:` logos are shipped inside the app.
 
 ## Schedules

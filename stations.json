@@ -28,7 +28,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://radio357.pl/ramowka/"
     },
     {
       "id": "pl-radio-nowy-swiat",
@@ -57,7 +58,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://nowyswiat.online/ramowka"
     },
     {
       "id": "pl-pr-jedynka",
@@ -220,7 +222,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rmf.fm/ramowka/"
     },
     {
       "id": "pl-rmf-classic",
@@ -249,7 +252,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rmfclassic.pl/radio/ramowka"
     },
     {
       "id": "pl-rmf-maxxx",
@@ -278,7 +282,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rmfmaxx.pl/ramowka"
     },
     {
       "id": "pl-rmf24",
@@ -329,7 +334,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://player.radiozet.pl/Ramowka"
     },
     {
       "id": "pl-antyradio",
@@ -358,7 +364,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://player.antyradio.pl/Ramowka"
     },
     {
       "id": "pl-chillizet",
@@ -388,7 +395,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://player.chillizet.pl/Ramowka"
     },
     {
       "id": "pl-meloradio",
@@ -410,7 +418,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://player.meloradio.pl/Ramowka"
     },
     {
       "id": "pl-radio-plus",
@@ -432,7 +441,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.radioplus.pl/program/"
     },
     {
       "id": "pl-eska",
@@ -461,7 +471,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.eska.pl/program/"
     },
     {
       "id": "pl-vox-fm",
@@ -483,7 +494,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.voxfm.pl/program/"
     },
     {
       "id": "pl-tok-fm",
@@ -579,7 +591,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://radio.lublin.pl/ramowka/"
     },
     {
       "id": "pl-radio-lodz",
@@ -625,7 +638,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://radiogdansk.pl/ramowka-radia-gdansk/"
     },
     {
       "id": "pl-slaskie-radio",
@@ -668,7 +682,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://radiotvrepublika.pl/ramowka/"
     },
     {
       "id": "de-deutschlandfunk",
@@ -742,7 +757,8 @@
           "channels": 2
         }
       ],
-      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:193a773f8b7838f3?w=512&ch=1ef5365d1b1c7c1d"
+      "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:193a773f8b7838f3?w=512&ch=1ef5365d1b1c7c1d",
+      "schedulePage": "https://www.wdr.de/programmvorschau/"
     },
     {
       "id": "de-br-klassik",
@@ -1017,7 +1033,8 @@
         }
       ],
       "artworkURL": "https://radioolsztyn.pl/wp-content/themes/ronew/img/icons/touch.png",
-      "accentHex": "#3288B2"
+      "accentHex": "#3288B2",
+      "schedulePage": "https://radioolsztyn.pl/mvc/ramowka/date/"
     },
     {
       "id": "pl-radio-opole",
@@ -1062,7 +1079,8 @@
         }
       ],
       "artworkURL": "https://radioram.pl/android-chrome-512x512.png",
-      "accentHex": "#E0D801"
+      "accentHex": "#E0D801",
+      "schedulePage": "https://radioram.pl/categories/270/RAMowka"
     },
     {
       "id": "pl-radio-wnet",
@@ -1084,7 +1102,8 @@
         }
       ],
       "artworkURL": "https://wnet.fm/favicon.ico?favicon.0-pivthmyg~il.ico",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://wnet.fm/ramowka"
     },
     {
       "id": "pl-eska-rock",
@@ -1106,7 +1125,8 @@
         }
       ],
       "artworkURL": "https://www.eskarock.pl/web-app-manifest-512x512.png",
-      "accentHex": "#B4151B"
+      "accentHex": "#B4151B",
+      "schedulePage": "https://www.eskarock.pl/program/"
     },
     {
       "id": "pl-rock-radio",
@@ -1155,7 +1175,8 @@
         }
       ],
       "artworkURL": "https://radioluz.pl/wp-content/themes/radio-luz/assets/icons/AppIcon_1024x1024.png?v=1",
-      "accentHex": "#D04605"
+      "accentHex": "#D04605",
+      "schedulePage": "https://radioluz.pl/ramowka/"
     },
     {
       "id": "pl-radio-afera",
@@ -1205,7 +1226,8 @@
         }
       ],
       "artworkURL": "https://radiosar.pl/wp-content/uploads/2024/10/sar_512.png",
-      "accentHex": "#E09648"
+      "accentHex": "#E09648",
+      "schedulePage": "https://radiosar.pl/ramowka/"
     },
     {
       "id": "pl-pr-chopin",
@@ -1225,7 +1247,11 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "programSource": {
+        "type": "polskieradio",
+        "program": 10
+      }
     },
     {
       "id": "pl-pr-dzieciom",
@@ -1245,7 +1271,11 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "programSource": {
+        "type": "polskieradio",
+        "program": 11
+      }
     },
     {
       "id": "pl-radio-katowice",
@@ -1268,7 +1298,8 @@
         }
       ],
       "artworkURL": "https://www.radio.katowice.pl/android-chrome-256x256.png",
-      "accentHex": "#BC1A2C"
+      "accentHex": "#BC1A2C",
+      "schedulePage": "https://www.radio.katowice.pl/ramowka.html"
     },
     {
       "id": "pl-radio-poznan",
@@ -1291,7 +1322,8 @@
         }
       ],
       "artworkURL": "https://radiopoznan.fm/favicon/mstile-144x144.png",
-      "accentHex": "#0076D2"
+      "accentHex": "#0076D2",
+      "schedulePage": "https://radiopoznan.fm/playlist/ramowka"
     },
     {
       "id": "pl-radio-krakow",
@@ -1314,7 +1346,8 @@
         }
       ],
       "artworkURL": "https://radiokrakow.pl/frontend/favicon/android-chrome-512x512.png",
-      "accentHex": "#3E3766"
+      "accentHex": "#3E3766",
+      "schedulePage": "https://radiokrakow.pl/ramowka"
     },
     {
       "id": "pl-radio-wroclaw",
@@ -1409,7 +1442,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rdc.pl/ramowka"
     },
     {
       "id": "pl-radio-pik",
@@ -1453,7 +1487,8 @@
         }
       ],
       "artworkURL": "https://zachod.pl/wp-content/uploads/2022/03/cropped-zachod-ico-1700x1700-1-180x180.png",
-      "accentHex": "#E0554A"
+      "accentHex": "#E0554A",
+      "schedulePage": "https://zachod.pl/ramowka/"
     },
     {
       "id": "pl-radio-maryja",
@@ -1482,7 +1517,8 @@
         }
       ],
       "artworkURL": "https://www.radiomaryja.pl/wp-content/uploads/2021/08/rm_logo_315-300x300-1.jpg",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.radiomaryja.pl/ramowka/"
     },
     {
       "id": "pl-radio-akadera",
@@ -1502,7 +1538,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://akadera.bialystok.pl/audycje-radiowe/ramowka/"
     },
     {
       "id": "gb-bbc-radio-1",
@@ -2243,7 +2280,8 @@
         }
       ],
       "artworkURL": "https://helsinki.at/wp-content/uploads/cropped-logo-ohr-180x180.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://helsinki.at/program/"
     },
     {
       "id": "no-nrk-p2",
@@ -2380,7 +2418,8 @@
         }
       ],
       "artworkURL": "https://radionovastatic.blob.core.windows.net/static/tears/images/web-app-manifest-512x512.png",
-      "accentHex": "#DC1D24"
+      "accentHex": "#DC1D24",
+      "schedulePage": "https://radionova.no/sendeplan/"
     },
     {
       "id": "nl-npo-radio-1",
@@ -2572,7 +2611,8 @@
         }
       ],
       "artworkURL": "https://www.radiopopolare.it/icon.png?icon.43d1dm2_g8c_n.png",
-      "accentHex": "#E0B403"
+      "accentHex": "#E0B403",
+      "schedulePage": "https://www.radiopopolare.it/palinsesto"
     },
     {
       "id": "us-kexp",
@@ -2621,7 +2661,8 @@
         }
       ],
       "artworkURL": "https://wfmu.org/images/wfmu_logo_94.gif",
-      "accentHex": "#E08804"
+      "accentHex": "#E08804",
+      "schedulePage": "https://wfmu.org/table"
     },
     {
       "id": "us-kcrw",
@@ -2641,7 +2682,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.kcrw.com/schedule"
     },
     {
       "id": "us-kcrw-eclectic-24",
@@ -2661,7 +2703,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.kcrw.com/schedule"
     },
     {
       "id": "us-the-current",
@@ -2729,7 +2772,8 @@
         }
       ],
       "artworkURL": "https://www.wwoz.org/sites/default/files/favicons-bw/android-chrome-192x192.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.wwoz.org/schedule"
     },
     {
       "id": "us-wkcr",
@@ -2750,7 +2794,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.cc-seas.columbia.edu/wkcr/schedule"
     },
     {
       "id": "us-jazz24",
@@ -2812,7 +2857,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.kalx.berkeley.edu/on-the-air/schedule/"
     },
     {
       "id": "us-dublab",
@@ -2985,7 +3031,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.worldwidefm.net/schedule"
     },
     {
       "id": "gb-resonance-fm",
@@ -3008,7 +3055,8 @@
         }
       ],
       "artworkURL": "https://www.resonancefm.com/assets/logo-a79206a34394173ba3e41d66a3388f4c.png",
-      "accentHex": "#223B8E"
+      "accentHex": "#223B8E",
+      "schedulePage": "https://www.resonancefm.com/schedule"
     },
     {
       "id": "gb-noods-radio",
@@ -3030,7 +3078,8 @@
         }
       ],
       "artworkURL": "https://noodsradio.com/android-chrome-512x512.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://noodsradio.com/shows"
     },
     {
       "id": "de-bytefm",
@@ -3075,7 +3124,8 @@
         }
       ],
       "artworkURL": "https://www.deutschlandfunknova.de/android-chrome-256x256.png",
-      "accentHex": "#4DCA70"
+      "accentHex": "#4DCA70",
+      "schedulePage": "https://www.deutschlandfunknova.de/programmschema"
     },
     {
       "id": "de-refuge-worldwide",
@@ -3411,7 +3461,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://antena2.rtp.pt/programacao/"
     },
     {
       "id": "pt-antena-3",
@@ -3438,7 +3489,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://antena3.rtp.pt/programacao/"
     },
     {
       "id": "es-rne-radio-3",
@@ -3458,7 +3510,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rtve.es/play/guia-rne/radio3/"
     },
     {
       "id": "es-rne-radio-clasica",
@@ -3499,7 +3552,8 @@
         }
       ],
       "artworkURL": "https://www.abc.net.au/core-assets/classic/touchicon-classic.png",
-      "accentHex": "#24949B"
+      "accentHex": "#24949B",
+      "schedulePage": "https://www.abc.net.au/listen/classic/schedule"
     },
     {
       "id": "au-abc-jazz",
@@ -3520,7 +3574,8 @@
         }
       ],
       "artworkURL": "https://www.abc.net.au/core-assets/jazz/touchicon-jazz.png",
-      "accentHex": "#294B95"
+      "accentHex": "#294B95",
+      "schedulePage": "https://www.abc.net.au/listen/jazz/schedule"
     },
     {
       "id": "au-triple-j",
@@ -3542,7 +3597,8 @@
         }
       ],
       "artworkURL": "https://www.abc.net.au/core-assets/triplej/touchicon-triplej.png",
-      "accentHex": "#E04035"
+      "accentHex": "#E04035",
+      "schedulePage": "https://www.abc.net.au/triplej/schedule"
     },
     {
       "id": "au-triple-r",
@@ -3610,7 +3666,8 @@
         }
       ],
       "artworkURL": "https://images.squarespace-cdn.com/content/v1/581c4615197aeaf96c67e33c/1592817101359-PZF10FN0W0MWY6XCMGYO/20ftlogowhite.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://20ftradio.net/schedule"
     },
     {
       "id": "ps-radio-alhara",
@@ -3654,7 +3711,8 @@
         }
       ],
       "artworkURL": "https://gfx.zloteprzeboje.pl/extension/zloteprzeboje/design/standard/images/favicon/apple-touch-icon.png",
-      "accentHex": "#E03708"
+      "accentHex": "#E03708",
+      "schedulePage": "https://zloteprzeboje.pl/radio/ramowka"
     },
     {
       "id": "pl-rockserwis-fm",
@@ -3680,7 +3738,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rockserwis.fm/ramowka"
     },
     {
       "id": "pl-radio-piekary",
@@ -3746,7 +3805,8 @@
         }
       ],
       "artworkURL": "https://upload.80s80s.de/production/static/1796397155317/icons/icon_512.ewwAEi8A30w.png",
-      "accentHex": "#46BAC8"
+      "accentHex": "#46BAC8",
+      "schedulePage": "https://www.80s80s.de/80s80s-sendungen"
     },
     {
       "id": "de-bayern-3",
@@ -3883,7 +3943,8 @@
         }
       ],
       "artworkURL": "https://api.ardmediathek.de/image-service/images/urn:ard:image:af8b71e79cbac90e?w=512&ch=a46db623d8e4bae0",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.wdr.de/programmvorschau/"
     },
     {
       "id": "de-wdr-4",
@@ -3902,7 +3963,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.wdr.de/programmvorschau/"
     },
     {
       "id": "de-br24",
@@ -4009,7 +4071,8 @@
         }
       ],
       "artworkURL": "https://www.technobase.fm/media/icons/tb/apple-touch-icon.png",
-      "accentHex": "#E0B92A"
+      "accentHex": "#E0B92A",
+      "schedulePage": "https://www.technobase.fm/sendeplan"
     },
     {
       "id": "de-hit-radio-ffh",
@@ -4100,7 +4163,8 @@
         }
       ],
       "artworkURL": "https://rmc.bfmtv.com/apple-icon-228x228.png",
-      "accentHex": "#DB0336"
+      "accentHex": "#DB0336",
+      "schedulePage": "https://rmc.bfmtv.com/grille-radio/"
     },
     {
       "id": "fr-europe-1",
@@ -4127,7 +4191,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.europe1.fr/grille-des-programmes"
     },
     {
       "id": "fr-nostalgie",
@@ -4155,7 +4220,8 @@
         }
       ],
       "artworkURL": "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png",
-      "accentHex": "#264294"
+      "accentHex": "#264294",
+      "schedulePage": "https://www.nostalgie.fr/grille-emissions"
     },
     {
       "id": "fr-fun-radio",
@@ -4196,7 +4262,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rfm.fr/programmes"
     },
     {
       "id": "fr-skyrock",
@@ -4225,7 +4292,8 @@
         }
       ],
       "artworkURL": "https://skyrock.fm/images/icon-512x512.png",
-      "accentHex": "#E00837"
+      "accentHex": "#E00837",
+      "schedulePage": "https://skyrock.fm/emissions"
     },
     {
       "id": "fr-europe-2",
@@ -4252,7 +4320,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.europe2.fr/programmes"
     },
     {
       "id": "fr-rtl2",
@@ -4314,7 +4383,8 @@
         }
       ],
       "artworkURL": "https://www.nrj.fr/uploads/assets/nrj/icons/android-icon-192x192.png",
-      "accentHex": "#DF121E"
+      "accentHex": "#DF121E",
+      "schedulePage": "https://www.nrj.fr/grille-emissions"
     },
     {
       "id": "fr-radio-classique",
@@ -4335,7 +4405,8 @@
         }
       ],
       "artworkURL": "https://www.radioclassique.fr/wp-content/themes/radioclassique/favicons/android-chrome-512x512.png",
-      "accentHex": "#BC2529"
+      "accentHex": "#BC2529",
+      "schedulePage": "https://www.radioclassique.fr/grille-des-programmes/"
     },
     {
       "id": "fr-oui-fm",
@@ -4378,7 +4449,8 @@
         }
       ],
       "artworkURL": "https://www.capitalfm.com/assets_v4r/capital/img/favicon-196x196.png",
-      "accentHex": "#2C63E0"
+      "accentHex": "#2C63E0",
+      "schedulePage": "https://www.capitalfm.com/radio/schedule/"
     },
     {
       "id": "gb-lbc",
@@ -4421,7 +4493,8 @@
         }
       ],
       "artworkURL": "https://www.classicfm.com/assets_v4r/classic/img/favicon-196x196.png",
-      "accentHex": "#BA0D23"
+      "accentHex": "#BA0D23",
+      "schedulePage": "https://www.classicfm.com/radio/schedule/"
     },
     {
       "id": "gb-talksport",
@@ -4464,7 +4537,8 @@
         }
       ],
       "artworkURL": "https://www.goldradio.com/assets_v4r/gold/img/favicon-196x196.png",
-      "accentHex": "#E0AD00"
+      "accentHex": "#E0AD00",
+      "schedulePage": "https://www.goldradio.com/radio/schedule/"
     },
     {
       "id": "gb-heart-80s",
@@ -4486,7 +4560,8 @@
         }
       ],
       "artworkURL": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
-      "accentHex": "#E0042E"
+      "accentHex": "#E0042E",
+      "schedulePage": "https://www.heart.co.uk/80s/radio/schedule/"
     },
     {
       "id": "gb-heart",
@@ -4507,7 +4582,8 @@
         }
       ],
       "artworkURL": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
-      "accentHex": "#E0042E"
+      "accentHex": "#E0042E",
+      "schedulePage": "https://www.heart.co.uk/radio/schedule/"
     },
     {
       "id": "gb-radio-caroline",
@@ -4564,7 +4640,8 @@
         }
       ],
       "artworkURL": "https://www.radiox.co.uk/assets_v4r/xfm/img/favicon-196x196.png",
-      "accentHex": "#5F943E"
+      "accentHex": "#5F943E",
+      "schedulePage": "https://www.radiox.co.uk/radio/schedule/"
     },
     {
       "id": "gb-smooth-radio",
@@ -4593,7 +4670,8 @@
         }
       ],
       "artworkURL": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
-      "accentHex": "#8C10DA"
+      "accentHex": "#8C10DA",
+      "schedulePage": "https://www.smoothradio.com/london/radio/schedule/"
     },
     {
       "id": "gb-bbc-radio-4-extra",
@@ -4648,7 +4726,8 @@
         }
       ],
       "artworkURL": "https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/android-chrome-512x512.png",
-      "accentHex": "#6FC232"
+      "accentHex": "#6FC232",
+      "schedulePage": "https://www.radio24.ilsole24ore.com/palinsesto"
     },
     {
       "id": "it-radio-italia",
@@ -4670,7 +4749,8 @@
         }
       ],
       "artworkURL": "https://www.radioitalia.it/images/apple-icon-180x180.png",
-      "accentHex": "#DE9B3D"
+      "accentHex": "#DE9B3D",
+      "schedulePage": "https://www.radioitalia.it/palinsesto"
     },
     {
       "id": "it-radio-kiss-kiss",
@@ -4712,7 +4792,8 @@
         }
       ],
       "artworkURL": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cudmlyZ2lucmFkaW8uaXQvd3AtY29udGVudC91cGxvYWRzLzIwMjUvMTIvY3JvcHBlZC1jcm9wcGVkLWZhdmljb25fMi5wbmc/-/0/0?r=92873db5b51c58c53e485f9ef80fd289",
-      "accentHex": "#E03624"
+      "accentHex": "#E03624",
+      "schedulePage": "https://www.virginradio.it/palinsesto/"
     },
     {
       "id": "it-radio-deejay",
@@ -4732,7 +4813,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.deejay.it/palinsesto/"
     },
     {
       "id": "it-rtl-102-5",
@@ -4770,7 +4852,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.105.net/palinsesto/"
     },
     {
       "id": "it-rds",
@@ -4791,7 +4874,8 @@
         }
       ],
       "artworkURL": "https://media.rds.it/web/web-site/footer/logo-square.png",
-      "accentHex": "#B53830"
+      "accentHex": "#B53830",
+      "schedulePage": "https://www.rds.it/palinsesto"
     },
     {
       "id": "it-radio-capital",
@@ -4811,7 +4895,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.capital.it/palinsesto/"
     },
     {
       "id": "it-r101",
@@ -4837,7 +4922,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.r101.it/palinsesto/"
     },
     {
       "id": "it-radiofreccia",
@@ -4878,7 +4964,8 @@
         }
       ],
       "artworkURL": "https://img-api.cloud.mediaset.net/api/images/rd/v1/ita/aHR0cHM6Ly93d3cucmFkaW9tb250ZWNhcmxvLm5ldC93cC1jb250ZW50L3VwbG9hZHMvMjAyNS8wNS9jcm9wcGVkLWZhdmljb25fMS0xLnBuZw/-/0/0?r=073a79d0fa661589553336655a8ac844",
-      "accentHex": "#364766"
+      "accentHex": "#364766",
+      "schedulePage": "https://www.radiomontecarlo.net/palinsesto/"
     },
     {
       "id": "it-m2o",
@@ -4900,7 +4987,8 @@
         }
       ],
       "artworkURL": "https://cdn.gelestatic.it/m2o/sites/2/2022/01/cropped-M2O-LOGO-JPG-180x180.jpg",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.m2o.it/palinsesto/"
     },
     {
       "id": "es-cadena-100",
@@ -4921,7 +5009,8 @@
         }
       ],
       "artworkURL": "https://www.cadena100.es/estaticos/favicon-512x512.png",
-      "accentHex": "#E01B77"
+      "accentHex": "#E01B77",
+      "schedulePage": "https://www.cadena100.es/programacion"
     },
     {
       "id": "es-cadena-ser",
@@ -4965,7 +5054,8 @@
         }
       ],
       "artworkURL": "https://www.cope.es/estaticos/favicon-512x512.png",
-      "accentHex": "#2857E0"
+      "accentHex": "#2857E0",
+      "schedulePage": "https://www.cope.es/programacion"
     },
     {
       "id": "es-los40-classic",
@@ -5008,7 +5098,8 @@
         }
       ],
       "artworkURL": "https://www.cadenadial.com/wp-content/uploads/2024/03/cropped-512x512_favicon_dial-180x180.png",
-      "accentHex": "#008B5A"
+      "accentHex": "#008B5A",
+      "schedulePage": "https://www.cadenadial.com/programacion"
     },
     {
       "id": "es-rockfm",
@@ -5029,7 +5120,8 @@
         }
       ],
       "artworkURL": "https://www.rockfm.fm/estaticos/favicon-512x512.png",
-      "accentHex": "#165A91"
+      "accentHex": "#165A91",
+      "schedulePage": "https://www.rockfm.fm/programacion"
     },
     {
       "id": "es-kiss-fm",
@@ -5048,7 +5140,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.kissfm.es/programacion-2/"
     },
     {
       "id": "es-radio-marca",
@@ -5067,7 +5160,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.marca.com/radio/parrilla.html"
     },
     {
       "id": "es-onda-cero",
@@ -5087,7 +5181,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.ondacero.es/programacion/"
     },
     {
       "id": "es-radio-nacional",
@@ -5196,7 +5291,8 @@
         }
       ],
       "artworkURL": "https://media.rtp.pt/empresa/wp-content/uploads/sites/31/2015/07/Antena1_positivo_vert_RGB.png",
-      "accentHex": "#E03638"
+      "accentHex": "#E03638",
+      "schedulePage": "https://antena1.rtp.pt/programacao/"
     },
     {
       "id": "pt-m80",
@@ -5245,7 +5341,8 @@
         }
       ],
       "artworkURL": "https://observador.pt/wp-content/themes/observador-child/assets/build/img/icons/icon-512x512.png",
-      "accentHex": "#58A1D7"
+      "accentHex": "#58A1D7",
+      "schedulePage": "https://observador.pt/radio/programacao/"
     },
     {
       "id": "cz-radio-kiss",
@@ -5266,7 +5363,8 @@
         }
       ],
       "artworkURL": "https://www.kiss.cz/assets/favicon/android-chrome-512x512.png",
-      "accentHex": "#E02027"
+      "accentHex": "#E02027",
+      "schedulePage": "https://www.kiss.cz/program/"
     },
     {
       "id": "cz-radio-beat",
@@ -5315,7 +5413,8 @@
         }
       ],
       "artworkURL": "https://www.countryradio.cz/assets/favicon/android-chrome-512x512.png",
-      "accentHex": "#E0BE20"
+      "accentHex": "#E0BE20",
+      "schedulePage": "https://www.countryradio.cz/program/"
     },
     {
       "id": "cz-evropa-2",
@@ -5344,7 +5443,8 @@
         }
       ],
       "artworkURL": "https://m.actve.net/e2/favicon/apple-touch-icon.png",
-      "accentHex": "#E03430"
+      "accentHex": "#E03430",
+      "schedulePage": "https://www.evropa2.cz/program"
     },
     {
       "id": "cz-frekvence-1",
@@ -5372,7 +5472,8 @@
         }
       ],
       "artworkURL": "https://www.frekvence1.cz/img/favicons/android-chrome-192x192.png?v=jw63ApEelG",
-      "accentHex": "#E0C500"
+      "accentHex": "#E0C500",
+      "schedulePage": "https://www.frekvence1.cz/program"
     },
     {
       "id": "cz-radio-blanik",
@@ -5401,7 +5502,8 @@
         }
       ],
       "artworkURL": "https://radioblanik.cz/design/favicons/apple-icon-180x180.png",
-      "accentHex": "#D63E3A"
+      "accentHex": "#D63E3A",
+      "schedulePage": "https://radioblanik.cz/program"
     },
     {
       "id": "ua-radio-nv",
@@ -5472,7 +5574,8 @@
         }
       ],
       "artworkURL": "https://www.kissfm.ua/static/img/kissicon-app.webp",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.kissfm.ua/schedule/"
     },
     {
       "id": "ua-lux-fm",
@@ -5861,7 +5964,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rtbf.be/grille-des-programmes"
     },
     {
       "id": "be-classic-21",
@@ -5880,7 +5984,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.rtbf.be/grille-des-programmes"
     },
     {
       "id": "be-klara",
@@ -5989,7 +6094,8 @@
         }
       ],
       "artworkURL": "https://www.538.nl/icons/icon-512x512.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.538.nl/programmering"
     },
     {
       "id": "nl-qmusic",
@@ -6053,7 +6159,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.radioveronica.nl/programmering"
     },
     {
       "id": "nl-radio-10",
@@ -6074,7 +6181,8 @@
         }
       ],
       "artworkURL": "https://www.radio10.nl/icons/icon-512x512.png",
-      "accentHex": "#0ECE73"
+      "accentHex": "#0ECE73",
+      "schedulePage": "https://www.radio10.nl/programmering"
     },
     {
       "id": "nl-npo-radio-5",
@@ -6130,7 +6238,8 @@
         }
       ],
       "artworkURL": "https://kink.nl/static/android-chrome-512x512.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://kink.nl/programmering"
     },
     {
       "id": "nl-bnr-nieuwsradio",
@@ -6179,7 +6288,8 @@
         }
       ],
       "artworkURL": "https://2ptqdc73ga5k.b-cdn.net/w_320,h_320,q_85/44u2e6owci2l-slam-default-header-mobile.png",
-      "accentHex": "#E00468"
+      "accentHex": "#E00468",
+      "schedulePage": "https://www.slam.nl/programmering"
     },
     {
       "id": "nl-sublime",
@@ -6201,7 +6311,8 @@
         }
       ],
       "artworkURL": "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.sublime.nl/programmering"
     },
     {
       "id": "dk-dr-p3",
@@ -6294,7 +6405,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://radioplay.se/mixmegapol/tabla"
     },
     {
       "id": "se-rix-fm",
@@ -6597,7 +6709,8 @@
         }
       ],
       "artworkURL": "https://www.newstalk.com/i/apple-touch-icon.png?v=7",
-      "accentHex": "#DD004B"
+      "accentHex": "#DD004B",
+      "schedulePage": "https://www.newstalk.com/shows"
     },
     {
       "id": "ie-rte-radio-1",
@@ -6653,7 +6766,8 @@
         }
       ],
       "artworkURL": "https://www.todayfm.com/i/apple-touch-icon.png?v=6",
-      "accentHex": "#E0B022"
+      "accentHex": "#E0B022",
+      "schedulePage": "https://www.todayfm.com/shows"
     },
     {
       "id": "ie-rte-lyric-fm",
@@ -6720,7 +6834,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://listen.dublindigitalradio.com/schedule"
     },
     {
       "id": "us-npr",
@@ -7026,7 +7141,8 @@
         }
       ],
       "artworkURL": "https://www.pbsfm.org.au/sites/default/files/pbs-logo-stacked-col-2014.gif",
-      "accentHex": "#E02930"
+      "accentHex": "#E02930",
+      "schedulePage": "https://www.pbsfm.org.au/guide"
     },
     {
       "id": "sk-radio-expres",
@@ -7045,7 +7161,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.expres.sk/program-vysielania/"
     },
     {
       "id": "sk-radio-melody",
@@ -7067,7 +7184,8 @@
         }
       ],
       "artworkURL": "https://www.radiomelody.sk/favicon.png?v4",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.radiomelody.sk/program/"
     },
     {
       "id": "sk-radio-slovensko",
@@ -7096,7 +7214,8 @@
         }
       ],
       "artworkURL": "https://slovensko.stvr.sk/web-app-manifest-512x512.png",
-      "accentHex": "#A81F2D"
+      "accentHex": "#A81F2D",
+      "schedulePage": "https://www.stvr.sk/program"
     },
     {
       "id": "sk-fun-radio",
@@ -7138,7 +7257,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.stvr.sk/program"
     },
     {
       "id": "hu-retro-radio",
@@ -7181,7 +7301,8 @@
         }
       ],
       "artworkURL": "https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png",
-      "accentHex": "#DF6D00"
+      "accentHex": "#DF6D00",
+      "schedulePage": "https://www.klubradio.hu/musorrend"
     },
     {
       "id": "hu-radio-1",
@@ -7247,7 +7368,8 @@
         }
       ],
       "artworkURL": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png",
-      "accentHex": "#E0C900"
+      "accentHex": "#E0C900",
+      "schedulePage": "https://www.fluxfm.de/sendeplan"
     },
     {
       "id": "de-fluxfm",
@@ -7269,7 +7391,8 @@
         }
       ],
       "artworkURL": "https://www.fluxfm.de/assets/favicons/android-icon-192x192.png",
-      "accentHex": "#E0C900"
+      "accentHex": "#E0C900",
+      "schedulePage": "https://www.fluxfm.de/sendeplan"
     },
     {
       "id": "us-code-radio",
@@ -7958,7 +8081,8 @@
         }
       ],
       "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.classicalcalifornia.org/schedule"
     },
     {
       "id": "it-venice-classic-radio",
@@ -8070,7 +8194,8 @@
         }
       ],
       "artworkURL": "https://sohoradio.com/wp-content/themes/sohoradio-2025-06/build/images/favicons/sohoradio-180x180.jpg",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://sohoradio.com/schedule/"
     },
     {
       "id": "gb-netil-radio",
@@ -8118,7 +8243,8 @@
         }
       ],
       "artworkURL": "https://www.rinse.fm/favicon/apple-touch-icon.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.rinse.fm/schedule"
     },
     {
       "id": "gb-kool-fm",
@@ -8140,7 +8266,8 @@
         }
       ],
       "artworkURL": "https://www.rinse.fm/favicon/apple-touch-icon.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.rinse.fm/schedule"
     },
     {
       "id": "gb-jazz-london-radio",
@@ -8160,7 +8287,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://jazzlondonradio.com/schedule1.html"
     },
     {
       "id": "gb-one-jazz",
@@ -8181,7 +8309,8 @@
         }
       ],
       "artworkURL": "https://www.onejazz.net/wp-content/uploads/2024/04/oj-favicon-300x300.png",
-      "accentHex": "#E04422"
+      "accentHex": "#E04422",
+      "schedulePage": "https://www.onejazz.net/schedule/"
     },
     {
       "id": "gb-kiss",
@@ -8201,7 +8330,8 @@
           "sampleRate": 48000,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.hellorayo.co.uk/kiss/schedule"
     },
     {
       "id": "fr-tsf-jazz",
@@ -8222,7 +8352,8 @@
         }
       ],
       "artworkURL": "https://www.tsfjazz.com/themes/custom/tsfjazz/images/pwa/512x512.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.tsfjazz.com/la-grille"
     },
     {
       "id": "fr-radio-nova",
@@ -8245,7 +8376,8 @@
         }
       ],
       "artworkURL": "https://www.nova.fr/assets/img/cropped-favicon-4-t-540x540.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.nova.fr/la-grille-nova"
     },
     {
       "id": "fr-le-mellotron",
@@ -8303,7 +8435,8 @@
         }
       ],
       "artworkURL": "https://www.frequence3.com/icones/logo-512x.png",
-      "accentHex": "#E0B23F"
+      "accentHex": "#E0B23F",
+      "schedulePage": "https://www.frequence3.com/grille-des-programmes/"
     },
     {
       "id": "fr-nolife-radio",
@@ -8715,7 +8848,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://wfuv.org/showshostsschedule"
     },
     {
       "id": "us-wprb",
@@ -8735,7 +8869,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://wprb.com/schedule/"
     },
     {
       "id": "us-kxci",
@@ -8786,7 +8921,8 @@
         }
       ],
       "artworkURL": "https://wpvmfm.org/wp-content/uploads/2021/01/WPVM-LOGO-152-x-152.jpg",
-      "accentHex": "#DB2E35"
+      "accentHex": "#DB2E35",
+      "schedulePage": "https://wpvmfm.org/schedule-2/"
     },
     {
       "id": "us-asheville-fm",
@@ -8808,7 +8944,8 @@
         }
       ],
       "artworkURL": "https://ashevillefm.org/wp-content/uploads/2016/11/cropped-asheville-fm-logo2-180x180.jpg",
-      "accentHex": "#E0C11A"
+      "accentHex": "#E0C11A",
+      "schedulePage": "https://ashevillefm.org/schedule/"
     },
     {
       "id": "us-koto",
@@ -8849,7 +8986,8 @@
         }
       ],
       "artworkURL": "https://www.wrti.org/apple-touch-icon.png",
-      "accentHex": "#060669"
+      "accentHex": "#060669",
+      "schedulePage": "https://www.wrti.org/jazz-radio-schedule"
     },
     {
       "id": "us-wrti-classical",
@@ -8870,7 +9008,8 @@
         }
       ],
       "artworkURL": "https://www.wrti.org/apple-touch-icon.png",
-      "accentHex": "#060669"
+      "accentHex": "#060669",
+      "schedulePage": "https://www.wrti.org/classical-radio-schedule"
     },
     {
       "id": "us-wcpe-the-classical-station",
@@ -8919,7 +9058,8 @@
         }
       ],
       "artworkURL": "https://www.classicalwcrb.org/apple-touch-icon.png",
-      "accentHex": "#038092"
+      "accentHex": "#038092",
+      "schedulePage": "https://www.classicalwcrb.org/schedule"
     },
     {
       "id": "us-weta-classical",
@@ -8940,7 +9080,8 @@
         }
       ],
       "artworkURL": "https://weta.org/themes/custom/weta/favicons/android-chrome-512x512.png",
-      "accentHex": "#E02235"
+      "accentHex": "#E02235",
+      "schedulePage": "https://weta.org/schedule"
     },
     {
       "id": "us-all-classical-radio",
@@ -8961,7 +9102,8 @@
         }
       ],
       "artworkURL": "https://acp-website.s3.us-west-2.amazonaws.com/uploads/2023/08/cropped-acr-square-1200-180x180.png",
-      "accentHex": "#E04041"
+      "accentHex": "#E04041",
+      "schedulePage": "https://www.allclassical.org/programs/program-schedule/"
     },
     {
       "id": "us-organlive",
@@ -9002,7 +9144,8 @@
         }
       ],
       "artworkURL": "https://www.classicalcalifornia.org/icons/cc/icon-512x512.png",
-      "accentHex": "#4B5563"
+      "accentHex": "#4B5563",
+      "schedulePage": "https://www.classicalcalifornia.org/schedule"
     },
     {
       "id": "us-wbgo",
@@ -9023,7 +9166,8 @@
         }
       ],
       "artworkURL": "https://www.wbgo.org/apple-touch-icon.png",
-      "accentHex": "#0851E0"
+      "accentHex": "#0851E0",
+      "schedulePage": "https://www.wbgo.org/radio-schedule"
     },
     {
       "id": "us-kcsm-jazz",
@@ -9049,7 +9193,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.kcsm.org/schedule"
     },
     {
       "id": "us-kjazz",
@@ -9069,7 +9214,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://www.kkjz.org/programming/schedule/"
     },
     {
       "id": "us-adroit-jazz-underground",
@@ -9140,7 +9286,8 @@
         }
       ],
       "artworkURL": "https://static.wbur.org/images/wbur-logo/icon-512.png",
-      "accentHex": "#E0BE01"
+      "accentHex": "#E0BE01",
+      "schedulePage": "https://www.wbur.org/radio/schedule"
     },
     {
       "id": "us-wnyc",
@@ -9169,7 +9316,8 @@
         }
       ],
       "artworkURL": "https://media.wnyc.org/i/300/300/c/80/1/wnyc_square_logo.png",
-      "accentHex": "#DF2341"
+      "accentHex": "#DF2341",
+      "schedulePage": "https://wnyc.org/live?schedule=true"
     },
     {
       "id": "us-kqed",
@@ -9196,7 +9344,8 @@
           "sampleRate": 22050,
           "channels": 1
         }
-      ]
+      ],
+      "schedulePage": "https://www.kqed.org/radio/schedule"
     },
     {
       "id": "us-kutx",
@@ -9216,7 +9365,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://kutx.org/program-schedule/"
     },
     {
       "id": "us-kfjc",
@@ -9256,7 +9406,8 @@
           "sampleRate": 44100,
           "channels": 2
         }
-      ]
+      ],
+      "schedulePage": "https://kxlu.com/schedule/"
     },
     {
       "id": "us-bff-fm",
@@ -9278,7 +9429,8 @@
         }
       ],
       "artworkURL": "https://aw.bff.fm/assets/favicons/apple-touch-icon/d59257b71b2555397520753bc349890b785ca5d5.png",
-      "accentHex": "#E07B83"
+      "accentHex": "#E07B83",
+      "schedulePage": "https://bff.fm/shows/schedule"
     },
     {
       "id": "us-somafm-def-con",
@@ -9421,7 +9573,8 @@
         }
       ],
       "artworkURL": "https://ckua.com/wp-content/themes/ckua/assets/img/browser-icons/android-icon-192x192.png",
-      "accentHex": "#DEB500"
+      "accentHex": "#DEB500",
+      "schedulePage": "https://ckua.com/on-air/schedule/"
     },
     {
       "id": "ca-cbc-music-toronto",
@@ -9498,7 +9651,8 @@
         }
       ],
       "artworkURL": "https://ciut.fm/wp-content/uploads/2025/04/cropped-hi-res-square-logo-180x180.png",
-      "accentHex": "#5491B9"
+      "accentHex": "#5491B9",
+      "schedulePage": "https://ciut.fm/schedule/"
     }
   ]
 }
