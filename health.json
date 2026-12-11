@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -50,6 +50,13 @@
       ],
       "since": "2026-12-09"
     },
+    "https://bluesflac.com/wp-content/uploads/2019/11/skull.png": {
+      "kind": "logo",
+      "stations": [
+        "ca-radio-blues-flac"
+      ],
+      "since": "2026-12-11"
+    },
     "https://radio.opole.pl/assets/favicon/android-chrome-512x512.png": {
       "kind": "logo",
       "stations": [
@@ -63,6 +70,13 @@
         "pl-radio-wnet"
       ],
       "since": "2026-12-10"
+    },
+    "https://wpvmfm.org/wp-content/uploads/2021/01/WPVM-LOGO-152-x-152.jpg": {
+      "kind": "logo",
+      "stations": [
+        "us-wpvm"
+      ],
+      "since": "2026-12-11"
     },
     "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png": {
       "kind": "logo",
