@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -50,12 +50,12 @@
       ],
       "since": "2026-12-09"
     },
-    "https://relay.rainwave.cc/all.mp3": {
+    "https://stream.frisky.friskyradio.com/frisky_mp3_high": {
       "kind": "stream",
       "stations": [
-        "us-rainwave"
+        "us-frisky"
       ],
-      "since": "2026-12-12"
+      "since": "2026-12-13"
     },
     "https://wnet.fm/favicon.ico?favicon.0-pivthmyg~il.ico": {
       "kind": "logo",
