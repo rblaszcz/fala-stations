@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -50,12 +50,19 @@
       ],
       "since": "2026-12-09"
     },
-    "https://stream.frisky.friskyradio.com/frisky_mp3_high": {
+    "https://radio.lublin.pl/wp-content/uploads/2019/05/cropped-logo512t-192x192.png": {
+      "kind": "logo",
+      "stations": [
+        "pl-radio-lublin"
+      ],
+      "since": "2026-12-14"
+    },
+    "https://streaming.radio.lublin.pl:8843/128k": {
       "kind": "stream",
       "stations": [
-        "us-frisky"
+        "pl-radio-lublin"
       ],
-      "since": "2026-12-13"
+      "since": "2026-12-14"
     },
     "https://wnet.fm/favicon.ico?favicon.0-pivthmyg~il.ico": {
       "kind": "logo",
