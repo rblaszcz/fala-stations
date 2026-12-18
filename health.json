@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -36,6 +36,13 @@
       ],
       "since": "2026-12-10"
     },
+    "http://streams.norbert.de/zappa.mp3": {
+      "kind": "stream",
+      "stations": [
+        "de-zappa-stream-radio"
+      ],
+      "since": "2026-12-18"
+    },
     "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5": {
       "kind": "logo",
       "stations": [
@@ -50,110 +57,26 @@
       ],
       "since": "2026-12-09"
     },
-    "https://ice2.somafm.com/indiepop-128-aac": {
-      "kind": "stream",
+    "https://radioblanik.cz/design/favicons/apple-icon-180x180.png": {
+      "kind": "logo",
       "stations": [
-        "us-somafm-indie-pop-rocks"
+        "cz-radio-blanik"
       ],
-      "since": "2026-12-17"
+      "since": "2026-12-18"
     },
-    "https://ice2.somafm.com/u80s-128-mp3": {
+    "https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8": {
       "kind": "stream",
       "stations": [
-        "us-somafm-underground-80s"
+        "pl-pr-jedynka"
       ],
-      "since": "2026-12-17"
+      "since": "2026-12-18"
     },
-    "https://ice4.somafm.com/secretagent-128-mp3": {
+    "https://streams.norbert.de/zappa.flac": {
       "kind": "stream",
       "stations": [
-        "us-somafm-secret-agent"
+        "de-zappa-stream-radio"
       ],
-      "since": "2026-12-17"
-    },
-    "https://ice4.somafm.com/secretagent-32-aac": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-secret-agent"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/defcon-128-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-def-con"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/defcon-256-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-def-con"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/dronezone-256-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-drone-zone"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/fluid-128-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-fluid"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/groovesalad-256-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-groove-salad"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/gsclassic-128-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-groove-salad-classic"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/illstreet-128-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-illinois-street-lounge"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/lush-128-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-lush"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/sonicuniverse-256-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-sonic-universe"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/suburbsofgoa-128-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-suburbs-of-goa"
-      ],
-      "since": "2026-12-17"
-    },
-    "https://ice5.somafm.com/u80s-256-mp3": {
-      "kind": "stream",
-      "stations": [
-        "us-somafm-underground-80s"
-      ],
-      "since": "2026-12-17"
+      "since": "2026-12-18"
     },
     "https://wnet.fm/favicon.ico?favicon.0-pivthmyg~il.ico": {
       "kind": "logo",
@@ -161,13 +84,6 @@
         "pl-radio-wnet"
       ],
       "since": "2026-12-10"
-    },
-    "https://www.classicalwcrb.org/apple-touch-icon.png": {
-      "kind": "logo",
-      "stations": [
-        "us-wcrb"
-      ],
-      "since": "2026-12-17"
     },
     "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png": {
       "kind": "logo",
