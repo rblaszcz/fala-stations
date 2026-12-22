@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -50,26 +50,19 @@
       ],
       "since": "2026-12-20"
     },
-    "https://mediacp.jb-radio.net:8001/aac": {
-      "kind": "stream",
-      "stations": [
-        "ca-jb-radio-2"
-      ],
-      "since": "2026-12-21"
-    },
-    "https://mediacp.jb-radio.net:8001/flac": {
-      "kind": "stream",
-      "stations": [
-        "ca-jb-radio-2"
-      ],
-      "since": "2026-12-21"
-    },
     "https://radio357.pl/wp-content/themes/customTpl/img/apple-touch-icon.png": {
       "kind": "logo",
       "stations": [
         "pl-radio-357"
       ],
       "since": "2026-12-21"
+    },
+    "https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8": {
+      "kind": "stream",
+      "stations": [
+        "pl-pr-jedynka"
+      ],
+      "since": "2026-12-22"
     },
     "https://ukr.radio/android-chrome-512x512.png": {
       "kind": "logo",
@@ -84,6 +77,13 @@
         "pl-radio-wnet"
       ],
       "since": "2026-12-10"
+    },
+    "https://wpvmfm.org/wp-content/uploads/2021/01/WPVM-LOGO-152-x-152.jpg": {
+      "kind": "logo",
+      "stations": [
+        "us-wpvm"
+      ],
+      "since": "2026-12-22"
     },
     "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png": {
       "kind": "logo",
