@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -36,6 +36,13 @@
       ],
       "since": "2026-12-10"
     },
+    "http://stream6.nadaje.com:8502/": {
+      "kind": "stream",
+      "stations": [
+        "pl-radio-koszalin"
+      ],
+      "since": "2026-12-24"
+    },
     "https://6nl7xj2ntppk.b-cdn.net/73cf20f2-a361-480b-bc2f-bec43b6a2bd5": {
       "kind": "logo",
       "stations": [
@@ -50,33 +57,26 @@
       ],
       "since": "2026-12-20"
     },
-    "https://ice23.securenetsystems.net/CIUT": {
-      "kind": "stream",
-      "stations": [
-        "ca-ciut"
-      ],
-      "since": "2026-12-23"
-    },
-    "https://ice5.securenetsystems.net/KCSM": {
-      "kind": "stream",
-      "stations": [
-        "us-kcsm-jazz"
-      ],
-      "since": "2026-12-23"
-    },
-    "https://ice7.securenetsystems.net/KCSM2": {
-      "kind": "stream",
-      "stations": [
-        "us-kcsm-jazz"
-      ],
-      "since": "2026-12-23"
-    },
     "https://radio357.pl/wp-content/themes/customTpl/img/apple-touch-icon.png": {
       "kind": "logo",
       "stations": [
         "pl-radio-357"
       ],
       "since": "2026-12-21"
+    },
+    "https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8": {
+      "kind": "stream",
+      "stations": [
+        "pl-pr-jedynka"
+      ],
+      "since": "2026-12-24"
+    },
+    "https://tilos.hu/tilos_logo.png": {
+      "kind": "logo",
+      "stations": [
+        "hu-tilos-radio"
+      ],
+      "since": "2026-12-24"
     },
     "https://ukr.radio/android-chrome-512x512.png": {
       "kind": "logo",
