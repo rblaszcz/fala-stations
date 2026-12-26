@@ -358,10 +358,10 @@
           "channels": 2
         },
         {
-          "url": "https://an.cdn.eurozet.pl/ant-waw.mp3",
+          "url": "https://n-4-2.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx?audio=5",
           "codec": "mp3",
           "bitrate": 128,
-          "sampleRate": 44100,
+          "sampleRate": 48000,
           "channels": 2
         }
       ],
