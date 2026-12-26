@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -50,6 +50,13 @@
       ],
       "since": "2026-12-20"
     },
+    "https://helsinki.at/wp-content/uploads/cropped-logo-ohr-180x180.png": {
+      "kind": "logo",
+      "stations": [
+        "at-radio-helsinki"
+      ],
+      "since": "2026-12-26"
+    },
     "https://radio.opole.pl/assets/favicon/android-chrome-512x512.png": {
       "kind": "logo",
       "stations": [
@@ -63,6 +70,13 @@
         "pl-radio-357"
       ],
       "since": "2026-12-21"
+    },
+    "https://stream-mixtape-geo.ntslive.net/mixtape2": {
+      "kind": "stream",
+      "stations": [
+        "gb-nts-low-key"
+      ],
+      "since": "2026-12-26"
     },
     "https://ukr.radio/android-chrome-512x512.png": {
       "kind": "logo",
@@ -78,6 +92,41 @@
       ],
       "since": "2026-12-10"
     },
+    "https://wpvmfm.org/wp-content/uploads/2021/01/WPVM-LOGO-152-x-152.jpg": {
+      "kind": "logo",
+      "stations": [
+        "us-wpvm"
+      ],
+      "since": "2026-12-26"
+    },
+    "https://www.countryradio.cz/assets/favicon/android-chrome-512x512.png": {
+      "kind": "logo",
+      "stations": [
+        "cz-country-radio"
+      ],
+      "since": "2026-12-26"
+    },
+    "https://www.hitfm.ua/static/img/HitFM_App_avatar_300x300.webp": {
+      "kind": "logo",
+      "stations": [
+        "ua-hit-fm"
+      ],
+      "since": "2026-12-26"
+    },
+    "https://www.intergalactic.fm/themes/custom/ifm/favicon.ico": {
+      "kind": "logo",
+      "stations": [
+        "nl-intergalactic-fm"
+      ],
+      "since": "2026-12-26"
+    },
+    "https://www.kiss.cz/assets/favicon/android-chrome-512x512.png": {
+      "kind": "logo",
+      "stations": [
+        "cz-radio-kiss"
+      ],
+      "since": "2026-12-26"
+    },
     "https://www.nostalgie.fr/uploads/assets/nostalgie/icons/apple-icon-180x180.png": {
       "kind": "logo",
       "stations": [
@@ -91,6 +140,13 @@
         "fr-nrj"
       ],
       "since": "2026-12-09"
+    },
+    "https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png": {
+      "kind": "logo",
+      "stations": [
+        "cz-radio-1"
+      ],
+      "since": "2026-12-26"
     }
   },
   "opened": [
