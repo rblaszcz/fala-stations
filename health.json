@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "failing": {
     "http://fm01-ice.stream.khz.se/fm01_aac": {
       "kind": "stream",
@@ -50,6 +50,13 @@
       ],
       "since": "2026-12-20"
     },
+    "https://kathy.torontocast.com:1825/stream": {
+      "kind": "stream",
+      "stations": [
+        "fr-cinemix"
+      ],
+      "since": "2026-12-28"
+    },
     "https://radio.opole.pl/assets/favicon/android-chrome-512x512.png": {
       "kind": "logo",
       "stations": [
@@ -77,6 +84,13 @@
         "pl-radio-wnet"
       ],
       "since": "2026-12-10"
+    },
+    "https://www.hitfm.ua/static/img/HitFM_App_avatar_300x300.webp": {
+      "kind": "logo",
+      "stations": [
+        "ua-hit-fm"
+      ],
+      "since": "2026-12-28"
     },
     "https://www.intergalactic.fm/themes/custom/ifm/favicon.ico": {
       "kind": "logo",
